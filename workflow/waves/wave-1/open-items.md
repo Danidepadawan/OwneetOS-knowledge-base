@@ -58,10 +58,12 @@ never here.
 
 
 37. **The emulation program's system files** (owner, 2026-11-27, after closing step 4.9): "the BIOS must be loadable inside
-   Owneet, perhaps with a folder called Other (or Altro / Otro, etc.) that takes every kind of file". Today the emulation program
-   looks for them only in its own folder on the console's disk, which the user cannot reach without a keyboard and a PC
-   ([[step-5.0.1-optional-gaming-apps]]). To research (what the program and its parts need) and to agree with the owner
-   (where the folder is, how files get in, how the program finds them); a demo if the console shows something new.
+   Owneet, perhaps with a folder called Other (or Altro / Otro, etc.) that takes every kind of file" ([[step-5.0.1-optional-gaming-apps]]).
+   Researched (2026-11-27): the program's shipped settings name no system folder (`# system_directory =`); its documentation
+   says the content's folder then, or a "system" folder of its own (not verified which); the console's settings
+   (`emulation.cfg`) set none. Its parts look for their files by name, some in sub-folders (`dc/`, `kronos/`, `dolphin-emu/`);
+   most are optional, a few required for some systems. To agree with the owner (where the folder is, how files get in, how the
+   program finds them); a demo if the console shows something new.
 
 ## Decided, not built yet
 
