@@ -33,8 +33,8 @@ owner's.
 | 31 | Step 4.9: an emulator does not start its game, perhaps a wrong setting | Our rule gave it the wrong folder: built, owneet-frontend 0.43.0, to test; the closing stays as it is |
 | 32 | Step 4.9: the user's own emulators are too little intuitive, not plug and play | Way B: demo 4.9d approved and built (owneet-frontend 0.44.0, owneetd 0.28.1, four cards out of git), on OWNEETLOG: to test |
 | 33 | Step 4.9: no sound in three emulators; one not full screen, its textures flicker | Full screen asked (0.44.2); the sound: the test log now records the streams (owneet-base 0.0.89), next test |
-| 34 | Step 4.9: fourth test, twelve emulators: sound, controller, bars, starts | Sixth test (2026-11-27): sound in every emulator; another game of E3's console does not flicker. E10 starts and is heard, its controls not read (no card): to propose |
-| 36 | While Steam is open behind the console, the controller does not work in a web app (only the pointer) | Cause found (the page read Steam's virtual controller); fixed: owneet-base 0.0.94, to test |
+| 34 | Step 4.9: fourth test, twelve emulators: sound, controller, bars, starts | Sixth test (2026-11-27): sound in every emulator; another game of E3's console does not flicker. E10 starts and is heard, its controls not read: card built (owneet-frontend 0.46.1), to test |
+| 36 | While Steam is open behind the console, the controller does not work in a web app (only the pointer) | Cause found (the page read Steam's virtual controller); fixed: owneet-base 0.0.94, to test with the next stick |
 
 ### Others
 
@@ -192,6 +192,8 @@ never here.
    keyboard and a mouse). A card for it: to propose to the owner. Researched (2026-11-27, owner: research first, the stick waits): its emulator's
    remote takes an attachment (by default the one with a second stick), a pointer and a button that turns it sideways; one card
    could cover most games. Proposal to the owner (one card, or a choice per console; the mapping; the input map first).
+   **Chosen (owner, 2026-11-27):** one card, the mapping as proposed, written first in [[controller-input-map]] with E2's.
+   **Built:** owneet-frontend 0.46.1 (the card, out of git). The update stick waits for the Arch archive (retried every 10 min).
 
 ## Decided, not built yet
 
