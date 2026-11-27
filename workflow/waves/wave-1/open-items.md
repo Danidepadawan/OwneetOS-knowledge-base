@@ -34,8 +34,8 @@ owner's.
 | 32 | Step 4.9: the user's own emulators are too little intuitive, not plug and play | Way B: demo 4.9d approved and built (owneet-frontend 0.44.0, owneetd 0.28.1, four cards out of git), on OWNEETLOG: to test |
 | 33 | Step 4.9: no sound in three emulators; one not full screen, its textures flicker | Full screen asked (0.44.2); the sound: the test log now records the streams (owneet-base 0.0.89), next test |
 | 34 | Step 4.9: fourth test, twelve emulators: sound, controller, bars, starts | Sixth test (2026-11-27): sound in every emulator; another game of E3's console does not flicker. E10 not tried yet (item 35) |
-| 35 | A console game started while Steam is open: Steam comes in front and takes A (it started the last Steam game, twice) | Fix approved and built: owneetd 0.29.1, to test |
-| 36 | While Steam is open behind the console, the controller does not work in a web app (only the pointer) | Cause not found yet: the page's view of the controllers now in the log (owneet-base 0.0.93); a targeted test on the stick |
+| 35 | A console game started while Steam is open: Steam comes in front and takes A (it started the last Steam game, twice) | owneetd 0.29.1 works in the owner's test (2026-11-27): to confirm |
+| 36 | While Steam is open behind the console, the controller does not work in a web app (only the pointer) | Cause found (the page read Steam's virtual controller); fixed: owneet-base 0.0.94, to test |
 
 ### Others
 
@@ -189,6 +189,16 @@ never here.
    the keyboard and the legend, whether its frame loop runs), only when it changes, and the bridge writes it in the journal;
    owneet-base 0.0.93: the test log lists each controller's devices and the programs that hold them. Update stick made
    (2026-11-27, with owneetd 0.29.1, 66 packages checked): the targeted test.
+   **Targeted test (owner, 2026-11-27):** with Steam open behind the console, the controller did nothing in the web app again.
+   **Cause found** in the page's log: with Steam closed it sees one controller, the real one, its data flowing; with Steam open
+   it sees two, first Steam's virtual controller ("Microsoft X-Box 360 pad 0", vendor 28de, product 11ff) **in the standard
+   layout**, never giving anything, then the real one with its data flowing. The extension took the first one in the standard
+   layout: Steam's. Hypothesis (2) above was ruled out wrongly: Chromium's lists did not match what Brave reports here.
+   **Built:** owneet-base 0.0.94: the page never reads Steam's virtual controller while another one is there
+   (`OwneetPad.choose`, tested). The console's interface and the emulators read the controllers through SDL, which leaves
+   Steam's virtual controller out by itself (they worked). To test.
+   The same test, item 35: E10's game started with Steam open behind the console, and Steam did not come in front (its
+   controller log: its own window's layout never activated).
 
 ## Decided, not built yet
 
