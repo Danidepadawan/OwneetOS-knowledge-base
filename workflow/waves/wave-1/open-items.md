@@ -74,9 +74,11 @@ never here.
    assistant's choice). **Tested in the VM only** (owner): taking the system files of a console one does not own is illegal, so
    the owner will not test it on the PC; the VM test uses files made up with the right names. Order: this first, then items 38 and
    39 (owner).
-   **Demo** `design/demos/5.0.1a-other-folder.html` (2026-11-27): the USB disk's window counts "Other", "Which ones to copy?" lists it
-   beside the games, a stick with only "Other" opens the same window; "Other" always goes to the console's disk, its files added,
-   one with the same name replaced, the stick's left as it is. To approve.
+   **Demo** `design/demos/5.0.1a-other-folder.html` (2026-11-27). The owner's corrections (2026-11-27): no word on what the folder
+   is for ("OwneetOS does not handle the files in this folder by itself"; the user guide says it); the disk chosen as for games
+   (the emulation program still reads only the console disk's one: the guide says so); a question for files with the same names,
+   "Keep both" (a new name) or "Replace them"; "Remove the original" as for games. Remade on the approved demo 6.6c with them.
+   To approve.
 
 38. **A's prompt on a video or a song** (owner, 2026-11-27, a fix left from phase 5): it says "Gioca" (play a game); it should say
    "Riproduci" (play media). In every language.
