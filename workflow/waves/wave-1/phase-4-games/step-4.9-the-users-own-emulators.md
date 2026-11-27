@@ -3,12 +3,12 @@ type: step
 description: "The user's own emulators: a folder per console with the user's emulators and games in it, the games in the library; OwneetOS makes the user's work small; one emulation program comes beside it as an optional app (2026-11-27). Before the legal review."
 phase: "[[phase-4-games]]"
 step: "4.9"
-status: in-progress
+status: done
 tags: [step, phase-4]
 ---
 # 4.9 The user's own emulators *(added 2026-11-21, changed 2026-11-25)*
 
-Up: [[phase-4-games]] · Status: **in-progress**
+Up: [[phase-4-games]] · Status: **done**
 
 - **Origin:** moved from Wave 2 (item 11b of [[wave-2]]) by the owner on 2026-11-21: the idea of "ownership" has to come
   across in the first release. Then an emulation program shipped with the console was planned.
@@ -76,5 +76,8 @@ Up: [[phase-4-games]] · Status: **in-progress**
 - **Fifth test (owner, 2026-11-27):** the controller, the bars and the starts fixed; moving a console and the pointer's card work. Still silent
   emulators: cause found and fixed, owneet-hardware 0.0.7 ([[program-silent-after-closing-from-the-home-screen]]); one stops on a
   Bluetooth setting that is its own (not the owner's); one's textures still flicker ([[open-items]] 34).
-- **To do:** a test of the sound, the Bluetooth setting and the flickering researched, a demo for system files with several names;
-  then the owner's approval of the step.
+- **Sixth and seventh tests (owner, 2026-11-27):** every emulator heard; the flickering was one game's; E10's Bluetooth setting
+  turned off by the owner in the emulator, its remote set by the card (owneet-frontend 0.46.1: the controls in
+  [[controller-input-map]]); two faults with Steam open behind the console found and fixed on the way (closed items 35, 36).
+- **Outcome: approved and closed by the owner (2026-11-27):** "we have tested enough emulators". Not done in this step: the demo
+  for system files with several names (E5, E7, E11) and the card of E12 ([[closed-items]] 34); where they go: asked.

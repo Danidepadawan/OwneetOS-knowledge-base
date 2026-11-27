@@ -1604,3 +1604,139 @@ found here. Newest closings are added at the end.
    pass (race detector on the apps). To test.
    Works in the owner's test (2026-11-27, owneetd 0.29.1): E10's game started with Steam open behind the console, Steam did not
    come in front (its controller log). **Closed** (2026-11-27, owner).
+30. **An emulator of the user's starts its game but does not read the controller** (owner, 2026-11-25, first test of step 4.9 with
+   three emulators; one works perfectly). "The matter of the inputs to remap is not a small one." Log read (2026-11-25): the emulator was started well and its game
+   was on the screen; with no settings of the user's, its own source maps the first controller to the keyboard (the emulator of item
+   31 maps none). The working one recognises the controller by itself. The assistant had taken the pointer's going off at a second
+   window for a hindrance: **it was not, the pointer did its work (owner, 2026-11-25)**: its rule stays as it is. Agreed
+   (owner, 2026-11-25): the notice before an emulator's first start says where the controller is set, and can open the emulator.
+   Demo `4.9c-first-start-of-an-emulator` approved (owner, 2026-11-25), built: owneet-frontend 0.43.0.
+31. **An emulator of the user's does not start the game**, "perhaps a wrong setting" (owner, 2026-11-25, same test). Log and the emulator's source read (2026-11-25): the game's folder holds a text file
+   and one folder, the game is in the latter; our rule gave the outer folder, where the emulator looks for the game's program in
+   fixed places only and does not find it. **Built (owner's OK, 2026-11-25): owneet-frontend 0.42.1:** a single folder with
+   the game's name is looked into, one with another name is asked about once; tiny files beside folders that hold a big one
+   do not stand for the game ([[users-own-emulators-design]]). To test. Whether other settings are missing too is not known until it is given the right folder. Remarks of the same log:
+   (a) two emulators closed from the console did not end in 10 s and were killed, a save could be lost: one, in its own
+   source, answers the request to close with a question on the screen (by default), which nobody could see; the other's
+   library takes the request, and the emulator does not read what it makes of it; asked as a window is closed, it ends by itself (its
+   source). The change is proposed to the owner;
+   (b) an emulator built for another kind of processor is listed as any other, and cannot start: demo 4.9c approved, built: owneet-frontend 0.43.0;
+   (c) an emulator asked for a higher limit of locked memory than the system gives.
+   **The owner (2026-11-25): stop, nothing that damages what is built so far.** Asked: on what the console decides whether to ask the
+   user; how many of these problems one program for many consoles would solve. Nothing more is built until the owner chooses. Of
+   owneet-frontend 0.42.1 (not on OWNEETLOG) two points change what starts today, found by the assistant: a folder with one folder of
+   another name is asked about (it was given as it is); tiny files beside big folders give the folder (the file was given),
+   and some emulators want that very file. To correct or take back, the owner's choice.
+   **Chosen (owner, 2026-11-25):** corrected, so that what starts today stays identical: only a single folder with the game's own name is
+   looked into, and what to start is asked once when that has files and folders side by side; the rest as before 0.42.1
+   (owneet-frontend 0.43.0). The closing stays as it is, until a test shows that a save is lost.
+
+32. **The user's own emulators are too little intuitive** (owner, 2026-11-25, second test of step 4.9): "Owneet was made to be plug and play".
+   One asks for its system files, one for its controller (not clear how, nor whether it works), one starts but asks to create a
+   profile and it is not clear how. Solutions asked: researched and proposed (2026-11-25): A as today, B the console recognises some emulators and
+   prepares them, C one program for many consoles. **B chosen (owner, 2026-11-26)**, names in the code only after the legal review,
+   a fourth emulator added by the owner. The fourth one did not read the controller either (owner, 2026-11-26): its source binds only the
+   stick and the directions by itself; and an emulator makes its own settings at its first start, so "only where it has none"
+   would never act on a console where it ran once. **Built:** owneet-frontend 0.44.1, the controller's own button numbers in the
+   cards, the emulator's untouched first settings replaced (never the user's). Not tested yet: the wrong processor
+   (next test), moving a console with its original removed (the owner makes a backup first).
+
+33. **Third test of the user's own emulators** (owner, 2026-11-26, owneet-frontend 0.44.1): one starts with its profile made and reads the
+   controller, but its window is not full screen (a toolbar at the top), its textures flicker (loaded at times, at times not) and
+   there is no sound; two more start with **no sound**; the one for another kind of processor is said as it should. One system
+   file not copied yet (the owner gets it). Log read (2026-11-26): the screenshots show the emulator's own menu bar at the top
+   (it was not asked for full screen: its card now asks, owneet-frontend 0.44.2). The sound: one emulator says its sound
+   driver started; none of the three was ever silenced behind the home screen, as a stream of theirs would have been (on
+   2026-11-25 one was): which streams they play, and where to, is not in the log. **The test log now records the outputs and
+   the playing streams with their programs** (owneet-base 0.0.89), to see it at the next test. The flickering: nothing in the log,
+   to research. The disk listing (taken before the emulators ran): nothing unusual.
+   The owner (2026-11-26): the controller works in the two that did not read it before; the system file is now copied;
+   more emulators added by the owner for the next test.
+
+34. **Fourth test of the user's own emulators** (owner, 2026-11-26, evening; twelve emulators, numbered E1-E12 in the private research note,
+   four of them recognised by a card). A Steam game: sound works. The recognised ones: three full screen with the controller but
+   **no sound** (E1, E2, E3); one starts, full screen, with sound, but **does not read the controller** (E4, its system file now
+   installed). The others, without a card: one works fully by itself (E8); two start with sound but show a bar or two and read
+   **only the pointer, as touch** (E6, E9); two **do not start** (E7, E10); one says **a file is missing** (E5); two **need setting
+   up** (E11, E12). Log read (2026-11-26): the three silent ones never played a stream the console could see (the ones with
+   sound did); the cause is in how they are built, to be looked into. The one without controller: its emulator had made an
+   **empty** controller file at its first start, which the console took for the user's own. Two that do not start say a system
+   file is missing; one stops on a setting that asks for a Bluetooth adapter of its own. Two show their menu bars and bind no
+   controller (no card yet).
+   The owner (2026-11-27): the fixes in the proposed order (first the empty controller file, the two cards and a longer sound
+   section in the test log; then the sound; then a demo for system files with several names and the card of E12); the silent
+   ones may be inspected in the builder VM; the Bluetooth setting of E10 was probably turned on by the owner.
+   Built (2026-11-27): owneet-frontend 0.45.0 (the empty file, two more cards), owneet-base 0.0.90 (the sound in the test
+   log). The silent ones unpacked in the builder VM, not run: what they need for sound is all there; the next log says more.
+   The update stick could not be made at first (the Arch archive timed out); made at the second retry (34 packages).
+   **Fifth test** (owner, 2026-11-27, owneet-frontend 0.46.0, owneetd 0.29.0, owneet-base 0.0.91): E4 now reads the controller and
+   works; E6 works fully (full screen, controller, the pointer as touch); E9 too, but **without sound now** (it had sound in the
+   fourth test); E1, E2, E3 still **no sound**, E1 opened by itself and its game started from its own menu too; **E8 has no
+   sound now** (it had it); E10: the owner did not find the setting, so he did not change it: it is the emulator's own (to
+   research); E3's textures still flicker. Moving a console works, nothing lost; the pointer's card says the right text. The
+   emulation app works fully ([[step-5.0.1-optional-gaming-apps]]).
+   Log read (2026-11-27): every silent emulator played a running stream to the HDMI output; owneetd silenced only the ones
+   heard, never the silent ones, already muted at start. **Cause:** WirePlumber remembers a program's mute and gives it back at
+   its next start; the console mutes a game behind the home screen and it is mostly closed from there
+   ([[program-silent-after-closing-from-the-home-screen]]). Reproduced and fixed in the builder VM. **Built:** owneet-hardware
+   0.0.7 (WirePlumber no longer gives back a program's volume and mute), owneet-base 0.0.92 (each stream's mute in the test log).
+   The two heard in this test (E4, E6) were closed muted: without the fix they would be silent next time.
+   Researched (2026-11-27, owner: first these two, then one stick): **E10** stops because its emulator's Bluetooth
+   passthrough is on: off by default in its source, turned on by nothing but its own controller window (the option is greyed
+   while a game runs); on the console it can never work (the adapter belongs to the system's Bluetooth, the console user may
+   not open it). A card could turn it off, but cards never touch the user's own settings ([[users-own-emulators]]): asked.
+   **E3's flickering:** the emulator's compatibility report of that game says it needs the stricter occlusion-query mode
+   (default "fast") against flickering geometry. The emulator takes it for one game (its own per-game file, by the game's id)
+   or for all (a start option); a fix for one game would name it in the console, which the rules forbid; for all, a global
+   change with a cost in speed not known: asked.
+   **Chosen (owner, 2026-11-27):** the card does not touch the Bluetooth setting: the owner turns it off in the emulator's own
+   controller window (steps given); for the flickering nothing changes, another game of that console is tried. Update stick made
+   (2026-11-27, 98 packages checked): to test with the numbered list.
+   **Sixth test** (owner, 2026-11-27, owneet-hardware 0.0.7): every emulator is heard, also after the home screen and after
+   closing from there and starting again; the one opened by itself too. Another game of E3's console starts, does not flicker
+   and is heard: the flickering was that game's. E10: started twice, Steam's last game came instead (item 35). The interface
+   sounds, the volume, the emulation app: as before. A Steam game: at its start it needed the pointer (mouse and keyboard),
+   then the controller worked again. A web app: heard, but the controller only as the pointer (item 36). The player not
+   tried yet (the owner loads files first).
+   **Seventh test** (owner, 2026-11-27, owneet-frontend 0.46.1): E10's controls work as described (the remote, the pointer, R3
+   sideways); E2's as before. **Closed** (2026-11-27, owner): "we have tested enough emulators"; items 30-34 closed with
+   [[step-4.9-the-users-own-emulators|step 4.9]].
+36. **The controller does not work in a web app while Steam is open** (owner, 2026-11-27, sixth test): in the video app only the
+   pointer worked. Log read (2026-11-27): from the moment the Steam game ended (16:56:54) and the console came in front, Steam's
+   controller log activates its desktop layout (app 413080) for the controller, which Steam turns into a mouse and keys while no
+   Steam window is in front; Steam reads the controllers itself (Steam Input on for every controller, [[steam-integration]]).
+   **Researched (2026-11-27), three hypotheses ruled out:** (1) Steam's desktop layout sends keys and mouse: no, it is Steam's
+   empty layout (`controller_base/empty.vdf`, its console log); (2) Brave reads Steam's virtual controller instead of the real
+   one: no, Brave knows no layout for it (vendor 28de, product 11ff) and the extension takes the first one with the standard
+   layout, the real controller (Chromium's lists of controllers); (3) Steam's window keeps the input with its
+   `STEAM_INPUT_FOCUS = 1` (seen on it from 16:48 on): no, gamescope reads it only for Steam's overlay window or for the window
+   in front (its source). Still possible: which window has the keyboard focus while the web app is in front (the extension
+   reads the controller only while its page has the focus; a click of the pointer gives it). The probe's snapshots (every
+   ~20 s) never caught the web app in front. Asked the owner: whether the controller came back after a click in it, and whether
+   it worked in the same app this morning after the Steam game.
+   The owner (2026-11-27): a click did not bring the controller back; this morning it worked after a Steam game, Steam open; after
+   a restart the app works perfectly: not the app. So the focus is ruled out too. **Built (2026-11-27):** the extension tells
+   owneet-bridge what the page sees of the controllers (the pads, whether their data flows, the page's focus, its own pauses for
+   the keyboard and the legend, whether its frame loop runs), only when it changes, and the bridge writes it in the journal;
+   owneet-base 0.0.93: the test log lists each controller's devices and the programs that hold them. Update stick made
+   (2026-11-27, with owneetd 0.29.1, 66 packages checked): the targeted test.
+   **Targeted test (owner, 2026-11-27):** with Steam open behind the console, the controller did nothing in the web app again.
+   **Cause found** in the page's log: with Steam closed it sees one controller, the real one, its data flowing; with Steam open
+   it sees two, first Steam's virtual controller ("Microsoft X-Box 360 pad 0", vendor 28de, product 11ff) **in the standard
+   layout**, never giving anything, then the real one with its data flowing. The extension took the first one in the standard
+   layout: Steam's. Hypothesis (2) above was ruled out wrongly: Chromium's lists did not match what Brave reports here.
+   **Built:** owneet-base 0.0.94: the page never reads Steam's virtual controller while another one is there
+   (`OwneetPad.choose`, tested). The console's interface and the emulators read the controllers through SDL and worked with
+   Steam open (hypothesis, not checked in SDL's source: SDL leaves Steam's virtual controller out by itself). To test.
+   The same test, item 35: E10's game started with Steam open behind the console, and Steam did not come in front (its
+   controller log: its own window's layout never activated).
+   E10 (the same test): with the emulator's Bluetooth setting turned off by the owner, its game starts and is heard, but its
+   controls are not read: no card sets the emulated remote of that console (its emulator's own first settings are for a
+   keyboard and a mouse). A card for it: to propose to the owner. Researched (2026-11-27, owner: research first, the stick waits): its emulator's
+   remote takes an attachment (by default the one with a second stick), a pointer and a button that turns it sideways; one card
+   could cover most games. Proposal to the owner (one card, or a choice per console; the mapping; the input map first).
+   **Chosen (owner, 2026-11-27):** one card, the mapping as proposed, written first in [[controller-input-map]] with E2's.
+   **Built:** owneet-frontend 0.46.1 (the card, out of git). Update stick made (2026-11-27, at the second retry; 66 packages
+   checked, with owneet-base 0.0.94 for item 36): to test.
+   **Works in the owner's test** (2026-11-27, owneet-base 0.0.94): with Steam open behind the console the controller works in the
+   web app; with Steam closed as before. **Closed** (2026-11-27, owner).
