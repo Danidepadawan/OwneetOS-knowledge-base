@@ -34,8 +34,8 @@ owner's.
 | 32 | Step 4.9: the user's own emulators are too little intuitive, not plug and play | Way B: demo 4.9d approved and built (owneet-frontend 0.44.0, owneetd 0.28.1, four cards out of git), on OWNEETLOG: to test |
 | 33 | Step 4.9: no sound in three emulators; one not full screen, its textures flicker | Full screen asked (0.44.2); the sound: the test log now records the streams (owneet-base 0.0.89), next test |
 | 34 | Step 4.9: fourth test, twelve emulators: sound, controller, bars, starts | Sixth test (2026-11-27): sound in every emulator; another game of E3's console does not flicker. E10 not tried yet (item 35) |
-| 35 | A console game started while Steam is open: Steam comes in front and takes A (it started the last Steam game, twice) | Cause found in the logs; fix to propose |
-| 36 | While Steam is open behind the console, the controller does not work in a web app (only the pointer) | Cause found in the logs: Steam's desktop layout; to research |
+| 35 | A console game started while Steam is open: Steam comes in front and takes A (it started the last Steam game, twice) | Fix approved and built: owneetd 0.29.1, to test |
+| 36 | While Steam is open behind the console, the controller does not work in a web app (only the pointer) | Cause not found yet: three hypotheses ruled out; questions to the owner, a test to plan |
 
 ### Others
 
@@ -166,12 +166,23 @@ never here.
    last picture between its windows (2026-11-09, [[step-4.5-windows-games-proton]]); until the game's first window nothing in the
    list has a window, and with Steam open gamescope falls back on Steam's window (hypothesis: gamescope's own choice, not
    logged). Not from the changes of 2026-11-27 (sound, test log, Guide over the emulation program).
+   **Approved (owner, 2026-11-27) and built: owneetd 0.29.1:** until its first window a console game has the home screen behind
+   it; at its first window it goes alone, as before (`front`, `checkWindows`; `programEnded` counts both as "in front"). Go tests
+   pass (race detector on the apps). To test.
 
 36. **The controller does not work in a web app while Steam is open** (owner, 2026-11-27, sixth test): in the video app only the
    pointer worked. Log read (2026-11-27): from the moment the Steam game ended (16:56:54) and the console came in front, Steam's
    controller log activates its desktop layout (app 413080) for the controller, which Steam turns into a mouse and keys while no
    Steam window is in front; Steam reads the controllers itself (Steam Input on for every controller, [[steam-integration]]).
-   To research: what Steam's desktop layout does here and how the console keeps it from acting outside Steam.
+   **Researched (2026-11-27), three hypotheses ruled out:** (1) Steam's desktop layout sends keys and mouse: no, it is Steam's
+   empty layout (`controller_base/empty.vdf`, its console log); (2) Brave reads Steam's virtual controller instead of the real
+   one: no, Brave knows no layout for it (vendor 28de, product 11ff) and the extension takes the first one with the standard
+   layout, the real controller (Chromium's lists of controllers); (3) Steam's window keeps the input with its
+   `STEAM_INPUT_FOCUS = 1` (seen on it from 16:48 on): no, gamescope reads it only for Steam's overlay window or for the window
+   in front (its source). Still possible: which window has the keyboard focus while the web app is in front (the extension
+   reads the controller only while its page has the focus; a click of the pointer gives it). The probe's snapshots (every
+   ~20 s) never caught the web app in front. Asked the owner: whether the controller came back after a click in it, and whether
+   it worked in the same app this morning after the Steam game.
 
 ## Decided, not built yet
 
