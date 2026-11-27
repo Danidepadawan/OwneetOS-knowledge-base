@@ -138,6 +138,14 @@ never here.
    ([[program-silent-after-closing-from-the-home-screen]]). Reproduced and fixed in the builder VM. **Built:** owneet-hardware
    0.0.7 (WirePlumber no longer gives back a program's volume and mute), owneet-base 0.0.92 (each stream's mute in the test log).
    The two heard in this test (E4, E6) were closed muted: without the fix they would be silent next time.
+   Researched (2026-11-27, owner: first these two, then one stick): **E10** stops because its emulator's Bluetooth
+   passthrough is on: off by default in its source, turned on by nothing but its own controller window (the option is greyed
+   while a game runs); on the console it can never work (the adapter belongs to the system's Bluetooth, the console user may
+   not open it). A card could turn it off, but cards never touch the user's own settings ([[users-own-emulators]]): asked.
+   **E3's flickering:** the emulator's compatibility report of that game says it needs the stricter occlusion-query mode
+   (default "fast") against flickering geometry. The emulator takes it for one game (its own per-game file, by the game's id)
+   or for all (a start option); a fix for one game would name it in the console, which the rules forbid; for all, a global
+   change with a cost in speed not known: asked.
 
 ## Decided, not built yet
 
