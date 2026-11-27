@@ -33,7 +33,9 @@ owner's.
 | 31 | Step 4.9: an emulator does not start its game, perhaps a wrong setting | Our rule gave it the wrong folder: built, owneet-frontend 0.43.0, to test; the closing stays as it is |
 | 32 | Step 4.9: the user's own emulators are too little intuitive, not plug and play | Way B: demo 4.9d approved and built (owneet-frontend 0.44.0, owneetd 0.28.1, four cards out of git), on OWNEETLOG: to test |
 | 33 | Step 4.9: no sound in three emulators; one not full screen, its textures flicker | Full screen asked (0.44.2); the sound: the test log now records the streams (owneet-base 0.0.89), next test |
-| 34 | Step 4.9: fourth test, twelve emulators: sound, controller, bars, starts | Fifth test (2026-11-27): controller, bars and starts fixed. The sound fixed (owneet-hardware 0.0.7), E10's setting turned off by the owner, E3: another game. Stick ready: to test |
+| 34 | Step 4.9: fourth test, twelve emulators: sound, controller, bars, starts | Sixth test (2026-11-27): sound in every emulator; another game of E3's console does not flicker. E10 not tried yet (item 35) |
+| 35 | A console game started while Steam is open: Steam comes in front and takes A (it started the last Steam game, twice) | Cause found in the logs; fix to propose |
+| 36 | While Steam is open behind the console, the controller does not work in a web app (only the pointer) | Cause found in the logs: Steam's desktop layout; to research |
 
 ### Others
 
@@ -149,6 +151,27 @@ never here.
    **Chosen (owner, 2026-11-27):** the card does not touch the Bluetooth setting: the owner turns it off in the emulator's own
    controller window (steps given); for the flickering nothing changes, another game of that console is tried. Update stick made
    (2026-11-27, 98 packages checked): to test with the numbered list.
+   **Sixth test** (owner, 2026-11-27, owneet-hardware 0.0.7): every emulator is heard, also after the home screen and after
+   closing from there and starting again; the one opened by itself too. Another game of E3's console starts, does not flicker
+   and is heard: the flickering was that game's. E10: started twice, Steam's last game came instead (item 35). The interface
+   sounds, the volume, the emulation app: as before. A Steam game: at its start it needed the pointer (mouse and keyboard),
+   then the controller worked again. A web app: heard, but the controller only as the pointer (item 36). The player not
+   tried yet (the owner loads files first).
+
+35. **A console game started while Steam is open brings Steam in front** (owner, 2026-11-27, sixth test): starting E10's game
+   twice (from the library, then the emulator by itself) started Steam's last game instead. Steam was open behind the console
+   since a Steam game had ended. Log read (2026-11-27): one second after the console's game was started, Steam's controller log
+   activates the layout of its own window (app 769): gamescope had given Steam's window the focus; the next A reached Steam's
+   page of that game, on "Play". A console game is shown alone, without the home screen behind it, so that gamescope keeps its
+   last picture between its windows (2026-11-09, [[step-4.5-windows-games-proton]]); until the game's first window nothing in the
+   list has a window, and with Steam open gamescope falls back on Steam's window (hypothesis: gamescope's own choice, not
+   logged). Not from the changes of 2026-11-27 (sound, test log, Guide over the emulation program).
+
+36. **The controller does not work in a web app while Steam is open** (owner, 2026-11-27, sixth test): in the video app only the
+   pointer worked. Log read (2026-11-27): from the moment the Steam game ended (16:56:54) and the console came in front, Steam's
+   controller log activates its desktop layout (app 413080) for the controller, which Steam turns into a mouse and keys while no
+   Steam window is in front; Steam reads the controllers itself (Steam Input on for every controller, [[steam-integration]]).
+   To research: what Steam's desktop layout does here and how the console keeps it from acting outside Steam.
 
 ## Decided, not built yet
 
