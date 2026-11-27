@@ -40,6 +40,9 @@ tags: [decision, games, legal]
   no settings of their own; the others work as before. The user still brings emulators, system files and games; nothing is
   shipped or downloaded. Four to start with (chosen by the owner), more after their tests; the console's way stays as general as it can
   (common patterns, solutions already used elsewhere).
+  Their controls are the original controllers' place by place, in [[controller-input-map]] (owner, 2026-11-27); a remote with a
+  pointer gets one setting for every game, R3 turning it sideways. A setting of the emulator's that cannot work on the console
+  (its own Bluetooth adapter) is not changed by the console: the user turns it off in the emulator (owner, 2026-11-27).
 - **Which ones, only after the legal review** (owner, 2026-11-26): names may go into the public code after
   [[step-7.5-legal-review-before-the-public-launch]], when development is finished. Until then the code is general and what it
   knows of each emulator is kept out of git (`frontend/emulator-cards/*.json`, ignored); never in the vault, the website, the guide.
@@ -71,3 +74,4 @@ review: [[step-7.5-legal-review-before-the-public-launch]].
 | 2026-11-27 | Its images included (guard [[legal]] edited by the owner); its in-game menu on a short Guide press, as over Steam (owner). |
 | 2026-11-27 | Built before the next test, in 5.0.1 opened for it alone; named in the code and the credits; its games through its own interface; the app "Emulation"; fourteen parts approved (owner). |
 | 2026-11-27 | The emulation program after the fourth test's fixes; the list of its packages out of git until the legal review; a list of its parts to approve, the missing ones added later by the user, plug and play (owner). |
+| 2026-11-27 | The recognised emulators' controls written as the original controllers', in [[controller-input-map]]; the remote with a pointer: one setting for every game, R3 sideways; a setting the console cannot make work (the emulator's own Bluetooth adapter) is left to the user (owner). |

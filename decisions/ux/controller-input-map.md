@@ -184,6 +184,18 @@ text goes to the window (a fallback: **A on a text field opens the keyboard by i
 every input (no grab), the pointer only adds a virtual mouse's movements and clicks (owner,
 2026-10-19: compatible with the guard [[product-invariants]]).
 
+**Inside the user's own emulators the console recognises** ([[users-own-emulators]], their cards, step 4.9): the console
+writes the controller's controls into the emulator's own settings, only where they are the emulator's untouched first ones
+(never the user's). The emulated controller gets the same place on the pad as the original's: face buttons A B X Y, the
+shoulders and triggers, the sticks, the D-pad, Start on Menu. Two need a choice, agreed with the owner (2026-11-27; E2 and E10
+of [[open-items]] 34, the same emulator):
+- **A pad with a Z button and a second stick (E2):** A, B, X, Y as they are; Z = RB; L / R = LT / RT (pressed and analog); main
+  stick = left stick; second stick = right stick; D-pad = D-pad; Start = Menu; rumble on both motors.
+- **A remote with a pointer and an attachment with a second stick (E10), one setting for every game:** the attachment's stick =
+  left stick; the pointer = right stick; D-pad = D-pad; A / B = A / B; 1 / 2 = X / Y; the attachment's C / Z = LB / LT; shake
+  = RB; − / + = View / Menu; the remote's own Home = L3; **R3 turns the remote sideways and back** (for the games held
+  sideways: there its main buttons are 1 / 2, that is X / Y; the D-pad turns with it). Guide stays the console's.
+
 Implemented once for every screen in step 3.5 (`Nav`, `NavArea`: [[qml]]).
 
 ## History
@@ -230,3 +242,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-11-21 | Guide while nothing runs, on the Videos, Music or Apps page: back to the home page of the Home section, as from its windows (owner, after the merge of phase 5). |
 | 2026-11-25 | Pointer: on by itself when the user opens an emulator of theirs without a game, for all its windows until it ends (owner, step 4.9). |
 | 2026-11-27 | Guide over the emulation program, as over Steam: a short press opens its menu (asked by owneetd; the program never sees Guide), holding 1 s comes back to the console (owner). |
+| 2026-11-27 | The user's own emulators the console recognises: their controls written as the original controllers' (owner); the remote with a pointer and an attachment: one setting for every game, the pointer on the right stick, R3 turns it sideways (owner, open item 34). |
