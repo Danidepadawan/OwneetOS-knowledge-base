@@ -58,9 +58,11 @@ Guard: [[user-data]]. Steps: [[step-6.5-automatic-disk-mounting]],
 - **A folder "Other" on every disk** (owner, 2026-11-27, [[open-items]] 37): at the top of any disk or stick and on the console's
   own disk, as `Videos` and `Music` ([[local-media]]); it takes every kind of file and sub-folders. Names recognised: `Other`,
   `Altro`, `Autre` / `Autres`, `Otro`, `Andere` / `Sonstiges`; the console makes it in its language as `Other`, `Altro`,
-  `Autres`, `Otro`, `Sonstiges`. The console copies a stick's "Other" to its own disk with its copy between disks; the emulation
-  program reads its system files from the console disk's "Other" ([[users-own-emulators]]). No page of its own (a demo of the
-  copy first).
+  `Autres`, `Otro`, `Sonstiges`. The console copies a stick's "Other" with its copy between disks, as a game: the disk chosen by
+  the user, "Remove the original" as for games, and one question when files with the same names are there ("Keep both", the
+  stick's getting a new name, or "Replace them"; owner, 2026-11-27). OwneetOS does not handle its files by itself; the user guide
+  says what it is for. The emulation program reads its system files from the console disk's "Other" ([[users-own-emulators]]).
+  No page of its own (demo 5.0.1a).
 - **Other disks (owner, 2026-11-07):** erased and prepared for games with the controller, in the installer and in Settings → Disks, after a clear warning and the final confirmation ([[step-6.7-preparing-other-disks]]).
 - **Disks for games are Steam libraries too (owner, 2026-11-08; how, 2026-11-09):** Steam's interface for the controller
   has no way to add a disk. Every disk **the console prepared for games**, mounted read-write, is written by owneetd into
@@ -94,3 +96,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-11-13 | The file manager opens on places named for the user (games folders, Windows games' data with their game's name, games' logs), A opens, B up, Delete asks with Cancel selected, system files never shown; the console cleans its packages' cache (last 2 versions) and core dumps by itself; step 6.11 (owner). |
 | 2026-11-13 | Steam's leftovers shown in the file manager (games no longer installed only, deleted with Steam closed); Windows data ask first that they may hold saves (owner). |
 | 2026-11-27 | A folder "Other" on every disk, every kind of file, copied from a stick by the console; the emulation program's system files read from the console disk's one; its names in the five languages (owner). |
+| 2026-11-27 | "Other" copied as a game: the disk chosen, the original's switch, one question for files with the same names; no word on its use in the console (the guide says it) (owner). |
