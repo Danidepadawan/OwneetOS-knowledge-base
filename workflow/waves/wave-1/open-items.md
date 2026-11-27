@@ -29,6 +29,7 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
+| 37 | Step 5.0.1: the emulation program's system files (BIOS) must be loadable inside the console, perhaps through a folder "Other" that takes every kind of file | Reported 2026-11-27; research and questions to the owner |
 
 ### Others
 
@@ -55,6 +56,12 @@ never here.
 ## The owner's reports, in detail
 
 
+
+37. **The emulation program's system files** (owner, 2026-11-27, after closing step 4.9): "the BIOS must be loadable inside
+   Owneet, perhaps with a folder called Other (or Altro / Otro, etc.) that takes every kind of file". Today the emulation program
+   looks for them only in its own folder on the console's disk, which the user cannot reach without a keyboard and a PC
+   ([[step-5.0.1-optional-gaming-apps]]). To research (what the program and its parts need) and to agree with the owner
+   (where the folder is, how files get in, how the program finds them); a demo if the console shows something new.
 
 ## Decided, not built yet
 
