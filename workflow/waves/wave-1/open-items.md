@@ -29,7 +29,9 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
-| 37 | Step 5.0.1: the emulation program's system files (BIOS) must be loadable inside the console, perhaps through a folder "Other" that takes every kind of file | Reported 2026-11-27; research and questions to the owner |
+| 37 | Step 5.0.1: the emulation program's system files (BIOS) must be loadable inside the console, perhaps through a folder "Other" that takes every kind of file | Direction approved (2026-11-27): a folder "Other" on every disk, copied from a stick by the console; tested in the VM only. Demo next |
+| 38 | On a video or a song, A's prompt says "Play" as for a game (Italian "Gioca"), not "Play" for media ("Riproduci") | Reported 2026-11-27; after item 37 |
+| 39 | The apps need their own section, after the Library and before the Settings, like the games' with filters (All, Media, Games, Local, Online) | Reported 2026-11-27; demo after item 37 |
 
 ### Others
 
@@ -64,6 +66,21 @@ never here.
    (`emulation.cfg`) set none. Its parts look for their files by name, some in sub-folders (`dc/`, `kronos/`, `dolphin-emu/`);
    most are optional, a few required for some systems. To agree with the owner (where the folder is, how files get in, how the
    program finds them); a demo if the console shows something new.
+   **Approved (owner, 2026-11-27):** the direction proposed: a folder **"Other"** at the top of every disk and stick, as Videos and
+   Music, taking every kind of file and sub-folders; the console copies it from a stick to its own disk with its copy between disks;
+   the emulation program is told, when it starts, that the "Other" folder of the console's disk is its system folder; no new page,
+   "Other" shows in the copy (a demo first). Names (owner: "both, else your choice"): recognised `Other`, `Altro`, `Autre` /
+   `Autres`, `Otro`, `Andere` / `Sonstiges`; made by the console as `Other`, `Altro`, `Autres`, `Otro`, `Sonstiges` (the
+   assistant's choice). **Tested in the VM only** (owner): taking the system files of a console one does not own is illegal, so
+   the owner will not test it on the PC; the VM test uses files made up with the right names. Order: this first, then items 38 and
+   39 (owner).
+
+38. **A's prompt on a video or a song** (owner, 2026-11-27, a fix left from phase 5): it says "Gioca" (play a game); it should say
+   "Riproduci" (play media). In every language.
+
+39. **A section for the apps** (owner, 2026-11-27, a fix left from phase 5): after "Library" and before "Settings", laid out like
+   the games' library, with the filters "All", "Media", "Games", "Local", "Online" (their order: the assistant's choice). A demo
+   first ([[demo-before-code]]); LB / RB switch the sections ([[controller-input-map]]).
 
 ## Decided, not built yet
 
