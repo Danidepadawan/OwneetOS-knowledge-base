@@ -29,7 +29,7 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
-| 37 | Step 5.0.1: the emulation program's system files (BIOS) must be loadable inside the console, perhaps through a folder "Other" that takes every kind of file | Direction approved (2026-11-27): a folder "Other" on every disk, copied from a stick by the console; tested in the VM only. Demo next |
+| 37 | Step 5.0.1: the emulation program's system files (BIOS) must be loadable inside the console, perhaps through a folder "Other" that takes every kind of file | Direction approved (2026-11-27): a folder "Other" on every disk, copied from a stick by the console; tested in the VM only. Demo 5.0.1a ready: to approve |
 | 38 | On a video or a song, A's prompt says "Play" as for a game (Italian "Gioca"), not "Play" for media ("Riproduci") | Reported 2026-11-27; after item 37 |
 | 39 | The apps need their own section, after the Library and before the Settings, like the games' with filters (All, Media, Games, Local, Online) | Reported 2026-11-27; demo after item 37 |
 
@@ -74,6 +74,9 @@ never here.
    assistant's choice). **Tested in the VM only** (owner): taking the system files of a console one does not own is illegal, so
    the owner will not test it on the PC; the VM test uses files made up with the right names. Order: this first, then items 38 and
    39 (owner).
+   **Demo** `design/demos/5.0.1a-other-folder.html` (2026-11-27): the USB disk's window counts "Other", "Which ones to copy?" lists it
+   beside the games, a stick with only "Other" opens the same window; "Other" always goes to the console's disk, its files added,
+   one with the same name replaced, the stick's left as it is. To approve.
 
 38. **A's prompt on a video or a song** (owner, 2026-11-27, a fix left from phase 5): it says "Gioca" (play a game); it should say
    "Riproduci" (play media). In every language.
