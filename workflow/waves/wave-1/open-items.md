@@ -34,7 +34,6 @@ owner's.
 | 32 | Step 4.9: the user's own emulators are too little intuitive, not plug and play | Way B: demo 4.9d approved and built (owneet-frontend 0.44.0, owneetd 0.28.1, four cards out of git), on OWNEETLOG: to test |
 | 33 | Step 4.9: no sound in three emulators; one not full screen, its textures flicker | Full screen asked (0.44.2); the sound: the test log now records the streams (owneet-base 0.0.89), next test |
 | 34 | Step 4.9: fourth test, twelve emulators: sound, controller, bars, starts | Sixth test (2026-11-27): sound in every emulator; another game of E3's console does not flicker. E10 starts and is heard, its controls not read (no card): to propose |
-| 35 | A console game started while Steam is open: Steam comes in front and takes A (it started the last Steam game, twice) | owneetd 0.29.1 works in the owner's test (2026-11-27): to confirm |
 | 36 | While Steam is open behind the console, the controller does not work in a web app (only the pointer) | Cause found (the page read Steam's virtual controller); fixed: owneet-base 0.0.94, to test |
 
 ### Others
@@ -158,17 +157,6 @@ never here.
    then the controller worked again. A web app: heard, but the controller only as the pointer (item 36). The player not
    tried yet (the owner loads files first).
 
-35. **A console game started while Steam is open brings Steam in front** (owner, 2026-11-27, sixth test): starting E10's game
-   twice (from the library, then the emulator by itself) started Steam's last game instead. Steam was open behind the console
-   since a Steam game had ended. Log read (2026-11-27): one second after the console's game was started, Steam's controller log
-   activates the layout of its own window (app 769): gamescope had given Steam's window the focus; the next A reached Steam's
-   page of that game, on "Play". A console game is shown alone, without the home screen behind it, so that gamescope keeps its
-   last picture between its windows (2026-11-09, [[step-4.5-windows-games-proton]]); until the game's first window nothing in the
-   list has a window, and with Steam open gamescope falls back on Steam's window (hypothesis: gamescope's own choice, not
-   logged). Not from the changes of 2026-11-27 (sound, test log, Guide over the emulation program).
-   **Approved (owner, 2026-11-27) and built: owneetd 0.29.1:** until its first window a console game has the home screen behind
-   it; at its first window it goes alone, as before (`front`, `checkWindows`; `programEnded` counts both as "in front"). Go tests
-   pass (race detector on the apps). To test.
 
 36. **The controller does not work in a web app while Steam is open** (owner, 2026-11-27, sixth test): in the video app only the
    pointer worked. Log read (2026-11-27): from the moment the Steam game ended (16:56:54) and the console came in front, Steam's

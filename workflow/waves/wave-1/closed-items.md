@@ -1591,3 +1591,16 @@ found here. Newest closings are added at the end.
    card's text, the folder "Emulation" (also a place of the file manager), owneet-frontend 0.41.1. The moving: demo
    `4.9b-move-a-console` approved (owner, 2026-11-25) and built: owneet-frontend 0.42.0, owneetd 0.28.0, on OWNEETLOG.
    **Closed** (2026-11-27): the owner's test (2026-11-27) works: moving a console loses nothing, the card's text is right.
+35. **A console game started while Steam is open brings Steam in front** (owner, 2026-11-27, sixth test): starting E10's game
+   twice (from the library, then the emulator by itself) started Steam's last game instead. Steam was open behind the console
+   since a Steam game had ended. Log read (2026-11-27): one second after the console's game was started, Steam's controller log
+   activates the layout of its own window (app 769): gamescope had given Steam's window the focus; the next A reached Steam's
+   page of that game, on "Play". A console game is shown alone, without the home screen behind it, so that gamescope keeps its
+   last picture between its windows (2026-11-09, [[step-4.5-windows-games-proton]]); until the game's first window nothing in the
+   list has a window, and with Steam open gamescope falls back on Steam's window (hypothesis: gamescope's own choice, not
+   logged). Not from the changes of 2026-11-27 (sound, test log, Guide over the emulation program).
+   **Approved (owner, 2026-11-27) and built: owneetd 0.29.1:** until its first window a console game has the home screen behind
+   it; at its first window it goes alone, as before (`front`, `checkWindows`; `programEnded` counts both as "in front"). Go tests
+   pass (race detector on the apps). To test.
+   Works in the owner's test (2026-11-27, owneetd 0.29.1): E10's game started with Steam open behind the console, Steam did not
+   come in front (its controller log). **Closed** (2026-11-27, owner).
