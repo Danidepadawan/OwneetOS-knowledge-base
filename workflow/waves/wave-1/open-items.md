@@ -189,7 +189,9 @@ never here.
    controller log: its own window's layout never activated).
    E10 (the same test): with the emulator's Bluetooth setting turned off by the owner, its game starts and is heard, but its
    controls are not read: no card sets the emulated remote of that console (its emulator's own first settings are for a
-   keyboard and a mouse). A card for it: to propose to the owner.
+   keyboard and a mouse). A card for it: to propose to the owner. Researched (2026-11-27, owner: research first, the stick waits): its emulator's
+   remote takes an attachment (by default the one with a second stick), a pointer and a button that turns it sideways; one card
+   could cover most games. Proposal to the owner (one card, or a choice per console; the mapping; the input map first).
 
 ## Decided, not built yet
 
