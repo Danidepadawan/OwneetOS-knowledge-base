@@ -35,7 +35,7 @@ owner's.
 | 33 | Step 4.9: no sound in three emulators; one not full screen, its textures flicker | Full screen asked (0.44.2); the sound: the test log now records the streams (owneet-base 0.0.89), next test |
 | 34 | Step 4.9: fourth test, twelve emulators: sound, controller, bars, starts | Sixth test (2026-11-27): sound in every emulator; another game of E3's console does not flicker. E10 not tried yet (item 35) |
 | 35 | A console game started while Steam is open: Steam comes in front and takes A (it started the last Steam game, twice) | Fix approved and built: owneetd 0.29.1, to test |
-| 36 | While Steam is open behind the console, the controller does not work in a web app (only the pointer) | Cause not found yet: three hypotheses ruled out; questions to the owner, a test to plan |
+| 36 | While Steam is open behind the console, the controller does not work in a web app (only the pointer) | Cause not found yet: the page's view of the controllers now in the log (owneet-base 0.0.93); a targeted test on the stick |
 
 ### Others
 
@@ -183,6 +183,12 @@ never here.
    reads the controller only while its page has the focus; a click of the pointer gives it). The probe's snapshots (every
    ~20 s) never caught the web app in front. Asked the owner: whether the controller came back after a click in it, and whether
    it worked in the same app this morning after the Steam game.
+   The owner (2026-11-27): a click did not bring the controller back; this morning it worked after a Steam game, Steam open; after
+   a restart the app works perfectly: not the app. So the focus is ruled out too. **Built (2026-11-27):** the extension tells
+   owneet-bridge what the page sees of the controllers (the pads, whether their data flows, the page's focus, its own pauses for
+   the keyboard and the legend, whether its frame loop runs), only when it changes, and the bridge writes it in the journal;
+   owneet-base 0.0.93: the test log lists each controller's devices and the programs that hold them. Update stick made
+   (2026-11-27, with owneetd 0.29.1, 66 packages checked): the targeted test.
 
 ## Decided, not built yet
 
