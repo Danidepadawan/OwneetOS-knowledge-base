@@ -193,7 +193,8 @@ never here.
    remote takes an attachment (by default the one with a second stick), a pointer and a button that turns it sideways; one card
    could cover most games. Proposal to the owner (one card, or a choice per console; the mapping; the input map first).
    **Chosen (owner, 2026-11-27):** one card, the mapping as proposed, written first in [[controller-input-map]] with E2's.
-   **Built:** owneet-frontend 0.46.1 (the card, out of git). The update stick waits for the Arch archive (retried every 10 min).
+   **Built:** owneet-frontend 0.46.1 (the card, out of git). Update stick made (2026-11-27, at the second retry; 66 packages
+   checked, with owneet-base 0.0.94 for item 36): to test.
 
 ## Decided, not built yet
 
