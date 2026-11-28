@@ -32,7 +32,7 @@ owner's.
 | 37 | Step 5.0.1: the emulation program's system files (BIOS) must be loadable inside the console, perhaps through a folder "Other" that takes every kind of file | Direction approved (2026-11-27): a folder "Other" on every disk, copied from a stick by the console; demo 5.0.1a approved; built (owneetd 0.29.2, owneet-frontend 0.47.0): to test without system files |
 | 38 | On a video or a song, A's prompt says "Play" as for a game (Italian "Gioca"), not "Play" for media ("Riproduci") | Built: owneet-frontend 0.47.1 (seen in the preview), to test |
 | 40 | The Videos page: the selected video's last detail line (its subtitles) runs under the prompts | Found by the assistant in a preview (2026-11-28, German); asked |
-| 39 | The apps need their own section, after the Library and before the Settings, like the games' with filters (All, Media, Games, Local, Online) | Reported 2026-11-27; demo after item 37 |
+| 39 | The apps need their own section, after the Library and before the Settings, like the games' with filters (All, Media, Games, Local, Online) | Demo 5.7b ready (2026-11-28): to approve |
 
 ### Others
 
@@ -95,6 +95,12 @@ never here.
 39. **A section for the apps** (owner, 2026-11-27, a fix left from phase 5): after "Library" and before "Settings", laid out like
    the games' library, with the filters "All", "Media", "Games", "Local", "Online" (their order: the assistant's choice). A demo
    first ([[demo-before-code]]); LB / RB switch the sections ([[controller-input-map]]).
+   It replaces a choice of 2026-11-20 ([[step-5.7-apps-page]]: "no filters", the Apps page reached from the home). **Demo**
+   `design/demos/5.7b-apps-section.html` (2026-11-28, on the approved demo 5.7): a section "Apps" between Library and Settings;
+   the 5.7 page with the Library's row of filters, LT / RT through All, Games, Media, Local, Online with their counts (the
+   assistant's order: what an app is, then where it works); Games: Steam, the emulation program; Media: Videos, Music, the
+   streaming apps; Local: Videos, Music, the emulation program; Online: Steam, the streaming apps. B: back to Home, as on the
+   Library; X and Y do nothing; the home keeps its Apps grid, "All apps" opens the section. To approve.
 
 40. **The Videos page's details run under the prompts** (found by the assistant, 2026-11-28, preview of item 38 in German): in
    a season's list, the selected video's details (its length, audio and subtitle languages) end below the column, and the last
