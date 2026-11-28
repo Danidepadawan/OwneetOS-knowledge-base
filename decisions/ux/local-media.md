@@ -4,13 +4,15 @@ description: "Videos and Music: the media folders on every disk, Music's two vie
 area: ux
 status: active
 decided: 2026-11-02
-updated: 2026-11-12
+updated: 2026-11-28
 tags: [decision, ux, media]
 ---
 # Local videos and music
 
 - **Media folders:** a folder named `Videos` or `Music`, or its name in the console's language
-  (`Video`, `Musica`), at the top of any disk or USB stick and on the console's own disk, as the
+  (`Video`, `Musica`), or (owner, 2026-11-28) `Film` / `Movies` for the videos and `Songs` for the music, each name in the
+  five languages (`Vidéos`, `Vídeos`, `Films`, `Filme`, `Películas`; `Musik`, `Musique`, `Música`, `Canzoni`, `Brani`, `Chansons`,
+  `Canciones`, `Lieder`), at the top of any disk or USB stick and on the console's own disk, as the
   `Games` folder ([[games-on-disk]]). Everything inside counts, sub-folders included. Nothing else
   on the disks is searched.
 - **Music has two views:**
@@ -98,3 +100,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-11-04 | Demo 5.6 approved: Continue watching, a folder as a list beside its picture, Artists → albums → songs, untagged songs under "Unknown artist", another item moves the player to it, Guide shows the console where it was with the item marked "Playing", mpv's own saved positions and subtitles, the player's display and music's screen, a USB disk removed stops the player. |
 | 2026-11-11 | Autoplay on Y in the player too, as in the Videos page; the player's subtitles on Menu (owner, after testing sub-step 5). |
 | 2026-11-12 | One preferred audio and subtitle language for every video: the last chosen with X and Menu (subtitles also "off"), remembered on the console; a video without it keeps its own default (owner, closing step 5.6). |
+| 2026-11-28 | More names of the media folders: Film / Movies for the videos, Songs for the music, with their translations, and Videos / Music in every language (owner). |

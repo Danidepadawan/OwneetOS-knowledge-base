@@ -29,7 +29,10 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
-| 41 | A USB stick with videos and music: the console does not offer to copy them; the stick taken out while mounted | Logs read (2026-11-28): no copy of media is built (6.6: games first, media later); "Movies" is not a videos folder's name; FAT left dirty twice. Asked |
+| 41 | A USB stick with videos and music: the console does not offer to copy them; the stick taken out while mounted | The owner's answers (2026-11-28): items 42-44; more folder names: built (owneet-frontend, Media.cpp), to test |
+| 42 | The Apps section: the disks and a sort, as in the Library | Asked 2026-11-28: demo 5.7c |
+| 43 | Videos and music copied from a USB stick, as games and "Other" | Asked 2026-11-28: demo 6.6f |
+| 44 | Settings → Advanced: remove a disk safely, confirmed by a notice | Asked 2026-11-28: demo 6.12 |
 | 37 | Step 5.0.1: the emulation program's system files (BIOS) must be loadable inside the console, perhaps through a folder "Other" that takes every kind of file | Direction approved (2026-11-27): a folder "Other" on every disk, copied from a stick by the console; demo 5.0.1a approved; built (owneetd 0.29.2, owneet-frontend 0.47.0): to test without system files |
 | 38 | On a video or a song, A's prompt says "Play" as for a game (Italian "Gioca"), not "Play" for media ("Riproduci") | Built: owneet-frontend 0.47.1 (seen in the preview); update stick ready: to test |
 | 40 | The Videos page: the selected video's last detail line (its subtitles) runs under the prompts | The owner's choice (2026-11-28): the picture smaller; built: owneet-frontend 0.48.1; update stick ready: to test |
@@ -152,6 +155,12 @@ never here.
    mounted (the FAT damage the owner repaired earlier the same day may come from that). Asked the owner: whether media should be
    offered for copy (a new feature, a demo first), whether `Movies` (and other common names) should count as a videos folder,
    and how a stick is taken out safely on the console.
+   **The owner (2026-11-28):** (1) the disks and a sort in the Apps section, as in the Library (item 42); (2) videos and music
+   copied too, "otherwise there is no sense in having them local" (item 43); (3) Settings → Advanced: remove a disk safely,
+   confirmed by a notice (item 44); (4) `Film`, `Movies` count as a videos folder and `Songs` as a music folder, with their
+   translations. **(4) built:** videos `Videos`, `Video`, `Vidéos`, `Vídeos`, `Movies`, `Film`, `Films`, `Filme`, `Películas`;
+   music `Music`, `Musica`, `Musik`, `Musique`, `Música`, `Songs`, `Canzoni`, `Brani`, `Chansons`, `Canciones`, `Lieder` (the German,
+   French and Spanish names of Videos and Music were missing too); a C++ test. (1)-(3): demos first ([[demo-before-code]]).
 
 ## Decided, not built yet
 
