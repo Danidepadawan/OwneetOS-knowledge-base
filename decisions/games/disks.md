@@ -4,7 +4,7 @@ description: "Automatic mounting of every disk, read-only dirty NTFS, moving gam
 area: games
 status: active
 decided: 2026-10-03
-updated: 2026-11-27
+updated: 2026-11-28
 legacy: "PROJECT_RULES.md §6 (mounting, moving)"
 tags: [decision, games, disks]
 ---
@@ -41,6 +41,11 @@ tags: [decision, games, disks]
   2026-11-10); then, and whenever owneetd stops, the copy and its check stop, the partial copy is removed
   and the game stays where it was ([[user-data]]).
 - The library shows the disks with their free space and notices ([[home-and-library]]).
+- **Removing a disk safely** (owner, 2026-11-28, [[open-items]] 44, approved demo 6.12): Settings → Advanced → "Remove a disk
+  safely" lists the USB disks and sticks with their free space (the disks inside the console are not listed); one that cannot
+  go now is off and says why (one of its games is open; a copy to or from it is going on). A on a disk unmounts it and a
+  notice says "You can unplug …" and "To use it again, unplug it and plug it back in". The unmount is never forced: a disk
+  something else still uses stays mounted and the console says so. With no USB disk the row says "No disk to remove".
 - **Until step 6.5** (owner, 2026-10-15): step 4.3 mounts external disks automatically, read only,
   just enough to read the games on them; the full mounting stays in step 6.5.
 - **How (owner, 2026-11-01, step 6.5):** OwneetOS's own small mounter grows (the udev rule and the
@@ -101,3 +106,5 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-11-28 | The emulation program's system files from every disk's "Other", the console's disk first (owner). |
 | 2026-11-28 | Each disk's "Other" a place of the file manager, opened and its files deleted there (owner). |
 | 2026-11-28 | Every disk's "Other" for the system files taken back: the console's disk only (owner). |
+| 2026-11-28 | A USB disk's videos and music folders copied as its "Other" (demo 6.6f, owner, open item 43). |
+| 2026-11-28 | Settings → Advanced → "Remove a disk safely": the USB disks, one in use off with why, A unmounts it, a notice (demo 6.12, owner, open item 44). |

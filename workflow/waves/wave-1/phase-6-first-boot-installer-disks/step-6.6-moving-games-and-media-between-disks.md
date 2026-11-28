@@ -203,3 +203,6 @@ Up: [[phase-6-first-boot-installer-disks]] · Status: **done**
 - **The read-only case, in the test VM (2026-11-17, [[open-items]] 3c):** an NTFS USB disk with Windows' Fast Startup
   left on was mounted read only (`windows`); a copy asked with its original's removal copied the game identically and
   left the original untouched (owneetd warns, the move counts as done).
+- **Media (owner, 2026-11-28, [[open-items]] 43, demo 6.6f):** a USB disk's videos and music folders are copied as its folder
+  "Other", each into the destination's folder of the same kind ([[local-media]]). Built (2026-11-29): owneetd 0.30.0,
+  owneet-frontend 0.48.6.

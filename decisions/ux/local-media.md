@@ -14,7 +14,12 @@ tags: [decision, ux, media]
   five languages (`Vidéos`, `Vídeos`, `Films`, `Filme`, `Películas`; `Musik`, `Musique`, `Música`, `Canzoni`, `Brani`, `Chansons`,
   `Canciones`, `Lieder`), at the top of any disk or USB stick and on the console's own disk, as the
   `Games` folder ([[games-on-disk]]). Everything inside counts, sub-folders included. Nothing else
-  on the disks is searched.
+  on the disks is searched. **A USB disk's media folders are copied as its folder "Other"** (owner, 2026-11-28, [[open-items]]
+  43, approved demo 6.6f, [[disks]]): the window of a USB disk plugged in names them ("3 games, Videos, Music and Other");
+  each is a row of "What to copy?", then the disk, as for games; it goes into that disk's folder of the same kind (one made in
+  the console's language when there is none: `Video`, `Musica`...), its files added to those there; one question first for all
+  the files with the same names (Keep both, or Replace them). A USB disk with only media folders: "Watch and listen to them
+  from the USB disk, or copy them to the console to have them without it too", Copy to the console or Not now.
 - **Music has two views:**
   - **by folder:** the folders as they are on the disk;
   - **by artist and album:** built from the songs' own tags. It is read **only when the user
@@ -101,3 +106,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-11-11 | Autoplay on Y in the player too, as in the Videos page; the player's subtitles on Menu (owner, after testing sub-step 5). |
 | 2026-11-12 | One preferred audio and subtitle language for every video: the last chosen with X and Menu (subtitles also "off"), remembered on the console; a video without it keeps its own default (owner, closing step 5.6). |
 | 2026-11-28 | More names of the media folders: Film / Movies for the videos, Songs for the music, with their translations, and Videos / Music in every language (owner). |
+| 2026-11-28 | A USB disk's videos and music folders copied as its "Other": rows of "What to copy?", into the disk's folder of the same kind, one question for the same names (demo 6.6f, owner, open item 43). |

@@ -26,7 +26,10 @@ tags: [decision, ux]
   Settings, the Apps page with the Library's row of filters: **All, Games, Media, Local, Online**, each with its count. Games:
   the store (Steam) and the emulation program; Media: Videos, Music and the streaming apps; Local (works without the
   internet): Videos, Music and the emulation program; Online: the store and the streaming apps. A new app gets its kinds in the
-  catalogue.
+  catalogue. **Its disks and its sort** (owner, 2026-11-28, [[open-items]] 42, approved demo 5.7c): the Library's disks at the
+  right of the title (up from the first row, A their window); Y sorts the apps: Default order (the order above), Name, Most
+  used (each opening from the console, as the home counts them); the sort is shown at the right of the filters and kept; a new
+  sort selects the first app.
 - **Library disks:** up to two disks shown in the header; with three or more, one summary. The disks
   are reached with up from the first row and A opens a window listing every disk with its free
   space and notices (demo 3.7, review 2).
@@ -61,3 +64,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-11-20 | Step 5.7, after the demo (owner): the built-in apps (Videos, Music, the store) first, then the web apps; with six apps or fewer a missing app keeps its place; with more than six the installed ones come before the missing ones. |
 | 2026-11-20 | Step 5.7 (owner): from the seventh installed app the home shows the five most used apps (each opening from the console counts, all time); with six installed or fewer its places stay fixed; the Apps page keeps the fixed order. |
 | 2026-11-28 | The Apps section (demo 5.7b): between Library and Settings, the Apps page with filters All, Games, Media, Local, Online; "All apps" on the home opens it; it replaces the Apps page of Home without filters (owner, open item 39). |
+| 2026-11-28 | The Apps section's disks and sort (demo 5.7c): the Library's disks, Y sorts by default order, name or most used (owner, open item 42). |

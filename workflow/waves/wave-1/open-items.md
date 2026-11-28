@@ -30,9 +30,9 @@ owner's.
 | # | What | Where it stands |
 |---|---|---|
 | 41 | A USB stick with videos and music: the console does not offer to copy them; the stick taken out while mounted | The owner's answers (2026-11-28): items 42-44; more folder names: built (owneet-frontend 0.48.3), to test |
-| 42 | The Apps section: the disks and a sort, as in the Library | Demo 5.7c approved (2026-11-28): to build |
-| 43 | Videos and music copied from a USB stick, as games and "Other" | Demo 6.6f approved (2026-11-28): to build |
-| 44 | Settings → Advanced: remove a disk safely, confirmed by a notice | Demo 6.12 approved (2026-11-28): to build |
+| 42 | The Apps section: the disks and a sort, as in the Library | Demo 5.7c approved (2026-11-28); built: owneet-frontend 0.48.6 (seen in the preview): to test |
+| 43 | Videos and music copied from a USB stick, as games and "Other" | Demo 6.6f approved (2026-11-28); built: owneetd 0.30.0, owneet-frontend 0.48.6 (seen in the preview): to test |
+| 44 | Settings → Advanced: remove a disk safely, confirmed by a notice | Demo 6.12 approved (2026-11-28); built: owneet-base 0.0.95, owneetd 0.30.0, owneet-frontend 0.48.6 (seen in the preview): to test |
 | 37 | Step 5.0.1: the emulation program's system files (BIOS) must be loadable inside the console, perhaps through a folder "Other" that takes every kind of file | Direction approved (2026-11-27): a folder "Other" on every disk, copied from a stick by the console; demo 5.0.1a approved; built (owneetd 0.29.2, owneet-frontend 0.47.0): to test without system files |
 | 38 | On a video or a song, A's prompt says "Play" as for a game (Italian "Gioca"), not "Play" for media ("Riproduci") | Built: owneet-frontend 0.47.1 (seen in the preview); update stick ready: to test |
 | 40 | The Videos page: the selected video's last detail line (its subtitles) runs under the prompts | The owner's choice (2026-11-28): the picture smaller; built: owneet-frontend 0.48.1; update stick ready: to test |
@@ -161,6 +161,24 @@ never here.
    translations. **(4) built:** videos `Videos`, `Video`, `Vidéos`, `Vídeos`, `Movies`, `Film`, `Films`, `Filme`, `Películas`;
    music `Music`, `Musica`, `Musik`, `Musique`, `Música`, `Songs`, `Canzoni`, `Brani`, `Chansons`, `Canciones`, `Lieder` (the German,
    French and Spanish names of Videos and Music were missing too); a C++ test. (1)-(3): demos first ([[demo-before-code]]).
+
+42. **The Apps section's disks and sort** (owner, 2026-11-28; demo 5.7c approved the same day). **Built: owneet-frontend
+   0.48.6** (2026-11-29): the Library's disks at the right of the title (up from the first row; A their window), Y the sort's
+   window (Default order, Name, Most used), the sort at the right of the filters, kept in the theme's memory; a new sort
+   selects the first app. Node test of the sorts; preview `apps-disks-sort.txt`.
+
+43. **Videos and music copied from a USB stick** (owner, 2026-11-28; demo 6.6f approved the same day). **Built: owneetd 0.30.0,
+   owneet-frontend 0.48.6** (2026-11-29): owneetd copies a disk's videos and music folders as its "Other" (the "kept folders":
+   staging copy, check, files merged into the destination's folder of the same kind, a new one named in the console's
+   language); the interface lists them in the USB disk's window and in "What to copy?", one question for the same names of all
+   the folders, the Videos and Music pages read again after the copy. Go and C++ tests; preview `media-folders-copy.txt`.
+
+44. **Removing a disk safely** (owner, 2026-11-28; demo 6.12 approved the same day). **Built: owneet-base 0.0.95, owneetd
+   0.30.0, owneet-frontend 0.48.6** (2026-11-29): Settings → Advanced → "Remove a disk safely"; owneetd starts the root unit
+   `owneet-eject@<kernel name>.service` (polkit: the console user, start only), which unmounts the USB disk without force
+   (`owneet-mount eject`) and waits for its end; the notice "You can unplug …"; no "disk unplugged" notice for it. Not in the
+   demo, said to the owner: when something else still uses the disk (e.g. a video playing from it) it stays mounted and a
+   toast says "… cannot be removed now: something is still using it". Go tests; preview `remove-disk.txt`.
 
 ## Decided, not built yet
 

@@ -50,3 +50,6 @@ Up: [[phase-6-first-boot-installer-disks]] · Status: **done**
   (`tools/preview-steps/saves-read-only.txt`). **Step 6.5 done (owner, 2026-11-01).** Later, as
   the step says: "Safely remove" for USB disks in the Disks window.
 
+- **"Safely remove" (owner, 2026-11-28, [[open-items]] 44, demo 6.12):** in Settings → Advanced → "Remove a disk safely"
+  rather than the Disks window. Built (2026-11-29): `owneet-mount eject`, run by `owneet-eject@<kernel name>.service`, which
+  polkit lets the console user start; the unmount is never forced ([[disks]]).
