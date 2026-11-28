@@ -29,7 +29,7 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
-| 37 | Step 5.0.1: the emulation program's system files (BIOS) must be loadable inside the console, perhaps through a folder "Other" that takes every kind of file | Direction approved (2026-11-27): a folder "Other" on every disk, copied from a stick by the console; tested in the VM only. Demo 5.0.1a ready: to approve |
+| 37 | Step 5.0.1: the emulation program's system files (BIOS) must be loadable inside the console, perhaps through a folder "Other" that takes every kind of file | Direction approved (2026-11-27): a folder "Other" on every disk, copied from a stick by the console; demo 5.0.1a approved; built (owneetd 0.29.2, owneet-frontend 0.47.0): to test without system files |
 | 38 | On a video or a song, A's prompt says "Play" as for a game (Italian "Gioca"), not "Play" for media ("Riproduci") | Reported 2026-11-27; after item 37 |
 | 39 | The apps need their own section, after the Library and before the Settings, like the games' with filters (All, Media, Games, Local, Online) | Reported 2026-11-27; demo after item 37 |
 
@@ -78,7 +78,14 @@ never here.
    is for ("OwneetOS does not handle the files in this folder by itself"; the user guide says it); the disk chosen as for games
    (the emulation program still reads only the console disk's one: the guide says so); a question for files with the same names,
    "Keep both" (a new name) or "Replace them"; "Remove the original" as for games. Remade on the approved demo 6.6c with them.
-   To approve.
+   **Approved (owner, 2026-11-28).** **Built (2026-11-28): owneetd 0.29.2, owneet-frontend 0.47.0.** owneetd copies a USB disk's
+   "Other" as a game into the destination's own: first into a hidden folder on the same disk, checked there, then each file put
+   in place (replacing one with the same name, or beside it with a new name, "name (2).ext"); a stopped or failed copy never
+   touches what was there; `POST /v1/moves/same` tells the files with the same names (Go tests). `owneet-emulation-run` gives the
+   emulation program the console disk's "Other" as its system folder (its own help: several settings files joined by "|").
+   The interface: the USB disk's window and "What to copy?" with "Other", a disk with only "Other", the question for the same
+   names, five languages (a C++ test; previews `other-folder.txt`, `other-folder-xl.txt` in German XL). No system file is ever
+   used to test it: the copy can be tried with any files, and the program's own settings show its system folder.
 
 38. **A's prompt on a video or a song** (owner, 2026-11-27, a fix left from phase 5): it says "Gioca" (play a game); it should say
    "Riproduci" (play media). In every language.

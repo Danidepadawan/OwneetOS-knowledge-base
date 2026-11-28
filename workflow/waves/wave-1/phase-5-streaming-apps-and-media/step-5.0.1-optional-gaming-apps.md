@@ -37,4 +37,7 @@ The second half of step 5.0 (split on 2026-10-14; the first half is
 - **Tested (owner, 2026-11-27):** the app is shown, installed, opened full screen with the controller; games load from the disks
   and are heard; Guide short opens its menu, held goes to the console with its sound silenced and back; quitting it goes back to
   the console; removed and installed again. The removal's text approved. Steam and YouTube work as before.
-- **To do:** Steam's part.
+- **The emulation program's system files (owner, 2026-11-27, [[open-items]] 37):** a folder "Other" on every disk ([[disks]]),
+  copied from a USB disk by the console (approved demo 5.0.1a); the program reads its system files from the console disk's one.
+  Built 2026-11-28 (owneetd 0.29.2, owneet-frontend 0.47.0); tested without system files (owner: they are never used for tests).
+- **To do:** the test of the folder "Other"; Steam's part.
