@@ -32,7 +32,7 @@ owner's.
 | 37 | Step 5.0.1: the emulation program's system files (BIOS) must be loadable inside the console, perhaps through a folder "Other" that takes every kind of file | Direction approved (2026-11-27): a folder "Other" on every disk, copied from a stick by the console; demo 5.0.1a approved; built (owneetd 0.29.2, owneet-frontend 0.47.0): to test without system files |
 | 38 | On a video or a song, A's prompt says "Play" as for a game (Italian "Gioca"), not "Play" for media ("Riproduci") | Built: owneet-frontend 0.47.1 (seen in the preview), to test |
 | 40 | The Videos page: the selected video's last detail line (its subtitles) runs under the prompts | Found by the assistant in a preview (2026-11-28, German); the owner asks it explained before any work |
-| 39 | The apps need their own section, after the Library and before the Settings, like the games' with filters (All, Media, Games, Local, Online) | Demo 5.7b approved (2026-11-28): to build |
+| 39 | The apps need their own section, after the Library and before the Settings, like the games' with filters (All, Media, Games, Local, Online) | Built: owneet-frontend 0.48.0 (2026-11-28), to test |
 
 ### Others
 
@@ -102,10 +102,18 @@ never here.
    streaming apps; Local: Videos, Music, the emulation program; Online: Steam, the streaming apps. B: back to Home, as on the
    Library; X and Y do nothing; the home keeps its Apps grid, "All apps" opens the section. **Approved (owner, 2026-11-28).**
    The update stick waits for it (owner: everything tested together).
+   **Built (2026-11-28): owneet-frontend 0.48.0.** The section with the Apps page and the filters (an app's kinds from the
+   catalogue's kind: a program is local games, a web app online media); the selection kept when the app is still shown; Videos
+   and Music opened from it come back to it; "All apps" opens it. **B opens the quick menu** with the prompt "Menu", as on the
+   Library and the home (the demo had B back to Home, a demo shortcut; its prompt "Menu" and "as on the Library" were built):
+   said to the owner. Node tests; previews `apps-section.txt`, `apps-section-xl.txt` (German, larger text).
 
 40. **The Videos page's details run under the prompts** (found by the assistant, 2026-11-28, preview of item 38 in German): in
    a season's list, the selected video's details (its length, audio and subtitle languages) end below the column, and the last
    line ("Untertitel: Englisch, Italienisch") is drawn under the prompts at the bottom. Not from item 38. Asked the owner.
+   Checked (2026-11-28): at text size M everything fits (preview `media-details-it.txt`); it happens at the larger sizes (XL).
+   Explained to the owner with both screenshots, three ways proposed: the picture smaller when the text is large (recommended,
+   nothing lost), the lines cut with "…", or the season's lines hidden at the larger sizes.
 
 ## Decided, not built yet
 

@@ -47,8 +47,9 @@ section goes to the last, down on the last to the first; owner, 2026-10-16).
 filters): a top-level section between Library and Settings, so **LB / RB go through four sections** (Home, Library, Apps,
 Settings); "All apps" on the home opens it. The same buttons as the home's Apps grid: **A** opens the selected app, or installs
 a missing one (its confirmation, then progress on the tile); **Menu** opens its options (Remove; on Steam's tile, close Steam
-while it runs); **LT / RT** go through its filters (All, Games, Media, Local, Online), as on the Library; **B** goes back to
-Home, as on the Library; the right stick scrolls; X and Y do nothing.
+while it runs); **LT / RT** go through its filters (All, Games, Media, Local, Online), as on the Library; **B** opens the
+quick menu ("Menu"), as on the Library and the home; the right stick scrolls; X and Y do nothing. (The demo 5.7b took B back
+to Home, a shortcut of the demos; the prompt it shows, "Menu", and "as on the Library" are what was built.)
 
 While a game or app is running, the system intercepts **only** the Guide button; every other input
 goes to the game.
@@ -243,4 +244,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-11-25 | Pointer: on by itself when the user opens an emulator of theirs without a game, for all its windows until it ends (owner, step 4.9). |
 | 2026-11-27 | Guide over the emulation program, as over Steam: a short press opens its menu (asked by owneetd; the program never sees Guide), holding 1 s comes back to the console (owner). |
 | 2026-11-27 | The user's own emulators the console recognises: their controls written as the original controllers' (owner); the remote with a pointer and an attachment: one setting for every game, the pointer on the right stick, R3 turns it sideways (owner, open item 34). |
-| 2026-11-28 | The Apps section between Library and Settings (LB / RB through four sections), LT / RT its filters, B back to Home as on the Library (owner, demo 5.7b). |
+| 2026-11-28 | The Apps section between Library and Settings (LB / RB through four sections), LT / RT its filters, B the quick menu as on the Library (owner, demo 5.7b). |
