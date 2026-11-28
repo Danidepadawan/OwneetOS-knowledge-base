@@ -83,7 +83,11 @@ never here.
    "Other" as a game into the destination's own: first into a hidden folder on the same disk, checked there, then each file put
    in place (replacing one with the same name, or beside it with a new name, "name (2).ext"); a stopped or failed copy never
    touches what was there; `POST /v1/moves/same` tells the files with the same names (Go tests). The owner (2026-11-28): system files on another disk (the SATA one) should work too: proposed, a folder of links
-   made at each start of the program from every disk's "Other" (the console's disk first); asked. `owneet-emulation-run` gives the
+   made at each start of the program from every disk's "Other" (the console's disk first). The owner (2026-11-28): yes, as
+   he had asked before (the choice of the disk was meant for the program too). **Built: owneetd 0.29.3:** at each start a
+   folder on the console's disk (`~/.local/share/owneet/emulation-system`) gets a link to every file of every disk's "Other",
+   sub-folders kept; the console's disk first, then the other disks by name; links of disks no longer there go; what the
+   program writes there stays; tried with a pretend program (three disks, a name on two, a disk taken out). `owneet-emulation-run` gives the
    emulation program the console disk's "Other" as its system folder (its own help: several settings files joined by "|").
    The interface: the USB disk's window and "What to copy?" with "Other", a disk with only "Other", the question for the same
    names, five languages (a C++ test; previews `other-folder.txt`, `other-folder-xl.txt` in German XL). No system file is ever
