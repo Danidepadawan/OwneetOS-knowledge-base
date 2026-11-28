@@ -106,7 +106,7 @@ never here.
    **Taken back (owner, 2026-11-28): "let's be content with the BIOS on the internal disk".** **Built: owneetd 0.29.4:** the
    console disk's "Other" only, as at 0.29.2; the link folder 0.29.3 made is emptied of its links and removed once empty;
    with no "Other" there the program gets "default" (its own choice; its documentation), also over the folder an earlier start
-   had saved in its settings. `owneet-emulation-run` gives the
+   had saved in its settings. Update stick made again (2026-11-28, owneetd 0.29.4, 66 packages checked). `owneet-emulation-run` gives the
    emulation program the console disk's "Other" as its system folder (its own help: several settings files joined by "|").
    The interface: the USB disk's window and "What to copy?" with "Other", a disk with only "Other", the question for the same
    names, five languages (a C++ test; previews `other-folder.txt`, `other-folder-xl.txt` in German XL). No system file is ever
