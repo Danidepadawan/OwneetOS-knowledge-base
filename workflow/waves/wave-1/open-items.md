@@ -82,7 +82,8 @@ never here.
    **Approved (owner, 2026-11-28).** **Built (2026-11-28): owneetd 0.29.2, owneet-frontend 0.47.0.** owneetd copies a USB disk's
    "Other" as a game into the destination's own: first into a hidden folder on the same disk, checked there, then each file put
    in place (replacing one with the same name, or beside it with a new name, "name (2).ext"); a stopped or failed copy never
-   touches what was there; `POST /v1/moves/same` tells the files with the same names (Go tests). `owneet-emulation-run` gives the
+   touches what was there; `POST /v1/moves/same` tells the files with the same names (Go tests). The owner (2026-11-28): system files on another disk (the SATA one) should work too: proposed, a folder of links
+   made at each start of the program from every disk's "Other" (the console's disk first); asked. `owneet-emulation-run` gives the
    emulation program the console disk's "Other" as its system folder (its own help: several settings files joined by "|").
    The interface: the USB disk's window and "What to copy?" with "Other", a disk with only "Other", the question for the same
    names, five languages (a C++ test; previews `other-folder.txt`, `other-folder-xl.txt` in German XL). No system file is ever
