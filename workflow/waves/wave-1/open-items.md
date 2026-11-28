@@ -31,7 +31,7 @@ owner's.
 |---|---|---|
 | 37 | Step 5.0.1: the emulation program's system files (BIOS) must be loadable inside the console, perhaps through a folder "Other" that takes every kind of file | Direction approved (2026-11-27): a folder "Other" on every disk, copied from a stick by the console; demo 5.0.1a approved; built (owneetd 0.29.2, owneet-frontend 0.47.0): to test without system files |
 | 38 | On a video or a song, A's prompt says "Play" as for a game (Italian "Gioca"), not "Play" for media ("Riproduci") | Built: owneet-frontend 0.47.1 (seen in the preview); update stick ready: to test |
-| 40 | The Videos page: the selected video's last detail line (its subtitles) runs under the prompts | The owner's choice (2026-11-28): the picture smaller; built: owneet-frontend 0.48.1, to test |
+| 40 | The Videos page: the selected video's last detail line (its subtitles) runs under the prompts | The owner's choice (2026-11-28): the picture smaller; built: owneet-frontend 0.48.1; update stick ready: to test |
 | 39 | The apps need their own section, after the Library and before the Settings, like the games' with filters (All, Media, Games, Local, Online) | Built: owneet-frontend 0.48.0 (2026-11-28); update stick ready: to test |
 
 ### Others
