@@ -95,7 +95,10 @@ never here.
    **The owner: fix it all** (2026-11-28). **Built: owneet-frontend 0.48.2:** each disk's "Other" is a place of the file
    manager ("Other · disk"), opened as the games and Emulation folders are, its items deleted after the question (as the
    Emulation folder was added in 4.9, no demo of its own; preview `file-manager-other.txt`). Update stick made again (2026-11-28,
-   owneetd 0.29.3, owneet-frontend 0.48.2, 66 packages checked): every test of items 37-40 again. `owneet-emulation-run` gives the
+   owneetd 0.29.3, owneet-frontend 0.48.2, 66 packages checked): every test of items 37-40 again.
+   **Test (owner, 2026-11-28):** steps 1-4 and 6 passed (the copy to the SATA disk, keep both, replace, removing the original,
+   the file manager's place and its deletion). Step 5 (the program's system folder): the owner could not find the setting;
+   its path given more precisely (the program's own labels checked in its shipped binary: "System/BIOS", "Sistema/BIOS"). `owneet-emulation-run` gives the
    emulation program the console disk's "Other" as its system folder (its own help: several settings files joined by "|").
    The interface: the USB disk's window and "What to copy?" with "Other", a disk with only "Other", the question for the same
    names, five languages (a C++ test; previews `other-folder.txt`, `other-folder-xl.txt` in German XL). No system file is ever
