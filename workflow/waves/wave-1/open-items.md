@@ -29,10 +29,10 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
-| 41 | A USB stick with videos and music: the console does not offer to copy them; the stick taken out while mounted | The owner's answers (2026-11-28): items 42-44; more folder names: built (owneet-frontend, Media.cpp), to test |
-| 42 | The Apps section: the disks and a sort, as in the Library | Asked 2026-11-28: demo 5.7c |
-| 43 | Videos and music copied from a USB stick, as games and "Other" | Asked 2026-11-28: demo 6.6f |
-| 44 | Settings → Advanced: remove a disk safely, confirmed by a notice | Asked 2026-11-28: demo 6.12 |
+| 41 | A USB stick with videos and music: the console does not offer to copy them; the stick taken out while mounted | The owner's answers (2026-11-28): items 42-44; more folder names: built (owneet-frontend 0.48.3), to test |
+| 42 | The Apps section: the disks and a sort, as in the Library | Demo `5.7c-apps-disks-sort.html` ready (2026-11-28): to approve |
+| 43 | Videos and music copied from a USB stick, as games and "Other" | Demo `6.6f-copy-videos-music.html` ready (2026-11-28): to approve |
+| 44 | Settings → Advanced: remove a disk safely, confirmed by a notice | Demo `6.12-remove-disk-safely.html` ready (2026-11-28): to approve |
 | 37 | Step 5.0.1: the emulation program's system files (BIOS) must be loadable inside the console, perhaps through a folder "Other" that takes every kind of file | Direction approved (2026-11-27): a folder "Other" on every disk, copied from a stick by the console; demo 5.0.1a approved; built (owneetd 0.29.2, owneet-frontend 0.47.0): to test without system files |
 | 38 | On a video or a song, A's prompt says "Play" as for a game (Italian "Gioca"), not "Play" for media ("Riproduci") | Built: owneet-frontend 0.47.1 (seen in the preview); update stick ready: to test |
 | 40 | The Videos page: the selected video's last detail line (its subtitles) runs under the prompts | The owner's choice (2026-11-28): the picture smaller; built: owneet-frontend 0.48.1; update stick ready: to test |
