@@ -63,7 +63,7 @@ Guard: [[user-data]]. Steps: [[step-6.5-automatic-disk-mounting]],
   stick's getting a new name, or "Replace them"; owner, 2026-11-27). OwneetOS does not handle its files by itself; the user guide
   says what it is for. The emulation program reads its system files from every disk's "Other" (owner, 2026-11-28; the console's disk first,
   [[users-own-emulators]]).
-  No page of its own (demo 5.0.1a).
+  No page of its own (demo 5.0.1a); a place of the file manager on each disk (owner, 2026-11-28).
 - **Other disks (owner, 2026-11-07):** erased and prepared for games with the controller, in the installer and in Settings → Disks, after a clear warning and the final confirmation ([[step-6.7-preparing-other-disks]]).
 - **Disks for games are Steam libraries too (owner, 2026-11-08; how, 2026-11-09):** Steam's interface for the controller
   has no way to add a disk. Every disk **the console prepared for games**, mounted read-write, is written by owneetd into
@@ -99,3 +99,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-11-27 | A folder "Other" on every disk, every kind of file, copied from a stick by the console; the emulation program's system files read from the console disk's one; its names in the five languages (owner). |
 | 2026-11-27 | "Other" copied as a game: the disk chosen, the original's switch, one question for files with the same names; no word on its use in the console (the guide says it) (owner). |
 | 2026-11-28 | The emulation program's system files from every disk's "Other", the console's disk first (owner). |
+| 2026-11-28 | Each disk's "Other" a place of the file manager, opened and its files deleted there (owner). |

@@ -91,7 +91,10 @@ never here.
    **Test (owner, 2026-11-28), step 2:** "in the file manager I see nothing". The console's file manager has no place for
    "Other" (6.11, 4.9: games folders, Windows data, logs, Steam's leftovers, Emulation): the test asked something it cannot
    show (the assistant's error, not checked before writing it). To check through the test log's disk listing at the next
-   start; proposed to the owner: a place "Other" per disk in the file manager (open, delete), a demo first; asked. `owneet-emulation-run` gives the
+   start. The log (2026-11-28): both copies to the SATA disk worked ("folder Other copied", the second keeping both).
+   **The owner: fix it all** (2026-11-28). **Built: owneet-frontend 0.48.2:** each disk's "Other" is a place of the file
+   manager ("Other · disk"), opened as the games and Emulation folders are, its items deleted after the question (as the
+   Emulation folder was added in 4.9, no demo of its own; preview `file-manager-other.txt`). `owneet-emulation-run` gives the
    emulation program the console disk's "Other" as its system folder (its own help: several settings files joined by "|").
    The interface: the USB disk's window and "What to copy?" with "Other", a disk with only "Other", the question for the same
    names, five languages (a C++ test; previews `other-folder.txt`, `other-folder-xl.txt` in German XL). No system file is ever
