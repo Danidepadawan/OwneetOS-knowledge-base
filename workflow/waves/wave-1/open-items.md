@@ -87,7 +87,11 @@ never here.
    he had asked before (the choice of the disk was meant for the program too). **Built: owneetd 0.29.3:** at each start a
    folder on the console's disk (`~/.local/share/owneet/emulation-system`) gets a link to every file of every disk's "Other",
    sub-folders kept; the console's disk first, then the other disks by name; links of disks no longer there go; what the
-   program writes there stays; tried with a pretend program (three disks, a name on two, a disk taken out). `owneet-emulation-run` gives the
+   program writes there stays; tried with a pretend program (three disks, a name on two, a disk taken out).
+   **Test (owner, 2026-11-28), step 2:** "in the file manager I see nothing". The console's file manager has no place for
+   "Other" (6.11, 4.9: games folders, Windows data, logs, Steam's leftovers, Emulation): the test asked something it cannot
+   show (the assistant's error, not checked before writing it). To check through the test log's disk listing at the next
+   start; proposed to the owner: a place "Other" per disk in the file manager (open, delete), a demo first; asked. `owneet-emulation-run` gives the
    emulation program the console disk's "Other" as its system folder (its own help: several settings files joined by "|").
    The interface: the USB disk's window and "What to copy?" with "Other", a disk with only "Other", the question for the same
    names, five languages (a C++ test; previews `other-folder.txt`, `other-folder-xl.txt` in German XL). No system file is ever
