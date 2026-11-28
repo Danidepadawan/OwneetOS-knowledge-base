@@ -61,8 +61,8 @@ Guard: [[user-data]]. Steps: [[step-6.5-automatic-disk-mounting]],
   `Autres`, `Otro`, `Sonstiges`. The console copies a stick's "Other" with its copy between disks, as a game: the disk chosen by
   the user, "Remove the original" as for games, and one question when files with the same names are there ("Keep both", the
   stick's getting a new name, or "Replace them"; owner, 2026-11-27). OwneetOS does not handle its files by itself; the user guide
-  says what it is for. The emulation program reads its system files from every disk's "Other" (owner, 2026-11-28; the console's disk first,
-  [[users-own-emulators]]).
+  says what it is for. The emulation program reads its system files from the console disk's "Other" only (owner, 2026-11-28: every disk's was
+  tried, then taken back the same day, [[users-own-emulators]]).
   No page of its own (demo 5.0.1a); a place of the file manager on each disk (owner, 2026-11-28).
 - **Other disks (owner, 2026-11-07):** erased and prepared for games with the controller, in the installer and in Settings → Disks, after a clear warning and the final confirmation ([[step-6.7-preparing-other-disks]]).
 - **Disks for games are Steam libraries too (owner, 2026-11-08; how, 2026-11-09):** Steam's interface for the controller
@@ -100,3 +100,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-11-27 | "Other" copied as a game: the disk chosen, the original's switch, one question for files with the same names; no word on its use in the console (the guide says it) (owner). |
 | 2026-11-28 | The emulation program's system files from every disk's "Other", the console's disk first (owner). |
 | 2026-11-28 | Each disk's "Other" a place of the file manager, opened and its files deleted there (owner). |
+| 2026-11-28 | Every disk's "Other" for the system files taken back: the console's disk only (owner). |

@@ -29,6 +29,7 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
+| 41 | A USB stick with videos and music: the console does not offer to copy them; the stick taken out while mounted | Logs read (2026-11-28): no copy of media is built (6.6: games first, media later); "Movies" is not a videos folder's name; FAT left dirty twice. Asked |
 | 37 | Step 5.0.1: the emulation program's system files (BIOS) must be loadable inside the console, perhaps through a folder "Other" that takes every kind of file | Direction approved (2026-11-27): a folder "Other" on every disk, copied from a stick by the console; demo 5.0.1a approved; built (owneetd 0.29.2, owneet-frontend 0.47.0): to test without system files |
 | 38 | On a video or a song, A's prompt says "Play" as for a game (Italian "Gioca"), not "Play" for media ("Riproduci") | Built: owneet-frontend 0.47.1 (seen in the preview); update stick ready: to test |
 | 40 | The Videos page: the selected video's last detail line (its subtitles) runs under the prompts | The owner's choice (2026-11-28): the picture smaller; built: owneet-frontend 0.48.1; update stick ready: to test |
@@ -101,7 +102,11 @@ never here.
    its path given more precisely (the program's own labels checked in its shipped binary: "System/BIOS", "Sistema/BIOS").
    The owner (2026-11-28): the link folder cannot be browsed (it is in a hidden folder, which the program's file browser does
    not show). Step 5 changed: an empty made-up file named as one of a part's optional system files (its list in the shipped
-   part descriptions) on each disk's "Other"; the program's part information should show them present, the others missing. `owneet-emulation-run` gives the
+   part descriptions) on each disk's "Other"; the program's part information should show them present, the others missing.
+   **Taken back (owner, 2026-11-28): "let's be content with the BIOS on the internal disk".** **Built: owneetd 0.29.4:** the
+   console disk's "Other" only, as at 0.29.2; the link folder 0.29.3 made is emptied of its links and removed once empty;
+   with no "Other" there the program gets "default" (its own choice; its documentation), also over the folder an earlier start
+   had saved in its settings. `owneet-emulation-run` gives the
    emulation program the console disk's "Other" as its system folder (its own help: several settings files joined by "|").
    The interface: the USB disk's window and "What to copy?" with "Other", a disk with only "Other", the question for the same
    names, five languages (a C++ test; previews `other-folder.txt`, `other-folder-xl.txt` in German XL). No system file is ever
@@ -136,6 +141,17 @@ never here.
    **Chosen (owner, 2026-11-28): the first way.** **Built: owneet-frontend 0.48.1:** the picture's height is what is left
    above the title, facts and details, at most its usual size, its shape kept; at the usual text size the page is as before
    (previews: the larger text in German fits; the usual size unchanged).
+
+41. **A USB stick with videos and music** (owner, 2026-11-28): "I plugged in the stick DATA twice and Owneet did not ask me to
+   copy the files". The stick holds `Movies` (a video) and `Music` (a sound file). Logs read (2026-11-28): at 23:10 the stick was
+   mounted read-write and nothing was offered, as built: the USB disk's window offers games, consoles and "Other" only
+   ([[step-6.6-moving-games-and-media-between-disks]]: "Menu on a game (later on media)", not built); and `Movies` is not one of
+   the videos folder's names ([[local-media]]: `Videos` or the console's language's, e.g. `Video`), so its video is not shown
+   at all; `Music` is, its song plays from the stick. Seen too: at both insertions "Volume was not properly unmounted", and at
+   23:11 a write lost ("device offline error ... lost async page write"): the stick was taken out while the console had it
+   mounted (the FAT damage the owner repaired earlier the same day may come from that). Asked the owner: whether media should be
+   offered for copy (a new feature, a demo first), whether `Movies` (and other common names) should count as a videos folder,
+   and how a stick is taken out safely on the console.
 
 ## Decided, not built yet
 
