@@ -94,7 +94,8 @@ never here.
    start. The log (2026-11-28): both copies to the SATA disk worked ("folder Other copied", the second keeping both).
    **The owner: fix it all** (2026-11-28). **Built: owneet-frontend 0.48.2:** each disk's "Other" is a place of the file
    manager ("Other · disk"), opened as the games and Emulation folders are, its items deleted after the question (as the
-   Emulation folder was added in 4.9, no demo of its own; preview `file-manager-other.txt`). `owneet-emulation-run` gives the
+   Emulation folder was added in 4.9, no demo of its own; preview `file-manager-other.txt`). Update stick made again (2026-11-28,
+   owneetd 0.29.3, owneet-frontend 0.48.2, 66 packages checked): every test of items 37-40 again. `owneet-emulation-run` gives the
    emulation program the console disk's "Other" as its system folder (its own help: several settings files joined by "|").
    The interface: the USB disk's window and "What to copy?" with "Other", a disk with only "Other", the question for the same
    names, five languages (a C++ test; previews `other-folder.txt`, `other-folder-xl.txt` in German XL). No system file is ever
