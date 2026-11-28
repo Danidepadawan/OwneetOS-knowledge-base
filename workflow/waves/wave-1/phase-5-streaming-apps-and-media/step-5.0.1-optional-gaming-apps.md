@@ -40,4 +40,6 @@ The second half of step 5.0 (split on 2026-10-14; the first half is
 - **The emulation program's system files (owner, 2026-11-27, [[open-items]] 37):** a folder "Other" on every disk ([[disks]]),
   copied from a USB disk by the console (approved demo 5.0.1a); the program reads its system files from the console disk's one.
   Built 2026-11-28 (owneetd 0.29.2, owneet-frontend 0.47.0); tested without system files (owner: they are never used for tests).
-- **To do:** the test of the folder "Other"; Steam's part.
+- **The folder "Other" tested (owner, 2026-11-29):** a file in the console disk's "Altro", copied from the stick, is found by the
+  emulation program as a system file ([[open-items]] 37, closed).
+- **To do:** Steam's part.
