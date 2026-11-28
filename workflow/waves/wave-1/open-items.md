@@ -98,7 +98,10 @@ never here.
    owneetd 0.29.3, owneet-frontend 0.48.2, 66 packages checked): every test of items 37-40 again.
    **Test (owner, 2026-11-28):** steps 1-4 and 6 passed (the copy to the SATA disk, keep both, replace, removing the original,
    the file manager's place and its deletion). Step 5 (the program's system folder): the owner could not find the setting;
-   its path given more precisely (the program's own labels checked in its shipped binary: "System/BIOS", "Sistema/BIOS"). `owneet-emulation-run` gives the
+   its path given more precisely (the program's own labels checked in its shipped binary: "System/BIOS", "Sistema/BIOS").
+   The owner (2026-11-28): the link folder cannot be browsed (it is in a hidden folder, which the program's file browser does
+   not show). Step 5 changed: an empty made-up file named as one of a part's optional system files (its list in the shipped
+   part descriptions) on each disk's "Other"; the program's part information should show them present, the others missing. `owneet-emulation-run` gives the
    emulation program the console disk's "Other" as its system folder (its own help: several settings files joined by "|").
    The interface: the USB disk's window and "What to copy?" with "Other", a disk with only "Other", the question for the same
    names, five languages (a C++ test; previews `other-folder.txt`, `other-folder-xl.txt` in German XL). No system file is ever
