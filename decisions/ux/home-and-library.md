@@ -4,7 +4,7 @@ description: "Overflow rule, library disks summary and Disks window, offline ico
 area: ux
 status: active
 decided: 2026-10-09
-updated: 2026-11-20
+updated: 2026-11-28
 legacy: "PROJECT_RULES.md §9 (overflow), §13 (2026-10-09)"
 tags: [decision, ux]
 ---
@@ -20,8 +20,13 @@ tags: [decision, ux]
   first five of that order, the **installed apps before the missing ones**; **from the seventh
   installed app, the five most used**, the most used first (every opening from the console counts,
   since the app was installed; removing it clears its count; equal counts follow the fixed order).
-  "All apps" opens the **Apps page**: every app in a grid of tiles, in the fixed order with the
-  installed apps before the missing ones ([[step-5.7-apps-page]]).
+  "All apps" opens the **Apps section** (owner, 2026-11-28, demo 5.7b; until then the Apps page of Home, with no filters):
+  every app in a grid of tiles, in the fixed order with the installed apps before the missing ones ([[step-5.7-apps-page]]).
+- **The Apps section** (owner, 2026-11-28, [[open-items]] 39, approved demo 5.7b): a top-level section between Library and
+  Settings, the Apps page with the Library's row of filters: **All, Games, Media, Local, Online**, each with its count. Games:
+  the store (Steam) and the emulation program; Media: Videos, Music and the streaming apps; Local (works without the
+  internet): Videos, Music and the emulation program; Online: the store and the streaming apps. A new app gets its kinds in the
+  catalogue.
 - **Library disks:** up to two disks shown in the header; with three or more, one summary. The disks
   are reached with up from the first row and A opens a window listing every disk with its free
   space and notices (demo 3.7, review 2).
@@ -55,3 +60,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-11-20 | Step 5.7: the home's apps in one fixed order, installed first; with more than six apps the first five and "All apps", which opens the Apps page (a grid of tiles, the same order, the home grid's buttons). |
 | 2026-11-20 | Step 5.7, after the demo (owner): the built-in apps (Videos, Music, the store) first, then the web apps; with six apps or fewer a missing app keeps its place; with more than six the installed ones come before the missing ones. |
 | 2026-11-20 | Step 5.7 (owner): from the seventh installed app the home shows the five most used apps (each opening from the console counts, all time); with six installed or fewer its places stay fixed; the Apps page keeps the fixed order. |
+| 2026-11-28 | The Apps section (demo 5.7b): between Library and Settings, the Apps page with filters All, Games, Media, Local, Online; "All apps" on the home opens it; it replaces the Apps page of Home without filters (owner, open item 39). |
