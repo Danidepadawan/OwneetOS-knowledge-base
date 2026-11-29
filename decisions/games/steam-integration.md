@@ -4,7 +4,7 @@ description: "Steam in the ISO, controller-only Steam, its screens shown automat
 area: games
 status: active
 decided: 2026-10-11
-updated: 2026-11-23
+updated: 2026-11-29
 legacy: "PROJECT_RULES.md §8 (Steam), §13 (2026-10-11, 2026-10-12)"
 tags: [decision, games, steam]
 ---
@@ -85,7 +85,10 @@ tags: [decision, games, steam]
   Windows games on disks (owner, 2026-10-18). The Proton a game works with **stays**: the console
   never moves it to a newer one by itself; if problems come after an update of the game, the
   console will then offer another Proton version (owner, 2026-10-18).
-- Steam stays in the ISO until [[optional-apps]] arrive (step 5.0): then it is downloaded when chosen.
+- **Steam is an optional app** (owner, 2026-11-29, [[optional-apps]], [[step-5.0.1-optional-gaming-apps]]): its package is in
+  the ISO's bundled repository, installed without internet when chosen (not downloaded); its runtime is still downloaded by
+  Steam at its first start. **The 32-bit drivers stay always installed**: the Windows games from disks and the 32-bit Linux
+  games need them too. A new console has no Steam; a console that has it keeps it.
 - **A publisher's launcher left after its game** (Ubisoft Connect; owner, 2026-11-22: try it; 2026-11-23: how): once
   the game's own programs have ended and only the launcher is left, the console closes the game as "Close" does,
   after the launcher's own window that follows the game (it may sync cloud saves) has come and gone; when no such
@@ -120,3 +123,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-11-21 | Package 0's games (given to every account: Dota 2, Team Fortress 2…) stay out of the library, except the ones Steam is downloading or has installed (a manifest in one of its libraries): Dota 2 was missing while it downloaded ([[open-items]] 16, owner). |
 | 2026-11-23 | A publisher's launcher left after its game is closed after its window following the game has come and gone, or after 10 s when none comes ([[open-items]] 21, owner). |
 | 2026-11-23 | The home keeps taking the focus from the running game: showing it over the game without the focus (as SteamOS's Steam menu) rejected for the black screens of exclusive full screen games; Wine's own focus handling is tried first ([[open-items]] 20, owner). |
+| 2026-11-29 | Steam an optional app (owner, step 5.0.1): its package inside the ISO as Brave's, installed without internet when chosen (its 2.4 GB first download still by Steam at its first start); the 32-bit drivers stay always installed (Windows games from disks and 32-bit Linux games need them too); a new console has no Steam (its tile missing, A installs it), a console with Steam keeps it. |

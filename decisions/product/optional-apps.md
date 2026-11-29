@@ -4,7 +4,7 @@ description: "Users install only the apps they want (step 5.0); the ISO becomes 
 area: product
 status: active
 decided: 2026-10-13
-updated: 2026-11-27
+updated: 2026-11-29
 legacy: "PROJECT_RULES.md §13 (2026-10-13)"
 tags: [decision, product, apps]
 ---
@@ -34,6 +34,10 @@ tags: [decision, product, apps]
   unpacked from the ISO as the browser is; it joins the apps. The user's own emulators stay beside it. Built as the app
   "Emulation" (2026-11-27, [[step-5.0.1-optional-gaming-apps]]): installed and removed as a web app, without Google's terms;
   its games and saves stay when it is removed.
+- **Steam is an optional app** (owner, 2026-11-29, [[step-5.0.1-optional-gaming-apps]]): its package travels inside the ISO
+  as Brave's (the bundled repository) and is installed without internet when chosen; a new console has no Steam (its tile
+  shown missing, A installs it); a console that has Steam keeps it. The 32-bit drivers are not part of it: they stay always
+  installed ([[steam-integration]]).
 - **Discord** waits for the chat modules ([[wave-2]], [[online-and-chat]]).
 - In the live system, apps follow the same RAM rule as Steam, at least 12 GB
   ([[steam-integration]]).
@@ -52,3 +56,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-11-24 | Step 4.9 before 5.0.1 (owner). |
 | 2026-11-25 | Emulation is not an optional app any more: no emulator is shipped ([[users-own-emulators]], owner). |
 | 2026-11-27 | One emulation program is an optional app again, installed or unpacked from the ISO; the user's own emulators stay beside it (owner). |
+| 2026-11-29 | Steam an optional app (owner, step 5.0.1): its package inside the ISO as Brave's, installed without internet when chosen (its 2.4 GB first download still by Steam at its first start); the 32-bit drivers stay always installed (Windows games from disks and 32-bit Linux games need them too); a new console has no Steam (its tile missing, A installs it), a console with Steam keeps it. |

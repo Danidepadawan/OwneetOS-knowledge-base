@@ -4,7 +4,7 @@ description: "ISO on SourceForge, website on GitHub Pages, [owneet] pacman repo,
 area: distribution
 status: active
 decided: 2026-10-03
-updated: 2026-11-01
+updated: 2026-11-29
 legacy: "PROJECT_RULES.md §5"
 tags: [decision, distribution]
 ---
@@ -24,8 +24,8 @@ tags: [decision, distribution]
   build checks every file of the image against its package.
 - With [[optional-apps]] the apps are optional. Brave (behind the web apps) ships inside the ISO
   as package files, an offline pacman repository in `/usr/share/owneet/bundled/`, installed only
-  when chosen ([[step-5.0.0-optional-web-apps]]); where the gaming programs come from is decided
-  at [[step-5.0.1-optional-gaming-apps]]. The bundled packages are signed like every other one
+  when chosen ([[step-5.0.0-optional-web-apps]]); **Steam's package too** (owner, 2026-11-29,
+  [[step-5.0.1-optional-gaming-apps]]), its 32-bit drivers staying in the installed system. The bundled packages are signed like every other one
   before they reach users ([[package-signing]]).
 - Packages built with **PKGBUILD**s; updates served from an **own pacman repository `[owneet]`**
   hosted on GitHub. Updates are triggered from the Settings menu with the gamepad.
@@ -97,3 +97,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-10-25 | Step 7.1: updates as signed GitHub Releases; automatic check (start-up, daily), install only on request; "Restart now" or "Later"; version, size and "what's new", packages in an optional "Details" section. Going back always possible: to the previous version with no time limit, and to any published version (downloaded, an update in reverse), with a warning. |
 | 2026-10-28 | Releasing (step 7.2): a tag on a release commit; the GitHub environment `release` needs an author's approval; release notes per version in every console language (drafted by the assistant, approved by the owner); published in the order sources, ISO, packages, list of releases. |
 | 2026-11-01 | Going back to any version (step 7.1b): the list from the signed list of releases (offline: the update row's notice; not checked yet: "Checking…" first); the warning opens at once, its size line appears when known; packages the older version does not know are removed. |
+| 2026-11-29 | Steam an optional app (owner, step 5.0.1): its package inside the ISO as Brave's, installed without internet when chosen (its 2.4 GB first download still by Steam at its first start); the 32-bit drivers stay always installed (Windows games from disks and 32-bit Linux games need them too); a new console has no Steam (its tile missing, A installs it), a console with Steam keeps it. |

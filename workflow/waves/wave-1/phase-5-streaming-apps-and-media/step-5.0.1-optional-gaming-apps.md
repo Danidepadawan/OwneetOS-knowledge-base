@@ -1,6 +1,6 @@
 ---
 type: step
-description: "The gaming programs as optional apps: Steam (with its 32-bit drivers), later Epic and GOG (Wave 2), installed and removed like the web apps of 5.0.0."
+description: "The gaming programs as optional apps: Steam (its package in the ISO, the 32-bit drivers always installed), later Epic and GOG (Wave 2), installed and removed like the web apps of 5.0.0."
 phase: "[[phase-5-streaming-apps-and-media]]"
 step: "5.0.1"
 status: in-progress
@@ -14,7 +14,8 @@ Up: [[phase-5-streaming-apps-and-media]] · Status: **in-progress**
 The second half of step 5.0 (split on 2026-10-14; the first half is
 [[step-5.0.0-optional-web-apps]]). Decision: [[optional-apps]].
 
-- **Deliverables:** the real programs join the catalogue of 5.0.0: Steam with its 32-bit drivers,
+- **Deliverables:** the real programs join the catalogue of 5.0.0: Steam (its 32-bit drivers staying always installed, owner
+  2026-11-29),
   later Epic / GOG ([[wave-2]]); one emulation program, carried by the ISO and installed when chosen (owner, 2026-11-27,
   [[users-own-emulators]]). Removing Steam asks whether to keep
   the downloaded games. Where the programs come from (inside the ISO as in 5.0.0, or downloaded
@@ -42,4 +43,9 @@ The second half of step 5.0 (split on 2026-10-14; the first half is
   Built 2026-11-28 (owneetd 0.29.2, owneet-frontend 0.47.0); tested without system files (owner: they are never used for tests).
 - **The folder "Other" tested (owner, 2026-11-29):** a file in the console disk's "Altro", copied from the stick, is found by the
   emulation program as a system file ([[open-items]] 37, closed).
-- **To do:** Steam's part.
+- **Steam's part, started (owner, 2026-11-29):** the owner's choices: Steam's package inside the ISO (the bundled repository, as
+  Brave's), installed without internet; the 32-bit drivers stay always installed (they serve the Windows games from disks and
+  the 32-bit Linux games too, not only Steam, so the deliverable "with its 32-bit drivers" changes); a new console has no
+  Steam, a console with Steam keeps it ([[optional-apps]], [[steam-integration]]). Next: the demo (install, removal with the
+  choice on the downloaded games).
+- **To do:** Steam's demo, then its code.
