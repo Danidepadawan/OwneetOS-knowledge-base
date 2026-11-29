@@ -3,13 +3,13 @@ type: step
 description: "The gaming programs as optional apps: Steam (its package in the ISO, the 32-bit drivers always installed), later Epic and GOG (Wave 2), installed and removed like the web apps of 5.0.0."
 phase: "[[phase-5-streaming-apps-and-media]]"
 step: "5.0.1"
-status: in-progress
+status: done
 legacy: "ROADMAP.md 5.0"
 tags: [step, phase-5]
 ---
 # 5.0.1 Optional gaming apps *(owner, 2026-10-14)*
 
-Up: [[phase-5-streaming-apps-and-media]] · Status: **in-progress**
+Up: [[phase-5-streaming-apps-and-media]] · Status: **done**
 
 The second half of step 5.0 (split on 2026-10-14; the first half is
 [[step-5.0.0-optional-web-apps]]). Decision: [[optional-apps]].
@@ -66,4 +66,4 @@ The second half of step 5.0 (split on 2026-10-14; the first half is
   removed keeping the games, its tile missing and its games gone; "Add games" asks to install it; installed again, its games
   back. Two faults found and fixed: Steam did not open after its reinstallation ([[open-items]] 47, owneetd 0.31.1) and the
   sign-in was lost ([[open-items]] 48, owneetd 0.31.2: "keep the games" leaves Steam's whole folder). Retested: all pass.
-- **To do:** the owner's approval of the step.
+- **Step 5.0.1 done (owner, 2026-11-29):** the emulation program and Steam as optional apps; Epic and GOG in [[wave-2]].
