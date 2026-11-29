@@ -29,8 +29,6 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
-| 48 | After Steam's removal ("keep the games") and its reinstallation the sign-in is lost | Fixed: owneetd 0.31.2 (Steam's folder left whole); update stick ready: to test |
-| 47 | Steam does not open after being removed (keeping the games) and installed again | Fixed: owneetd 0.31.1 (an address handed over during Steam's self-update); update stick ready: to test |
 
 ### Others
 
@@ -55,26 +53,6 @@ never here.
 ## The owner's reports, in detail
 
 
-
-47. **Steam does not open after its reinstallation** (owner, 2026-11-29, test 7 of step 5.0.1's Steam part): removed from its
-   tile with "Remove, keep the games", installed again (its games came back): "Steam does not open". Tests 1, 2, 4, 5, 6 work
-   (test 3 was badly written: with Steam open its options have no Remove, which is right).
-   **Cause** (journal of 20:38-20:41): Steam, without its program files, updated itself for two minutes and restarted; the page
-   asked for was handed to it in the gap of the restart and started a second Steam outside the console's service; both ended
-   ([[steam-killed-by-an-address-during-its-first-update]]). **Fixed: owneetd 0.31.1:** on a first start the page waits for Steam's
-   interface (and is not given without an account). Go tests; to test.
-
-48. **Steam's sign-in lost after its reinstallation** (owner, 2026-11-29, after the fix of item 47): Steam opened again, but not
-   signed in ("I lost the sign-in"), although "Remove, keep the games" promised the sign-in stays (owner's choice of the same day).
-   **Likely cause (hypothesis, to check):** the cleaning keeps only `steamapps`, `userdata`, `config` and `compatibilitytools.d` and
-   deletes every other entry of Steam's folder; sign-in data also live in other files at its top (the `ssfn*` files of Steam
-   Guard, named next to `config.vdf` and `loginusers.vdf` by account switchers; not proved on Linux). The way out: delete only
-   Steam's program folders, by name, keeping every other file; their names and sizes to be read from FrankenPC's file list.
-   **Checked (log of 2026-11-29 21:11):** on Linux Steam has no `ssfn*` file nor `local.vdf`; its sign-in files (`config/`,
-   `~/.steam/registry.vdf`) were kept, untouched by the cleaning. The cause is not proved: most likely the broken first start of
-   item 47 (two Steams at once during their self-update, both ended), whose Steam logs are gone. **Fixed: owneetd 0.31.2:**
-   "keep the games" leaves Steam's whole folder (only its package goes): installed again, Steam starts as it was, no download,
-   the sign-in untouched; its program files (about 2.4 GB) stay. Go tests; to test.
 
 ## Decided, not built yet
 

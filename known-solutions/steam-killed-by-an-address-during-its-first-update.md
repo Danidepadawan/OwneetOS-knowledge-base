@@ -1,7 +1,7 @@
 ---
 type: known-solution
 description: "Steam opened from the console after its (re)installation never opens: its service fails with 'Stopping timed out' while Steam updates itself; an address handed to Steam during its self-update restart started a second Steam outside the service."
-status: open
+status: solved
 seen: 2026-11-29
 updated: 2026-11-29
 tags: [known-solution, steam, gamescope]
@@ -30,7 +30,9 @@ that Steam, was killed at its 30 s limit. Nothing was left.
 **owneetd 0.31.1** (2026-11-29): a Steam started without its own files (`ubuntu12_32/steam` missing) is a first start
 (`steamFirst`): its updater's window shows at once, and the page goes only when the interface's line comes, never on the window
 or after the checks; with no account the page is not given at all (Steam asks to sign in). Tests
-`TestSteamFirstStartWaitsForItsInterface`, `TestSteamFirstStartWithoutAccountGetsNoPage`. To test on FrankenPC.
+`TestSteamFirstStartWaitsForItsInterface`, `TestSteamFirstStartWithoutAccountGetsNoPage`. **Owner's test on FrankenPC (2026-11-29):** Steam opens after its
+reinstallation. Since owneetd 0.31.2 a reinstallation after "keep the games" no longer goes through a first start at all
+([[open-items]] 48: Steam's folder is left whole).
 
 ## How we found it
 

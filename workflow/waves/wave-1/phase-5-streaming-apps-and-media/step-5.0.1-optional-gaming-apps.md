@@ -62,4 +62,8 @@ The second half of step 5.0 (split on 2026-10-14; the first half is
   tile shows the catalogue's state (missing, installing), every way to Steam asks to install it first, the install and removal
   windows, Steam's games hidden while it is not installed. `CREDITS.md` credits Steam (it was missing). Go tests (catalogue,
   API, the cleaning), preview `steam-optional.txt` (the Library without Steam's games, then with them).
-- **To do:** the owner's test.
+- **Tested (owner, 2026-11-29):** after the update Steam stays as before; its options (Open, Remove; Open, Close while it runs);
+  removed keeping the games, its tile missing and its games gone; "Add games" asks to install it; installed again, its games
+  back. Two faults found and fixed: Steam did not open after its reinstallation ([[open-items]] 47, owneetd 0.31.1) and the
+  sign-in was lost ([[open-items]] 48, owneetd 0.31.2: "keep the games" leaves Steam's whole folder). Retested: all pass.
+- **To do:** the owner's approval of the step.
