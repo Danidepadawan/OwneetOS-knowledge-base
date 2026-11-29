@@ -29,6 +29,7 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
+| 48 | After Steam's removal ("keep the games") and its reinstallation the sign-in is lost | Reported by the owner (2026-11-29): to investigate and fix |
 | 47 | Steam does not open after being removed (keeping the games) and installed again | Fixed: owneetd 0.31.1 (an address handed over during Steam's self-update); update stick ready: to test |
 
 ### Others
@@ -62,6 +63,13 @@ never here.
    asked for was handed to it in the gap of the restart and started a second Steam outside the console's service; both ended
    ([[steam-killed-by-an-address-during-its-first-update]]). **Fixed: owneetd 0.31.1:** on a first start the page waits for Steam's
    interface (and is not given without an account). Go tests; to test.
+
+48. **Steam's sign-in lost after its reinstallation** (owner, 2026-11-29, after the fix of item 47): Steam opened again, but not
+   signed in ("I lost the sign-in"), although "Remove, keep the games" promised the sign-in stays (owner's choice of the same day).
+   **Likely cause (hypothesis, to check):** the cleaning keeps only `steamapps`, `userdata`, `config` and `compatibilitytools.d` and
+   deletes every other entry of Steam's folder; sign-in data also live in other files at its top (the `ssfn*` files of Steam
+   Guard, named next to `config.vdf` and `loginusers.vdf` by account switchers; not proved on Linux). The way out: delete only
+   Steam's program folders, by name, keeping every other file; their names and sizes to be read from FrankenPC's file list.
 
 ## Decided, not built yet
 
