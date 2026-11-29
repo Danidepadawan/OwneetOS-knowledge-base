@@ -4,7 +4,7 @@ description: "The binding meaning of every button on every screen, keyboard fall
 area: ux
 status: active
 decided: 2026-10-03
-updated: 2026-11-28
+updated: 2026-11-29
 legacy: "PROJECT_RULES.md §9.1"
 tags: [decision, ux, input]
 ---
@@ -50,6 +50,11 @@ a missing one (its confirmation, then progress on the tile); **Menu** opens its 
 while it runs); **LT / RT** go through its filters (All, Games, Media, Local, Online), as on the Library; **B** opens the
 quick menu ("Menu"), as on the Library and the home; the right stick scrolls; X and Y do nothing. (The demo 5.7b took B back
 to Home, a shortcut of the demos; the prompt it shows, "Menu", and "as on the Library" are what was built.)
+**The open app's options** (owner 2026-11-29, demo 5.7d, [[open-items]] 45): on the tile of the app that is open (a web app
+or the emulation program, or Videos / Music while the player plays), in the Apps section and on the home, and on the home's
+card of an open app (its Resume, Close and pointer buttons; not a game's), **Menu** opens its options: Resume (selected),
+Close (as the card's Close) and, for a catalogue app, Remove (refused while it is open). On Steam's tile while Steam runs,
+Menu opens Steam's options: Open (selected) and Close (the question "Close Steam?").
 
 While a game or app is running, the system intercepts **only** the Guide button; every other input
 goes to the game.
@@ -241,6 +246,7 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-11-19 | Pointer: A and X are the mouse's left and right buttons, held down as long as A / X are (owner; owneetd 0.25.47): the click with no time between down and up was lost in BioShock's menu. |
 | 2026-11-20 | **The Apps page** (step 5.7): the home's Apps grid buttons (A opens or installs, Menu options, B back to the home on "All apps", the right stick scrolls); X, Y and LT / RT do nothing; its grid goes round like the library's. |
 | 2026-11-21 | Guide while nothing runs, on the Videos, Music or Apps page: back to the home page of the Home section, as from its windows (owner, after the merge of phase 5). |
+| 2026-11-29 | Menu on the open app (its tile in the Apps section or on the home, or the home's card): Resume, Close, Remove; on Steam's tile: Open, Close (owner, demo 5.7d, open item 45). |
 | 2026-11-25 | Pointer: on by itself when the user opens an emulator of theirs without a game, for all its windows until it ends (owner, step 4.9). |
 | 2026-11-27 | Guide over the emulation program, as over Steam: a short press opens its menu (asked by owneetd; the program never sees Guide), holding 1 s comes back to the console (owner). |
 | 2026-11-27 | The user's own emulators the console recognises: their controls written as the original controllers' (owner); the remote with a pointer and an attachment: one setting for every game, the pointer on the right stick, R3 turns it sideways (owner, open item 34). |

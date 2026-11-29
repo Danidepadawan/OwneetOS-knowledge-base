@@ -4,7 +4,7 @@ description: "Overflow rule, library disks summary and Disks window, offline ico
 area: ux
 status: active
 decided: 2026-10-09
-updated: 2026-11-28
+updated: 2026-11-29
 legacy: "PROJECT_RULES.md §9 (overflow), §13 (2026-10-09)"
 tags: [decision, ux]
 ---
@@ -30,6 +30,10 @@ tags: [decision, ux]
   right of the title (up from the first row, A their window); Y sorts the apps: Default order (the order above), Name, Most
   used (each opening from the console, as the home counts them); the sort is shown at the right of the filters and kept; a new
   sort selects the first app.
+  **The open app's options** (owner, 2026-11-29, [[open-items]] 45, approved demo 5.7d): every open app (a web app, the
+  emulation program, Videos / Music while the player plays) shows Options on its tile, in the Apps section and on the home,
+  and on the home's card: Resume, Close (as the card's Close) and, for a catalogue app, Remove; Steam's tile: Open, Close
+  ([[controller-input-map]]).
 - **Library disks:** up to two disks shown in the header; with three or more, one summary. The disks
   are reached with up from the first row and A opens a window listing every disk with its free
   space and notices (demo 3.7, review 2).
@@ -65,3 +69,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-11-20 | Step 5.7 (owner): from the seventh installed app the home shows the five most used apps (each opening from the console counts, all time); with six installed or fewer its places stay fixed; the Apps page keeps the fixed order. |
 | 2026-11-28 | The Apps section (demo 5.7b): between Library and Settings, the Apps page with filters All, Games, Media, Local, Online; "All apps" on the home opens it; it replaces the Apps page of Home without filters (owner, open item 39). |
 | 2026-11-28 | The Apps section's disks and sort (demo 5.7c): the Library's disks, Y sorts by default order, name or most used (owner, open item 42). |
+| 2026-11-29 | The open app's options on its tile (Apps section and home) and on the home's card: Resume, Close, Remove; Steam's: Open, Close (demo 5.7d, owner, open item 45). |

@@ -22,7 +22,7 @@ owner's.
 | 43 | Videos and music copied from a USB stick, as games and "Other" | Works in the owner's test (tests 20-21, 2026-11-29); test 15 (a game copied from a stick) found item 46 |
 | 44 | Settings → Advanced: remove a disk safely, confirmed by a notice | Built: owneet-base 0.0.95, owneetd 0.30.0, owneet-frontend 0.48.6; works in the owner's test (list, notice, "No disk to remove", 2026-11-29); put off: the disk in use (test 23); the owner's answer on its toast, not in the demo |
 | 46 | After "Remove a disk safely" the library keeps showing the removed disk's games | Fixed: owneet-frontend 0.48.7 (seen in the preview); update stick ready: to test |
-| 45 | Closing an open app from the Apps section too | The owner asked to build it now (2026-11-29): demo 5.7d redone with Options on every open app and on the home's card: to approve |
+| 45 | Closing an open app from the Apps section too | Demo 5.7d approved (2026-11-29); built: owneet-frontend 0.48.8 (seen in the preview); update stick ready: to test |
 | — | YouTube with the controller with Steam open behind (test 16, a check that nothing broke) | Put off by the owner (2026-11-29) |
 
 ### Waits for the owner's decision
@@ -93,6 +93,11 @@ never here.
    where: **both**: every open app (web apps, the emulation program, Steam, Videos / Music while the player plays) shows
    Options on its tile, and the home's card of the open app too. **Demo 5.7d redone:** Menu offers Resume, Close and, for a
    web app, Remove. To approve; Menu on the home's card is a new binding, written in [[controller-input-map]] before the code.
+   **Approved (owner, 2026-11-29). Built: owneet-frontend 0.48.8:** Menu on the open app's tile (Apps section and home) and on
+   the home's card: Resume (only where Resume exists, the gamescope session), Close (the player at once, a web app or the
+   emulation program with its question, as the card's Close), Remove for a catalogue app (while it is open: "… is open: close it
+   first"); Steam's tile while Steam runs: Open, Close (Steam may run hidden, so "Open", the label of its A, rather than the
+   demo's "Resume"). Written first in [[controller-input-map]]. Preview `open-app-options.txt`.
 
 ## Decided, not built yet
 
