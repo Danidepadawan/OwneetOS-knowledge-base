@@ -29,6 +29,7 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
+| 47 | Steam does not open after being removed (keeping the games) and installed again | Fixed: owneetd 0.31.1 (an address handed over during Steam's self-update); update stick ready: to test |
 
 ### Others
 
@@ -53,6 +54,14 @@ never here.
 ## The owner's reports, in detail
 
 
+
+47. **Steam does not open after its reinstallation** (owner, 2026-11-29, test 7 of step 5.0.1's Steam part): removed from its
+   tile with "Remove, keep the games", installed again (its games came back): "Steam does not open". Tests 1, 2, 4, 5, 6 work
+   (test 3 was badly written: with Steam open its options have no Remove, which is right).
+   **Cause** (journal of 20:38-20:41): Steam, without its program files, updated itself for two minutes and restarted; the page
+   asked for was handed to it in the gap of the restart and started a second Steam outside the console's service; both ended
+   ([[steam-killed-by-an-address-during-its-first-update]]). **Fixed: owneetd 0.31.1:** on a first start the page waits for Steam's
+   interface (and is not given without an account). Go tests; to test.
 
 ## Decided, not built yet
 
