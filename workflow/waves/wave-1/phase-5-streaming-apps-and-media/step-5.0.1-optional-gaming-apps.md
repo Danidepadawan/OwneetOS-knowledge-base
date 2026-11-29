@@ -48,4 +48,9 @@ The second half of step 5.0 (split on 2026-10-14; the first half is
   the 32-bit Linux games too, not only Steam, so the deliverable "with its 32-bit drivers" changes); a new console has no
   Steam, a console with Steam keeps it ([[optional-apps]], [[steam-integration]]). Next: the demo (install, removal with the
   choice on the downloaded games).
-- **To do:** Steam's demo, then its code.
+- **Demo for approval (2026-11-29):** `design/demos/5.0.1b-steam-optional.html` (on 5.7d): Steam's tile starts missing; "Install
+  Steam?" with its space (about 2.5 GB, downloaded by Steam at its first start) and "Internet needed", then its progress on the
+  tile; Menu: Open, Remove (while it runs: Open, Close); "Remove Steam?": keep the games (games and saves stay on the disks),
+  remove the games too (a last question with their number and space; the saves not in Steam's cloud go too), Cancel selected;
+  while Steam is not installed its games leave the console's lists. Its games' names are invented.
+- **To do:** the demo's approval, then the code.
