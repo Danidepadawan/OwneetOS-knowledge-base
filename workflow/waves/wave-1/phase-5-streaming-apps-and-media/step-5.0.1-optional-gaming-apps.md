@@ -53,4 +53,13 @@ The second half of step 5.0 (split on 2026-10-14; the first half is
   tile; Menu: Open, Remove (while it runs: Open, Close); "Remove Steam?": keep the games (games and saves stay on the disks),
   remove the games too (a last question with their number and space; the saves not in Steam's cloud go too), Cancel selected;
   while Steam is not installed its games leave the console's lists. Its games' names are invented.
-- **To do:** the demo's approval, then the code.
+- **Approved (owner, 2026-11-29)**, with one change asked before the code: "keep the games" keeps the sign-in too (Steam's
+  settings, which hold its library folders and each game's Proton, stay). **Built (2026-11-29): owneetd 0.31.0, owneet-base
+  0.0.96, owneet-frontend 0.49.0.** The catalogue's app "steam" (kind `store`) with its engine, the `steam` package, in the
+  bundled repository (`iso/bundled.txt`); owneet-base no longer installs it; installed when its package is there (a console that
+  had Steam keeps it); removed only when Steam is closed; then its folder is cleaned (`apps.RemoveSteamFiles`: only the program
+  files, or everything with the games of every library connected); `GET /v1/steam` gives the games' space. The interface: Steam's
+  tile shows the catalogue's state (missing, installing), every way to Steam asks to install it first, the install and removal
+  windows, Steam's games hidden while it is not installed. `CREDITS.md` credits Steam (it was missing). Go tests (catalogue,
+  API, the cleaning), preview `steam-optional.txt` (the Library without Steam's games, then with them).
+- **To do:** the owner's test.

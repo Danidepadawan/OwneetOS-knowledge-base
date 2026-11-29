@@ -88,7 +88,12 @@ tags: [decision, games, steam]
 - **Steam is an optional app** (owner, 2026-11-29, [[optional-apps]], [[step-5.0.1-optional-gaming-apps]]): its package is in
   the ISO's bundled repository, installed without internet when chosen (not downloaded); its runtime is still downloaded by
   Steam at its first start. **The 32-bit drivers stay always installed**: the Windows games from disks and the 32-bit Linux
-  games need them too. A new console has no Steam; a console that has it keeps it.
+  games need them too. A new console has no Steam; a console that has it keeps it. While Steam is not installed its games
+  leave the console's lists. **Removing Steam** (approved demo 5.0.1b): "Remove, keep the games" deletes only Steam's program
+  files (its runtime, downloaded again at the next first start): the games, the saves, Steam's settings (its library
+  folders, each game's Proton) and **the sign-in stay** (owner, 2026-11-29: the demo said the sign-in went, but deleting
+  Steam's settings could lose the libraries on other disks); "Remove the games too" deletes Steam's folder and the games of
+  every library folder connected, after a last question with their number and space. Never while Steam runs.
 - **A publisher's launcher left after its game** (Ubisoft Connect; owner, 2026-11-22: try it; 2026-11-23: how): once
   the game's own programs have ended and only the launcher is left, the console closes the game as "Close" does,
   after the launcher's own window that follows the game (it may sync cloud saves) has come and gone; when no such
@@ -124,3 +129,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-11-23 | A publisher's launcher left after its game is closed after its window following the game has come and gone, or after 10 s when none comes ([[open-items]] 21, owner). |
 | 2026-11-23 | The home keeps taking the focus from the running game: showing it over the game without the focus (as SteamOS's Steam menu) rejected for the black screens of exclusive full screen games; Wine's own focus handling is tried first ([[open-items]] 20, owner). |
 | 2026-11-29 | Steam an optional app (owner, step 5.0.1): its package inside the ISO as Brave's, installed without internet when chosen (its 2.4 GB first download still by Steam at its first start); the 32-bit drivers stay always installed (Windows games from disks and 32-bit Linux games need them too); a new console has no Steam (its tile missing, A installs it), a console with Steam keeps it. |
+| 2026-11-29 | Removing Steam keeps its sign-in with the games (only its program files go); "remove the games too" deletes its folder and the libraries' games after a last question (owner; demo 5.0.1b approved). |
