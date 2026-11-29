@@ -19,8 +19,10 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
-| 43 | Videos and music copied from a USB stick, as games and "Other" | Demo 6.6f approved (2026-11-28); built: owneetd 0.30.0, owneet-frontend 0.48.6; update stick ready: tests 20-21 put off by the owner (2026-11-29), with test 15 (a game copied from a stick as before) |
+| 43 | Videos and music copied from a USB stick, as games and "Other" | Works in the owner's test (tests 20-21, 2026-11-29); test 15 (a game copied from a stick) found item 46 |
 | 44 | Settings → Advanced: remove a disk safely, confirmed by a notice | Built: owneet-base 0.0.95, owneetd 0.30.0, owneet-frontend 0.48.6; works in the owner's test (list, notice, "No disk to remove", 2026-11-29); put off: the disk in use (test 23); the owner's answer on its toast, not in the demo |
+| 46 | After "Remove a disk safely" the library keeps showing the removed disk's games | Fixed: owneet-frontend 0.48.7 (seen in the preview); update stick ready: to test |
+| 45 | Closing an open app from the Apps section too | The owner asked to build it now (2026-11-29): demo 5.7d to approve |
 | — | YouTube with the controller with Steam open behind (test 16, a check that nothing broke) | Put off by the owner (2026-11-29) |
 
 ### Waits for the owner's decision
@@ -32,7 +34,6 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
-| 45 | Closing an open app from the Apps section too | The owner's request (2026-11-29): to build later, not started (the owner: not now) |
 
 ### Others
 
@@ -76,8 +77,19 @@ never here.
    again, "No disk to remove" without a stick: work. Put off: a disk in use (a video playing from it). The toast: asked, no
    answer yet.
 
+46. **The library keeps a removed disk's games** (owner, 2026-11-29, during test 15): "once the disk is removed safely, the list of
+   games does not update: the ones on the external disk still seem to be there".
+   **Cause** (log of 2026-11-29 11:03): the disk was unmounted, but the interface did not read the games again: to leave out
+   the "disk unplugged" notice for a removed disk (item 44), the disk was left out of the disks gone, and with it the reading.
+   **Fixed: owneet-frontend 0.48.7:** a removed disk counts as gone (its games read again, a window about one of them closed),
+   only its notice is left out. Preview `remove-disk.txt`: the library without the removed disks' games, only the two notices
+   "You can unplug". The disk listings of that test: no files left behind (no staging folder).
+
 45. **Closing an app from the Apps section** (owner, 2026-11-29): "add the possibility to close the app from the apps page too"
-   (today an open app is closed from the home screen). Recorded only: the owner said not to start it now.
+   (today an open app is closed from the home screen). Recorded only: the owner said not to start it now. **Then (owner,
+   2026-11-29): build it now.** It changes an approved screen: **demo 5.7d** (`design/demos/5.7d-apps-close-app.html`): Menu
+   on the open app's tile offers Resume (selected), Close, Remove; Close asks first as the home's Close, the selection then on
+   its tile. To approve.
 
 ## Decided, not built yet
 
