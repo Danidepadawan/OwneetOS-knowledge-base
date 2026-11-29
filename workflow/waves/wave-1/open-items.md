@@ -22,7 +22,7 @@ owner's.
 | 43 | Videos and music copied from a USB stick, as games and "Other" | Works in the owner's test (tests 20-21, 2026-11-29); test 15 (a game copied from a stick) found item 46 |
 | 44 | Settings → Advanced: remove a disk safely, confirmed by a notice | Built: owneet-base 0.0.95, owneetd 0.30.0, owneet-frontend 0.48.6; works in the owner's test (list, notice, "No disk to remove", 2026-11-29); put off: the disk in use (test 23); the owner's answer on its toast, not in the demo |
 | 46 | After "Remove a disk safely" the library keeps showing the removed disk's games | Fixed: owneet-frontend 0.48.7 (seen in the preview); update stick ready: to test |
-| 45 | Closing an open app from the Apps section too | The owner asked to build it now (2026-11-29): demo 5.7d to approve |
+| 45 | Closing an open app from the Apps section too | The owner asked to build it now (2026-11-29): demo 5.7d redone with Options on every open app and on the home's card: to approve |
 | — | YouTube with the controller with Steam open behind (test 16, a check that nothing broke) | Put off by the owner (2026-11-29) |
 
 ### Waits for the owner's decision
@@ -89,7 +89,10 @@ never here.
    (today an open app is closed from the home screen). Recorded only: the owner said not to start it now. **Then (owner,
    2026-11-29): build it now.** It changes an approved screen: **demo 5.7d** (`design/demos/5.7d-apps-close-app.html`): Menu
    on the open app's tile offers Resume (selected), Close, Remove; Close asks first as the home's Close, the selection then on
-   its tile. To approve.
+   its tile. **The owner (2026-11-29):** "OK, but add the option (with the Options prompt) in the Apps section too"; asked
+   where: **both**: every open app (web apps, the emulation program, Steam, Videos / Music while the player plays) shows
+   Options on its tile, and the home's card of the open app too. **Demo 5.7d redone:** Menu offers Resume, Close and, for a
+   web app, Remove. To approve; Menu on the home's card is a new binding, written in [[controller-input-map]] before the code.
 
 ## Decided, not built yet
 
