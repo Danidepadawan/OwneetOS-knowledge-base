@@ -1,14 +1,14 @@
 ---
 type: step
-description: "The website in German, French and Spanish: a JSON file and an address per language, checked by people the authors know before publishing."
+description: "The website in German, French and Spanish: a JSON file and an address per language; published without a review, the community corrects it through GitHub issues."
 phase: "[[phase-7-updates-and-first-release]]"
 step: "7.8k"
-status: in-progress
+status: done
 tags: [step, phase-7, website]
 ---
 # 7.8k Website in more languages *(added 2026-10-23)*
 
-Up: [[phase-7-updates-and-first-release]] · Status: **in progress** · Part of the website: [[step-7.8-website]]
+Up: [[phase-7-updates-and-first-release]] · Status: **done** · Part of the website: [[step-7.8-website]]
 
 - **Deliverables:** the site's texts in **German**, **French** and **Spanish** (owner,
   2026-10-25), each a JSON file in `src/i18n/` and its address (`/de`, `/fr`, `/es`), with the
@@ -34,3 +34,5 @@ Up: [[phase-7-updates-and-first-release]] · Status: **in progress** · Part of 
   The owner asked for this and [[step-7.9-console-more-languages]] together; the guard [[collaboration]] allows one step per prompt, so 7.9 came next, in the same workbooks (done the same day).
   **Open:** the reviews, then their corrections.
 - **Waiting for Danidepadawan (owner, 2026-11-05):** the workbooks are **not sent yet**: the apps page, Spotify and the local media ([[step-5.7-apps-page]], phase 5) are still to come, and their texts must be in the review. After that merge, every text in the five languages, `tools/translation-review export` again: the files made on 2026-11-05 are not to be used.
+- **Done (owner, 2026-11-29):** the translators are not available; the translations ship as they are, and the community
+  corrects them through GitHub issues ([[languages]]). The review workbooks (`tools/translation-review`) are not sent.

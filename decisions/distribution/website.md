@@ -1,10 +1,10 @@
 ---
 type: decision
-description: "The project's website: Angular, static on GitHub Pages, own repository and folder, its pages, English and Italian (German, French and Spanish planned), owneetos.org, no data collected, download as a redirect."
+description: "The project's website: Angular, static on GitHub Pages, own repository and folder, its pages, English, Italian, German, French and Spanish, owneetos.org, no data collected, download as a redirect."
 area: distribution
 status: active
 decided: 2026-10-20
-updated: 2026-11-23
+updated: 2026-11-29
 tags: [decision, distribution, website]
 ---
 # Website
@@ -64,7 +64,8 @@ Agreed with the owner on 2026-10-20, before the release; built in [[step-7.8-web
   (`src/i18n/en.json`, `it.json`) read by the site's own `I18nService`, not Angular's XLIFF i18n
   (owner, 2026-10-20). Each language has its own address, prerendered: English at `/`, Italian
   at `/it` (more languages: a file and a path). **German, French and Spanish** come next
-  ([[step-7.8k-website-more-languages]], owner, 2026-10-25), each checked by someone who speaks it.
+  ([[step-7.8k-website-more-languages]], owner, 2026-10-25); published without a review (owner, 2026-11-29: the
+  community corrects the translations through GitHub issues, [[languages]]).
 - **Look:** the console's tokens and fonts (Bricolage Grotesque, Lexend, the palettes,
   [[design-tokens]]) and its logo ([[step-7.6-final-logo-and-brand]]): for now the current
   provisional wordmark (owner, 2026-10-20), replaced in one place by the final logo of 7.6. The
@@ -154,6 +155,7 @@ project folder. No data collected keeps the site free of consent banners and GDP
 | 2026-10-24 | Search engines and sharing (7.8f): `hreflang` and canonical addresses, `sitemap.xml` and `robots.txt`, Open Graph with the sharing picture A (the logo and the slogan, in Dusk, one for every language), all generated with the site from its address (`SITE_URL`, given by GitHub in the Pages workflow). No long dashes in the site's texts. |
 | 2026-10-24 | Lighter fonts (7.8g): Lexend as its project's official WOFF2 (1.008, checked by hash); Bricolage Grotesque stays the console's TTF instance (no official WOFF2 of width 80). Then `feature/step7_website` merged into `main` in the three repositories (owner and Danidepadawan). |
 | 2026-10-25 | The site lives at **owneetos.org** (7.8h done). Its languages grow to **German, French and Spanish** (7.8k), each checked by people the authors know before it is published. |
+| 2026-11-29 | No review of the site's German, French and Spanish: published as they are, corrected by the community through GitHub issues; 7.8k done (owner). |
 | 2026-10-26 | Header (7.8m): the languages in a drop-down menu instead of five buttons; a light / dark switch (Daylight / Dusk), starting from the device's theme and kept in the visitor's browser only (localStorage, told on the Privacy page). |
 | 2026-11-01 | The user guide (7.3) is the site's guide page, grown into the illustrated guide: OwneetOS's screens and our own drawings (no other programs' screenshots); also trying from the stick, when the PC does not start from it, checking the download, the first steps; on the branch of the new languages. |
 | 2026-11-03 | The public signing key is published on the site as `owneetos.asc` (public half only), linked from the guide's check of the download; the guide shows no e-mail address. |

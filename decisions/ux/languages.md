@@ -4,16 +4,17 @@ description: "JSON message files, English default and fallback; Wave 1 in Englis
 area: ux
 status: active
 decided: 2026-10-03
-updated: 2026-10-29
+updated: 2026-11-29
 legacy: "PROJECT_RULES.md §9 (i18n)"
 tags: [decision, ux, i18n]
 ---
 # Interface languages
 
 - **i18n via JSON message files** with interchangeable labels; as many languages as possible.
-  Wave 1 ships **English, Italian, German, French and Spanish** (owner, 2026-10-26; the three new
-  ones checked by people the authors know, [[step-7.9-console-more-languages]], after
-  Danidepadawan's merge); adding a language must require no code changes.
+  Wave 1 ships **English, Italian, German, French and Spanish** (owner, 2026-10-26); adding a language must require no code
+  changes. **No review before the release** (owner, 2026-11-29: the translators are not available): the console and the
+  website are published with the translations as they are, and **the community corrects them through GitHub issues**
+  ([[step-7.9-console-more-languages]], [[step-7.8k-website-more-languages]]).
 - **English is the default language** (first boot, and fallback for any missing label); Italian is
   one of the additional languages.
 - The language is chosen from a list (a picker). The **keyboard layout** is chosen separately from
@@ -37,3 +38,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-10-26 | Wave 1 adds German, French and Spanish to English and Italian (step 7.9, after Danidepadawan's merge; checked by people the authors know). |
 | 2026-10-29 | The language picker lists the five languages of Wave 1 from the start, before German, French and Spanish are complete or checked (missing messages in English; the reviews may come later and invite the community to help); new screens come in the five languages. |
 | 2026-10-29 | German, French and Spanish translated for the whole console now, with step 6.1 (step 7.9 moved earlier); the picker alphabetical after English. |
+| 2026-11-29 | No review of German, French and Spanish before the release (the translators are not available): console and website published as they are, the community corrects the translations through GitHub issues; steps 7.9 and 7.8k done (owner). |
