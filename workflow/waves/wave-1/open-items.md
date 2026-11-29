@@ -29,7 +29,7 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
-| 48 | After Steam's removal ("keep the games") and its reinstallation the sign-in is lost | Reported by the owner (2026-11-29): to investigate and fix |
+| 48 | After Steam's removal ("keep the games") and its reinstallation the sign-in is lost | Fixed: owneetd 0.31.2 (Steam's folder left whole); update stick ready: to test |
 | 47 | Steam does not open after being removed (keeping the games) and installed again | Fixed: owneetd 0.31.1 (an address handed over during Steam's self-update); update stick ready: to test |
 
 ### Others
@@ -70,6 +70,11 @@ never here.
    deletes every other entry of Steam's folder; sign-in data also live in other files at its top (the `ssfn*` files of Steam
    Guard, named next to `config.vdf` and `loginusers.vdf` by account switchers; not proved on Linux). The way out: delete only
    Steam's program folders, by name, keeping every other file; their names and sizes to be read from FrankenPC's file list.
+   **Checked (log of 2026-11-29 21:11):** on Linux Steam has no `ssfn*` file nor `local.vdf`; its sign-in files (`config/`,
+   `~/.steam/registry.vdf`) were kept, untouched by the cleaning. The cause is not proved: most likely the broken first start of
+   item 47 (two Steams at once during their self-update, both ended), whose Steam logs are gone. **Fixed: owneetd 0.31.2:**
+   "keep the games" leaves Steam's whole folder (only its package goes): installed again, Steam starts as it was, no download,
+   the sign-in untouched; its program files (about 2.4 GB) stay. Go tests; to test.
 
 ## Decided, not built yet
 
