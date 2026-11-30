@@ -89,4 +89,5 @@ Up: [[phase-7-updates-and-first-release]] · Status: **in-progress**
   sections numbered; the console's buttons drawn as in its prompts; notes; screens with captions, made again by the interface
   previews of `docs/user-guide/screens.txt` (`--screens`). Sample: "Welcome" and "Apps", English and Italian. To approve, with
   the outline of the whole guide.
+- **Owner's correction (2026-11-30):** the cover and the back cover in one colour (Dusk's background), without the glows. Done.
 
