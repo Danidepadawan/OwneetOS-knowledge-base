@@ -1,6 +1,6 @@
 ---
 type: step
-description: "Illustrated guide: download, write the USB stick (balenaEtcher / Ventoy), disable Secure Boot (per-brand pointers), anti-cheat warning…"
+description: "Illustrated guide: the website's guide page (download, the USB stick, Secure Boot, first boot) and the complete user guide in PDF, good to print, in five languages."
 phase: "[[phase-7-updates-and-first-release]]"
 step: "7.3"
 status: in-progress
@@ -75,3 +75,10 @@ Up: [[phase-7-updates-and-first-release]] · Status: **in-progress**
   pages, no warning), the Italian page in a browser from the development server. **Left:** the
   screens made again in each language after [[step-7.6-final-logo-and-brand]] and
   [[step-5.7-apps-page]] (publishing came first, owner, 2026-11-04).
+- **The complete user guide (owner, 2026-11-30):** besides the website's guide page, a **complete guide of the system in PDF,
+  good to print**: a cover with the logo on the Dusk background, pages with the contents (chapters and sections, with their
+  pages), the guide itself with screenshots, and a last page as the back cover. The screenshots in English, made again on the
+  latest version of OwneetOS (`tools/frontend-preview`); the text in the **five languages**, one PDF each. Built with
+  **WeasyPrint in the builder VM** from sources in the code repository (texts, styles, the console's fonts), so that it is made
+  again at every version; installed in the VM with the owner's approval. Published on the website (the guide page) and with the
+  GitHub releases. Next: sample pages (cover, contents, one chapter, back cover) for the owner's approval, then the whole guide.

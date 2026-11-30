@@ -4,7 +4,7 @@ description: "The project's website: Angular, static on GitHub Pages, own reposi
 area: distribution
 status: active
 decided: 2026-10-20
-updated: 2026-11-29
+updated: 2026-11-30
 tags: [decision, distribution, website]
 ---
 # Website
@@ -165,3 +165,4 @@ project folder. No data collected keeps the site free of consent banners and GDP
 | 2026-11-04 | The guide and German, French and Spanish go online with the simpler home, before their planned moments (the guide after 5.7, the languages after their check); the guide's screens are made again and the languages checked afterwards. The owner sees no problem in naming the apps in a product not yet released; the names stay on the lawyer's list. |
 | 2026-11-09 | The GitHub pages follow the site: README updated with every website update; description and topics prepared here, set by the owner. |
 | 2026-11-23 | The GitHub pages' update is a standing routine of every website update, no longer an open item (item 9 closed, owner). |
+| 2026-11-30 | The guide page offers the complete user guide in PDF, one per language (step 7.3, owner). |
