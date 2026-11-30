@@ -82,3 +82,11 @@ Up: [[phase-7-updates-and-first-release]] · Status: **in-progress**
   **WeasyPrint in the builder VM** from sources in the code repository (texts, styles, the console's fonts), so that it is made
   again at every version; installed in the VM with the owner's approval. Published on the website (the guide page) and with the
   GitHub releases. Next: sample pages (cover, contents, one chapter, back cover) for the owner's approval, then the whole guide.
+- **Sample pages (2026-11-30):** `tools/user-guide` (WeasyPrint in the builder VM, installed with the owner's approval; the VM
+  updated with it, `pacman -Syu`) builds `out/user-guide/OwneetOS-User-Guide-LANG.pdf` from `docs/user-guide/LANG.md` and
+  `docs/user-guide/guide.css`: A4 for printing on both sides; the cover and the back cover in Dusk with the final logo (the
+  symbol and "OS" in the accent); the contents with leaders and page numbers; each chapter on a right page with a Dusk band;
+  sections numbered; the console's buttons drawn as in its prompts; notes; screens with captions, made again by the interface
+  previews of `docs/user-guide/screens.txt` (`--screens`). Sample: "Welcome" and "Apps", English and Italian. To approve, with
+  the outline of the whole guide.
+
