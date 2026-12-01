@@ -19,7 +19,7 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
-| 50 | The website's header: the menu button past the right edge below 411 px | demo ready: to approve |
+| 50 | The website's header: the menu button past the right edge below 411 px | fixed (fa31c45): to check on a phone |
 
 ### Waits for the owner's decision
 
@@ -65,7 +65,10 @@ never here.
    button keeps only its globe) and the buttons come closer; below 360 px the logo shows only its symbol. **Demo** (code
    commit d1e2e24, `design/demos/7.8n-website-home.html`): the Menu button a round 36 px icon (its name kept for
    screen readers), the buttons 8 px apart, the logo's symbol alone below 360 px; measured in Chromium at 320, 340, 359,
-   360, 375, 390, 414, 640, 641 and 820 px, English and German: everything inside the screen. Waits for the owner's approval.
+   360, 375, 390, 414, 640, 641 and 820 px, English and German: everything inside the screen. **Demo approved by the owner (2026-12-01).**
+   **Fixed (website commit fa31c45 on `main`, not pushed):** the header as in the demo; `ng test` (17 tests: the Menu button
+   keeps its name for screen readers), `npm run build` (31 pages); the built site measured in Chromium at the same ten widths,
+   five pages in the five languages: everything inside the screen. To check on the owner's phone after the push.
 
 ## Decided, not built yet
 
