@@ -105,4 +105,7 @@ Up: [[phase-7-updates-and-first-release]] · Status: **in-progress**
   catalogue). Fixed in code commit b025f13 (owneet-frontend 0.49.1, the French console's "tu" made "vous" too). **Confirmed by
   the owner (2026-12-01):** "everything is correct"; item 49 closed. **Left:** the PDFs on the website's guide page and with
   the GitHub releases.
-
+- **The PDFs on the website (owner, 2026-12-01):** in a box right under the guide's list of parts, the files in the site
+  itself (`public/`), on the site's `main` ([[website]]). **Demo** (`design/demos/7.3-user-guide.html`, English and Italian):
+  "The complete guide in PDF", "The whole system, chapter by chapter, with its screens: good to print.", the button
+  "Download the PDF (4 MB)" with the download icon. Waiting for the owner's approval; then the Angular page.

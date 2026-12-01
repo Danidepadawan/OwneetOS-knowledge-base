@@ -4,7 +4,7 @@ description: "The project's website: Angular, static on GitHub Pages, own reposi
 area: distribution
 status: active
 decided: 2026-10-20
-updated: 2026-11-30
+updated: 2026-12-01
 tags: [decision, distribution, website]
 ---
 # Website
@@ -53,6 +53,11 @@ Agreed with the owner on 2026-10-20, before the release; built in [[step-7.8-web
 - **The public signing key is on the site** (owner, 2026-11-03): `owneetos.org/owneetos.asc`, the
   public half only (primary key and signing subkey), for checking the ISO's signature. The guide
   names no e-mail address (the key's own identity still holds the project address).
+- **The complete user guide in PDF on the guide page** (owner, 2026-11-30 and 2026-12-01, [[step-7.3-user-guide]]): one
+  PDF per language, offered in a box right under the guide's list of parts ("The complete guide in PDF", a line, a
+  download button with its size), in the page's language. The files are part of the site (`public/`, served by
+  `owneetos.org`), not taken from the GitHub releases: they work before the first release, at the cost of about 21 MB of
+  the site's git history for each version. Built on the site's `main` (owner, 2026-12-01).
 - **The slogan "Plug it. Play it. Own it!" is never translated** (owner, 2026-10-24: more
   iconic): the same in every language's file and in the start-up animation (it replaces the
   Italian "Collegalo. Giocaci. Fallo tuo!" of 2026-10-20).
@@ -166,3 +171,4 @@ project folder. No data collected keeps the site free of consent banners and GDP
 | 2026-11-09 | The GitHub pages follow the site: README updated with every website update; description and topics prepared here, set by the owner. |
 | 2026-11-23 | The GitHub pages' update is a standing routine of every website update, no longer an open item (item 9 closed, owner). |
 | 2026-11-30 | The guide page offers the complete user guide in PDF, one per language (step 7.3, owner). |
+| 2026-12-01 | The guide's PDFs in a box under its list of parts, the files in the site itself (not the GitHub releases), on `main`. |
