@@ -3,12 +3,12 @@ type: step
 description: "The testers' boot entries, test log and installer leave the user ISO for a separate test ISO (package owneet-tester); the test PCs keep updating from their stick."
 phase: "[[phase-7-updates-and-first-release]]"
 step: "7.4a"
-status: in-progress
+status: done
 tags: [step, phase-7]
 ---
 # 7.4a User ISO and test ISO
 
-Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-release]] · Status: **in-progress**
+Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-release]] · Status: **done**
 
 - **Deliverables:** two ISOs from one profile (owner, 2026-12-01, [[test-pcs]]): the **user ISO**, what the
   releases publish, with only the "OwneetOS" boot entry and nothing for testers; the **test ISO**, the user ISO
@@ -40,3 +40,4 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
     damaged ("Volume Corrupt"); the test was made again from blank disks with clean restarts.
   - **For the owner:** FrankenPC gets the change with the next update stick: restart once more with the stick in,
     and the test log comes back. Waits for the owner's approval.
+- **Approved by the owner (2026-12-01): step done.**
