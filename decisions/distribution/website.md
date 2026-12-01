@@ -58,6 +58,9 @@ Agreed with the owner on 2026-10-20, before the release; built in [[step-7.8-web
   download button with its size), in the page's language. The files are part of the site (`public/`, served by
   `owneetos.org`), not taken from the GitHub releases: they work before the first release, at the cost of about 21 MB of
   the site's git history for each version. Built on the site's `main` (owner, 2026-12-01).
+- **The header fits a phone** (owner, 2026-12-01, [[open-items]] 50): below 640 px the Menu button keeps only its
+  icon (as the languages' button keeps only its globe) and the header's parts come closer; below 360 px the logo shows
+  only its symbol. Demo first (`design/demos/7.8n-website-home.html`).
 - **The slogan "Plug it. Play it. Own it!" is never translated** (owner, 2026-10-24: more
   iconic): the same in every language's file and in the start-up animation (it replaces the
   Italian "Collegalo. Giocaci. Fallo tuo!" of 2026-10-20).
@@ -172,3 +175,4 @@ project folder. No data collected keeps the site free of consent banners and GDP
 | 2026-11-23 | The GitHub pages' update is a standing routine of every website update, no longer an open item (item 9 closed, owner). |
 | 2026-11-30 | The guide page offers the complete user guide in PDF, one per language (step 7.3, owner). |
 | 2026-12-01 | The guide's PDFs in a box under its list of parts, the files in the site itself (not the GitHub releases), on `main`. |
+| 2026-12-01 | The header fits a phone: the Menu button only its icon below 640 px, the parts closer, the logo's symbol alone below 360 px (open item 50). |
