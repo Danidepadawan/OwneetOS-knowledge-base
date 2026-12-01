@@ -3,13 +3,13 @@ type: step
 description: "Illustrated guide: the website's guide page (download, the USB stick, Secure Boot, first boot) and the complete user guide in PDF, good to print, in five languages."
 phase: "[[phase-7-updates-and-first-release]]"
 step: "7.3"
-status: in-progress
+status: done
 legacy: "ROADMAP.md 7.3"
 tags: [step, phase-7]
 ---
 # 7.3 User guide
 
-Up: [[phase-7-updates-and-first-release]] · Status: **in-progress**
+Up: [[phase-7-updates-and-first-release]] · Status: **done**
 
 - **Deliverables:** illustrated guide: download, write the USB stick (balenaEtcher / Ventoy),
   disable Secure Boot (per-brand pointers), anti-cheat warning for Windows games, first boot.
@@ -125,3 +125,4 @@ Up: [[phase-7-updates-and-first-release]] · Status: **in-progress**
   the throwaway test key; `tools/lint` (two double blank lines left by commit b025f13 in `en.md` and `it.md` removed, the
   guide's HTML unchanged). The whole release job runs at the first release. Every deliverable of the step is done:
   waits for the owner's approval.
+- **Approved by the owner (2026-12-01): step done.**

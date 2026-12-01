@@ -16,7 +16,7 @@ Steps and their status: [[workflow/waves/wave-1/phase-7-updates-and-first-releas
 0. **First, now (owner, 2026-11-07):** [[step-6.7-preparing-other-disks]].
 0. **Then, now (owner, 2026-11-08):** [[step-6.8-games-on-disk-delete-and-progress]].
 1. The end of [[phase-5-streaming-apps-and-media]] (Danidepadawan; any tests on Chromium are his).
-2. [[step-7.3-user-guide]].
+2. ~~[[step-7.3-user-guide]]~~: done (owner, 2026-12-01).
 3. ~~[[step-7.8k-website-more-languages]] and [[step-7.9-console-more-languages]]~~: done without reviews (owner, 2026-11-29:
    the community corrects the translations through GitHub issues, [[languages]]).
 4. [[step-7.4-hardware-testing-and-v0.1.0]], without publishing.

@@ -39,7 +39,6 @@ owner's.
 
 | Step | What | Status |
 |---|---|---|
-| [[step-7.3-user-guide\|7.3]] | User guide | in-progress |
 | [[step-7.4-hardware-testing-and-v0.1.0\|7.4]] | Hardware testing and v0.1.0 | todo |
 | [[step-7.5-legal-review-before-the-public-launch\|7.5]] | Legal review before the public launch | in-progress |
 | [[step-7.8l-website-download-link\|7.8l]] | Website download link (at the release) | todo |
