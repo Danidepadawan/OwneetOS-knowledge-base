@@ -19,6 +19,7 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
+| 49 | The PDF guide's review: wording, the folder at the top of a disk, invented apps | fixed (b025f13): to check in the PDFs |
 
 ### Waits for the owner's decision
 
@@ -51,6 +52,18 @@ never here.
 
 ## The owner's reports, in detail
 
+49. **The PDF guide's review** (owner, 2026-12-01, [[step-7.3-user-guide]]): "everything else is fine", apart from:
+   the French console says "n'éteins pas" (tu) once while it says "vous" everywhere else: "n'éteignez pas"; section 5.1 in
+   Italian, "la scheda mostra loro" becomes "la scheda li mostra"; sections 7.2, 7.4, 7.5 and chapter 9: "in cima a un
+   disco" (at the top of a disk) "does not make much sense"; chapter 8: "are all those apps included in Owneet? If they are
+   not, remove them, they are misleading" (the Apps screens showed three apps the preview invents).
+   **Fixed (code commit b025f13, owneet-frontend 0.49.1):** every French console text that still said "tu" (updates,
+   copies, the emulator's windows: 22 texts) now says "vous"; the folder said as the disk's main folder in every guide and
+   in the console's English, Italian and German texts that said "at the top" / "radice" (French and Spanish keep "racine" /
+   "raíz", their usual words, already in their console); "la scheda li mostra"; the preview's catalogue as the real one (the
+   emulation program added with its own engine; `apps-disks-sort.txt` without the invented apps). The five PDFs made again
+   with new screens: the Apps section shows Videos, Music, Steam, Netflix, YouTube, Spotify and Emulation; with seven apps
+   the home shows "All apps", as the console does. To check in the PDFs.
 
 
 ## Decided, not built yet

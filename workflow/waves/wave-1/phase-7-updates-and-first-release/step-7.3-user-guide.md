@@ -100,4 +100,7 @@ Up: [[phase-7-updates-and-first-release]] · Status: **in-progress**
   (`docs/user-guide/screens.txt`); several older scenarios fixed for the Apps section and the other-disks page, and
   `user-guide-settings.txt` added; screens showing the names of real games left out. **Left:** the owner's review; the PDFs
   on the website's guide page and with the GitHub releases.
+- **The owner's review (2026-12-01, open item 49):** "everything else is fine", apart from a few words, the folder "at the
+  top of a disk" (now the disk's main folder) and the Apps screens showing apps OwneetOS does not offer (now only the real
+  catalogue). Fixed in code commit b025f13 (owneet-frontend 0.49.1, the French console's "tu" made "vous" too); to check.
 
