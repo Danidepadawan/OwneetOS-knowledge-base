@@ -102,5 +102,7 @@ Up: [[phase-7-updates-and-first-release]] · Status: **in-progress**
   on the website's guide page and with the GitHub releases.
 - **The owner's review (2026-12-01, open item 49):** "everything else is fine", apart from a few words, the folder "at the
   top of a disk" (now the disk's main folder) and the Apps screens showing apps OwneetOS does not offer (now only the real
-  catalogue). Fixed in code commit b025f13 (owneet-frontend 0.49.1, the French console's "tu" made "vous" too); to check.
+  catalogue). Fixed in code commit b025f13 (owneet-frontend 0.49.1, the French console's "tu" made "vous" too). **Confirmed by
+  the owner (2026-12-01):** "everything is correct"; item 49 closed. **Left:** the PDFs on the website's guide page and with
+  the GitHub releases.
 
