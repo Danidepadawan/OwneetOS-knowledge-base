@@ -4,7 +4,7 @@ description: "ISO on SourceForge, website on GitHub Pages, [owneet] pacman repo,
 area: distribution
 status: active
 decided: 2026-10-03
-updated: 2026-11-29
+updated: 2026-12-01
 legacy: "PROJECT_RULES.md §5"
 tags: [decision, distribution]
 ---
@@ -55,6 +55,12 @@ tags: [decision, distribution]
   before anything is published. Order of publishing: sources, then the ISO (SourceForge), then
   the packages (GitHub Release `vVERSION`), and last the list of releases, so nothing is ever
   visible without its sources.
+- **The user guide with every release (owner, 2026-12-01, [[step-7.3-user-guide]]):** the complete user guide
+  in PDF, one per language, is attached to every GitHub Release `vVERSION`, signed like the rest. The PDFs are
+  made in the builder VM and committed in `docs/user-guide/pdf/` (the same files as the website's guide page;
+  about 21 MB of git history for each version of the guide), not made by the release job (it would need
+  WeasyPrint and the interface preview in the container). `tools/release/check` stops a release whose PDFs are
+  missing, not for its MAJOR.MINOR (the texts' `version:` line) or older than their texts.
 - Arch packages are **pinned to Arch Linux Archive snapshots**; the snapshot date is advanced only
   after testing. CI builds use the ISO's snapshot for build dependencies too.
 - **Package signing**: see [[package-signing]].
@@ -98,3 +104,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-10-28 | Releasing (step 7.2): a tag on a release commit; the GitHub environment `release` needs an author's approval; release notes per version in every console language (drafted by the assistant, approved by the owner); published in the order sources, ISO, packages, list of releases. |
 | 2026-11-01 | Going back to any version (step 7.1b): the list from the signed list of releases (offline: the update row's notice; not checked yet: "Checking…" first); the warning opens at once, its size line appears when known; packages the older version does not know are removed. |
 | 2026-11-29 | Steam an optional app (owner, step 5.0.1): its package inside the ISO as Brave's, installed without internet when chosen (its 2.4 GB first download still by Steam at its first start); the 32-bit drivers stay always installed (Windows games from disks and 32-bit Linux games need them too); a new console has no Steam (its tile missing, A installs it), a console with Steam keeps it. |
+| 2026-12-01 | The complete user guide in PDF attached, signed, to every GitHub Release; the PDFs committed in `docs/user-guide/pdf/`, checked by `tools/release/check` (step 7.3, owner). |

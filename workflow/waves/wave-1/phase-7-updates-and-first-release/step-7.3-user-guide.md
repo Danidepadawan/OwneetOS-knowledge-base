@@ -116,3 +116,12 @@ Up: [[phase-7-updates-and-first-release]] · Status: **in-progress**
   the PDF's link and button, and every file's size against the button, which fails on a wrong size), `npm run build` (31
   pages, the PDFs in the output), the French and German pages from the built site in a browser (the box, the phone
   width, the PDF served). **Left:** the PDFs with the GitHub releases.
+- **The PDFs with the GitHub releases (owner, 2026-12-01, [[distribution-and-updates]]; code commits ae4beb4 and 409f900,
+  not pushed):** the five PDFs committed in `docs/user-guide/pdf/` (the website's files); `tools/release/build` signs them
+  and puts them in the GitHub Release `vVERSION`; `tools/release/publish` checks their signatures with the rest;
+  `tools/release/check` stops a release whose PDFs are missing, not for its MAJOR.MINOR or older than their texts;
+  `*.pdf` binary in `.gitattributes`. Checked in the builder VM: `tools/release/check 0.1.0` (the guide's checks pass),
+  and on a throwaway clone it stops for 0.2.0, for a text changed after its PDF and for a missing PDF; the PDFs signed with
+  the throwaway test key; `tools/lint` (two double blank lines left by commit b025f13 in `en.md` and `it.md` removed, the
+  guide's HTML unchanged). The whole release job runs at the first release. Every deliverable of the step is done:
+  waits for the owner's approval.
