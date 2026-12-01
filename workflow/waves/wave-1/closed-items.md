@@ -1937,3 +1937,21 @@ found here. Newest closings are added at the end.
    emulation program added with its own engine; `apps-disks-sort.txt` without the invented apps). The five PDFs made again
    with new screens: the Apps section shows Videos, Music, Steam, Netflix, YouTube, Spotify and Emulation; with seven apps
    the home shows "All apps", as the console does. Checked in the PDFs. **Confirmed by the owner** (2026-12-01: "everything is correct"). **Closed** (2026-12-01, owner).
+
+50. **The website's header past the edge on a phone** (seen by the assistant, 2026-12-01, while checking the guide's PDF
+   box on the German guide page at 390 px; the owner: record it and look at it now, [[step-7.8-website]]): the menu button
+   ("Menü") at the right of the header seems to go a few pixels past the screen's edge.
+   **Measured (2026-12-01, the built site in Chromium with a phone's width emulated, every language, every page: the header
+   is the same everywhere):** the header needs 411 px (the margins 16 + 16, the wordmark 140, the gap 28, the buttons 211:
+   languages 64, theme 36, "Menu" 91, gaps 10 + 10); below that the Menu button goes past the right edge, clipped: by 5 px
+   at 390, 20 at 375, 35 at 360, 75 at 320 (almost hidden). Fine from 414 up. Not about one language: "Menu", "Menü" and
+   "Menú" are as wide. The fix changes the approved header's look: the owner's choice first.
+   Also found: the approved demo 7.8n brings the header's parts closer on a phone (`.nav` gap 12 px below 640 px), the site
+   never did (28 px). **Owner's choice (2026-12-01):** below 640 px the Menu button keeps only its icon (as the languages'
+   button keeps only its globe) and the buttons come closer; below 360 px the logo shows only its symbol. **Demo** (code
+   commit d1e2e24, `design/demos/7.8n-website-home.html`): the Menu button a round 36 px icon (its name kept for
+   screen readers), the buttons 8 px apart, the logo's symbol alone below 360 px; measured in Chromium at 320, 340, 359,
+   360, 375, 390, 414, 640, 641 and 820 px, English and German: everything inside the screen. **Demo approved by the owner (2026-12-01).**
+   **Fixed (website commit fa31c45 on `main`, not pushed):** the header as in the demo; `ng test` (17 tests: the Menu button
+   keeps its name for screen readers), `npm run build` (31 pages); the built site measured in Chromium at the same ten widths,
+   five pages in the five languages: everything inside the screen. Checked on the owner's phone after the push. **Works on the owner's phone** (2026-12-01). **Closed** (2026-12-01, owner).
