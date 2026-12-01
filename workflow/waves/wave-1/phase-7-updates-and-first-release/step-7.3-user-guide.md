@@ -108,4 +108,11 @@ Up: [[phase-7-updates-and-first-release]] · Status: **in-progress**
 - **The PDFs on the website (owner, 2026-12-01):** in a box right under the guide's list of parts, the files in the site
   itself (`public/`), on the site's `main` ([[website]]). **Demo** (`design/demos/7.3-user-guide.html`, English and Italian):
   "The complete guide in PDF", "The whole system, chapter by chapter, with its screens: good to print.", the button
-  "Download the PDF (4 MB)" with the download icon. Waiting for the owner's approval; then the Angular page.
+  "Download the PDF (4 MB)" with the download icon (code commit 70508b6). **Approved by the owner (2026-12-01).**
+- **The PDFs on the guide page (2026-12-01, website commit ac22b39 on `main`, not pushed):** the box under the list of
+  parts, in the five languages (French "Mo"), the button downloading `user-guide/OwneetOS-User-Guide-LANG.pdf` in the
+  page's language, the Lucide download icon; the five PDFs in `public/user-guide/` (copied from `out/user-guide/` at every
+  version of the guide), their size on the button from `USER_GUIDE_MB` in `links.data.ts`. Checked: `ng test` (17 tests;
+  the PDF's link and button, and every file's size against the button, which fails on a wrong size), `npm run build` (31
+  pages, the PDFs in the output), the French and German pages from the built site in a browser (the box, the phone
+  width, the PDF served). **Left:** the PDFs with the GitHub releases.
