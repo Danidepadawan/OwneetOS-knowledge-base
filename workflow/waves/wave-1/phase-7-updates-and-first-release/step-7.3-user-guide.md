@@ -90,4 +90,14 @@ Up: [[phase-7-updates-and-first-release]] · Status: **in-progress**
   previews of `docs/user-guide/screens.txt` (`--screens`). Sample: "Welcome" and "Apps", English and Italian. To approve, with
   the outline of the whole guide.
 - **Owner's correction (2026-11-30):** the cover and the back cover in one colour (Dusk's background), without the glows. Done.
+  Also from the owner: no title in parentheses in the contents; the back cover mentions emulation. Then "go ahead".
+- **The whole guide, five languages (2026-12-01; code commits d4848ca, English and Italian, and de5919f, German, French
+  and Spanish):** 13 chapters, 55 sections, 46 pages in every language: Welcome; Before you start; Installing OwneetOS; The
+  first start; Home; Library; Games; Apps; Videos and Music; Disks and USB sticks; Settings; Updates; Problems and answers.
+  The console's labels exactly as its message files say them, in each language; the install chapters and the answers from
+  the website's guide texts (German "du", French "vous", Spanish "tú"); the folder names in each language; French
+  punctuation and German abbreviations with no-break spaces. Screens in English from 19 preview scenarios
+  (`docs/user-guide/screens.txt`); several older scenarios fixed for the Apps section and the other-disks page, and
+  `user-guide-settings.txt` added; screens showing the names of real games left out. **Left:** the owner's review; the PDFs
+  on the website's guide page and with the GitHub releases.
 
