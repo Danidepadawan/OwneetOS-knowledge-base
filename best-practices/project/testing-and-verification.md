@@ -18,7 +18,9 @@ How the roadmap steps have been verified so far.
   folders); integration tests with real virtual devices.
 - **Real hardware** last, by the owner (NiPoGi E3B AMD mini PC, desktop RTX 4060 + Intel UHD 770).
   Small hardware checks are batched with the next larger test ([[step-workflow]]); testers use the
-  "diagnostics" and "test games" boot entries and `owneet-testlog` (USB stick labelled OWNEETLOG).
+  **test ISO** ([[test-pcs]]): the "diagnostics" and "test games" boot entries and `owneet-testlog` (USB stick
+  labelled OWNEETLOG). What no owner's PC has (4 GB of RAM, graphics without Vulkan) is tested in the test VM
+  (owner, 2026-12-01, [[step-7.4b-hardware-tests-and-measurements]]).
 - **Measure** what the constraints talk about: ISO size, RAM (RSS per process), boot time; record
   the numbers in the step's outcome ([[hard-constraints]] C1).
 - What cannot be verified in a VM is said explicitly ("Not verifiable in the VM: …") and listed as a

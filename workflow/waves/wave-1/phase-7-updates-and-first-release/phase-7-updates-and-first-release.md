@@ -19,7 +19,9 @@ Steps and their status: [[workflow/waves/wave-1/phase-7-updates-and-first-releas
 2. ~~[[step-7.3-user-guide]]~~: done (owner, 2026-12-01).
 3. ~~[[step-7.8k-website-more-languages]] and [[step-7.9-console-more-languages]]~~: done without reviews (owner, 2026-11-29:
    the community corrects the translations through GitHub issues, [[languages]]).
-4. [[step-7.4-hardware-testing-and-v0.1.0]], without publishing.
+4. [[step-7.4-hardware-testing-and-v0.1.0]], without publishing, in four sub-steps (owner, 2026-12-01):
+   [[step-7.4a-user-iso-and-test-iso]], [[step-7.4b-hardware-tests-and-measurements]], [[step-7.4c-fixes]],
+   [[step-7.4d-release-v0.1.0]].
 5. [[step-7.10-donations-choice]].
 6. [[step-7.11-sourceforge-project]].
 7. [[step-7.5-legal-review-before-the-public-launch]], also covering what is planned for the following steps.

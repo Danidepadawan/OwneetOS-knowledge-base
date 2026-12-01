@@ -4,7 +4,7 @@ description: "Test PCs are installed with a tester installer and updated from th
 area: process
 status: active
 decided: 2026-10-13
-updated: 2026-11-12
+updated: 2026-12-01
 legacy: "PROJECT_RULES.md §13 (2026-10-13)"
 tags: [decision, process, testing]
 ---
@@ -21,8 +21,12 @@ tags: [decision, process, testing]
   OwneetOS packages, and only from that stick (option b; [[package-signing]]).
 - Test PCs: **"FrankenPC"** (i7-6700, 16 GB, 96 GB SSD + 2 TB HDD, GTX 1660 Super), installed; the
   **NiPoGi** stays a live-stick test PC.
-- The tester installer leaves the user ISO with the other test entries before the release
-  ([[step-workflow]], step 7.4). The user installer stays steps 6.3 and 6.4.
+- **A separate test ISO** (owner, 2026-12-01, [[step-7.4a-user-iso-and-test-iso]]): the user ISO has nothing for
+  testers; the test ISO is the user ISO plus the boot entries "diagnostics", "test games" and "Install OwneetOS
+  (testers)" and the package `owneet-tester` (the report, the test log, the testers' installer). The test PCs and the
+  owner's hardware tests use the test ISO; it is never published. The updates from the OWNEETLOG stick stay in
+  `owneet-base`, for systems with the tester mark only, and bring `owneet-tester` to the test PCs installed before.
+  The user installer stays steps 6.3 and 6.4.
 
 - **The test log takes a screenshot every 30 seconds** (owner, 2026-11-12): `owneet-testlog` saves
   what the screen shows to the OWNEETLOG stick every 30 seconds while the stick is in, so faults of the
@@ -40,3 +44,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-10-13 | **Test PCs are installed**, not run from a stick: a tester installer (step 4.2a, boot entry "Install OwneetOS (testers)") and updates from a USB stick (step 4.2b: the `owneet-updates` folder on the OWNEETLOG stick, applied automatically at boot and from Settings → System), before step 4.3. Nothing is published online. Only systems installed by the tester installer accept unsigned OwneetOS packages, and only from that stick (option b). Test PC: "FrankenPC" (i7-6700, 16 GB, 96 GB SSD + 2 TB HDD, GTX 1660 Super); the NiPoGi stays a live-stick test PC. |
 | 2026-10-16 | The test VM is updated in place from an OWNEETLOG stick image made by `tools/make-update-stick --image` in the builder VM: a new step 7.0 at the start of phase 7. |
 | 2026-11-12 | The test log (`owneet-testlog`, OWNEETLOG stick) takes a screenshot every 30 seconds (owner). |
+| 2026-12-01 | A separate test ISO: the user ISO has nothing for testers; the test ISO adds the testers' boot entries and the package `owneet-tester`; never published (step 7.4a, owner). |
