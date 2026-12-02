@@ -16,6 +16,9 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   closed against the 500 MB target ([[hard-constraints]] C1), and the boot time, **measured and recorded only**,
   no target (owner, 2026-12-01).
 - **Done when:** every cell tested, the numbers recorded here, the faults found in [[open-items]].
+- **The Intel cell on FrankenPC (owner, 2026-12-02):** after its NVIDIA test, FrankenPC is tested again without its
+  GTX 1660 Super, on the i7-6700's own Intel HD Graphics 530 (2015, Vulkan through Mesa): the desktop stays
+  untouched. `owneet-gpu-select` chooses the driver at every start, so the installed system needs no change.
 - **Measuring (2026-12-01):** the test log (`owneet-tester` 0.0.3) records, once per start, the start-up time
   (`systemd-analyze`, the seconds from the kernel's start to the interface's process, the session) and, in every
   report, the RAM in two readings: **used** as `free` shows it (total - available, which also counts the kernel's
