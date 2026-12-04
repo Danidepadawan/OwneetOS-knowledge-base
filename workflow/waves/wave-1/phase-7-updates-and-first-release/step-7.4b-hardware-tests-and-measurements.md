@@ -75,4 +75,9 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   the OwneetOS stick was disconnected for a moment 1.5 minutes in, when a Bluetooth adapter was plugged into the same
   USB hub: the live system could no longer read its image, and Steam and YouTube could not be installed
   ([[live-stick-lost-during-a-session]]). The test is to be done again, every USB device plugged in before power-on.
+  A third start (every USB device in before power-on): the logo missing again, Steam not installed, YouTube's install
+  started after ten tries and never ended; no log at all, the OWNEETLOG stick plugged in after the test log's first
+  minute. **The test log fixed (owner, 2026-12-04: "it must be done"):** `owneet-tester` 0.0.5 waits for the
+  OWNEETLOG stick for the whole session and moves the log onto it, the system log whole from the start (checked in
+  the test VM); a new test ISO of 2026-12-04 with it. The test is to be done again with it.
 - **Outcome:**
