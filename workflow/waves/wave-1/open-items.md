@@ -20,6 +20,7 @@ owner's.
 | # | What | Where it stands |
 |---|---|---|
 
+
 ### Waits for the owner's decision
 
 | # | What | Where it stands |
@@ -29,6 +30,7 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
+| 52 | Steam's tile shows no green dot while Steam is open | reported; logs being read |
 
 ### Others
 
@@ -50,7 +52,10 @@ never here.
 
 ## The owner's reports, in detail
 
-None at the moment.
+52. **Steam's tile shows no green dot while Steam is open** (owner, 2026-12-04, FrankenPC with its GTX, 7.4b test 1,
+   [[step-7.4b-hardware-tests-and-measurements]]): every step of the test went as written except one: with Steam open
+   (started from its tile, then Guide held to come back), its tile in the home's apps has no green dot; Steam itself
+   works as expected (its tile's Menu offered Resume and Close, and Close closed it). To look at in the test's logs.
 
 ## Decided, not built yet
 
