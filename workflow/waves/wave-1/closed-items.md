@@ -2014,3 +2014,18 @@ found here. Newest closings are added at the end.
    home and in the Apps section, the home's card with Resume and Close, Menu with Open and Close, Close asking Steam's
    question); preview `tools/preview-steps/steam-open-home.txt`. **Owner's test (FrankenPC with its GTX, 2026-12-04):**
    fixed. [[step-7.4c-fixes]]
+
+53. **The same emulator in two console folders is unpacked twice** (owner, 2026-12-04, from the disks' listings of 7.4b
+   test 1, [[step-7.4b-hardware-tests-and-measurements]]: "record the doubles"): on FrankenPC two emulators, each put in
+   the folders of two consoles, have two unpacked copies each in the console's own data (274 and 61 MiB more).
+   **Cause:** `owneet-emulator-run` unpacks an AppImage into a folder named after the file's place, so the same file in
+   two places gets two copies. One copy for both would save the room, but the emulator may keep its settings in that
+   folder: a way that does not mix two consoles' settings is to be proposed to the owner in [[step-7.4c-fixes]].
+   **Chosen (owner, 2026-12-04):** one shared copy for every place of the same file, in `emulator-copies`; the settings
+   are the console user's, not the copy's ([[users-own-emulators]]). Built in `owneetd` 0.31.3; closed once FrankenPC's
+   report shows each emulator unpacked once.
+   **Checked (2026-12-04)** in the builder VM with a stand-in AppImage, five cases: the same file in two consoles' folders
+   unpacked once; a copy made before taken over; a file gone, its folder removed and the copy kept for the other console;
+   a changed file, a new copy and the old one removed; a copy no emulator uses, removed. **Closed by the owner
+   (2026-12-04) on the VM's test:** not tested on FrankenPC, the owner tests no more of the user's own emulators in
+   Wave 1. [[step-7.4c-fixes]]

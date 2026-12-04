@@ -29,7 +29,6 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
-| 53 | The same emulator in two console folders is unpacked twice | way chosen (owner, 2026-12-04: one shared copy, [[users-own-emulators]]); built in `owneetd` 0.31.3, on the OWNEETLOG stick; to check on FrankenPC with its GTX |
 | 55 | Remove the ported program's unpacked copy on FrankenPC, keeping the program on the disk | test switch built in `owneet-tester` 0.0.4 and installed on FrankenPC (2026-12-04); the copy's code written in the stick's `owneet-debug.txt`: removed at FrankenPC's next start |
 
 ### Others
@@ -52,15 +51,6 @@ never here.
 
 ## The owner's reports, in detail
 
-53. **The same emulator in two console folders is unpacked twice** (owner, 2026-12-04, from the disks' listings of 7.4b
-   test 1, [[step-7.4b-hardware-tests-and-measurements]]: "record the doubles"): on FrankenPC two emulators, each put in
-   the folders of two consoles, have two unpacked copies each in the console's own data (274 and 61 MiB more).
-   **Cause:** `owneet-emulator-run` unpacks an AppImage into a folder named after the file's place, so the same file in
-   two places gets two copies. One copy for both would save the room, but the emulator may keep its settings in that
-   folder: a way that does not mix two consoles' settings is to be proposed to the owner in [[step-7.4c-fixes]].
-   **Chosen (owner, 2026-12-04):** one shared copy for every place of the same file, in `emulator-copies`; the settings
-   are the console user's, not the copy's ([[users-own-emulators]]). Built in `owneetd` 0.31.3; closed once FrankenPC's
-   report shows each emulator unpacked once.
 55. **Remove the ported program's unpacked copy on FrankenPC** (owner, 2026-12-04, after the disks' listings of 7.4b
    tests 1 and 2): the copy (1.1 GB) left by the attempts of open item 51 goes; the program itself stays on the disk
    ("I try to leave it on the disk"). The console removes such a copy by itself only when the program is gone from
