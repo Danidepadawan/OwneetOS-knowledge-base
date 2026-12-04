@@ -4,7 +4,7 @@ description: "The user brings emulators and games; OwneetOS ships, downloads, li
 area: games
 status: active
 decided: 2026-11-25
-updated: 2026-11-27
+updated: 2026-12-04
 tags: [decision, games, legal]
 ---
 # The user's own emulators
@@ -55,6 +55,9 @@ tags: [decision, games, legal]
   emulator, and not even the consoles they are made for; invented names in examples and demos. In the conversation they may be named.
 - **From 2026-11-25 no game and no emulator is named in the vault** (owner): tests and faults are described without them.
 - It replaces step 4.9's first plan, an emulation program shipped with the console ([[architecture-stack]], [[optional-apps]]).
+- **Native ports of console games are not a part of Wave 1** (owner, 2026-12-04): a program that runs one console game
+  natively, put in the emulation folder, is listed and started like an emulator, but making it work is [[wave-2]] 23
+  (Wave 1's test found it crashing at start on NVIDIA, in its own window).
 
 Step: [[step-4.9-the-users-own-emulators]]. Research: [[users-own-emulators-design]]. Guards: [[legal]], [[product-invariants]]. To the legal
 review: [[step-7.5-legal-review-before-the-public-launch]].
@@ -75,3 +78,4 @@ review: [[step-7.5-legal-review-before-the-public-launch]].
 | 2026-11-27 | Built before the next test, in 5.0.1 opened for it alone; named in the code and the credits; its games through its own interface; the app "Emulation"; fourteen parts approved (owner). |
 | 2026-11-27 | The emulation program after the fourth test's fixes; the list of its packages out of git until the legal review; a list of its parts to approve, the missing ones added later by the user, plug and play (owner). |
 | 2026-11-27 | The recognised emulators' controls written as the original controllers', in [[controller-input-map]]; the remote with a pointer: one setting for every game, R3 sideways; a setting the console cannot make work (the emulator's own Bluetooth adapter) is left to the user (owner). |
+| 2026-12-04 | Native ports of console games (a program running one console game natively, in the emulation folder) are not a part of Wave 1: moved to Wave 2 (open item 51 closed, owner). |

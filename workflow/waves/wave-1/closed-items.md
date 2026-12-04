@@ -1955,3 +1955,28 @@ found here. Newest closings are added at the end.
    **Fixed (website commit fa31c45 on `main`, not pushed):** the header as in the demo; `ng test` (17 tests: the Menu button
    keeps its name for screen readers), `npm run build` (31 pages); the built site measured in Chromium at the same ten widths,
    five pages in the five languages: everything inside the screen. Checked on the owner's phone after the push. **Works on the owner's phone** (2026-12-01). **Closed** (2026-12-01, owner).
+
+51. **A game for another console and its ported program are not listed** (owner, 2026-12-03, before the 7.4b tests;
+   [[users-own-emulators]], [[games-on-disk]]): the owner's own copy of a game made for another console and a program
+   that runs it (an AppImage) are both in the games folder; the console does not list the game. No name is written here
+   (local guard on games). **What the code does:** the games folder is for PC games: only its sub-folders are games (a
+   file at its top is ignored); in a game folder an AppImage counts only with the exec bit; a folder with nothing to start
+   on Linux or Windows (a console game's own files) is not listed. A game for another console goes, with its program, in
+   the emulation folder (one folder per console, with `Emulatori` and `Giochi` in it); an emulator without a card is
+   started as the user chooses once in the game's details ("how it starts"). Also seen: the emulators' runner starts an
+   AppImage without its exec bit, the games folder does not list one: a difference to check. Asked the owner where the
+   two are exactly (and the disk's file system), or the OWNEETLOG stick (the console's log says why a folder is left out).
+   **The owner's logs (FrankenPC, 2026-12-04; read, then deleted from the stick because they named the game):** moved
+   into the emulation folder, the console lists it ("1 emulator, 1 game" for that console; in the games folder it had
+   been "nothing to start: not listed"). Started three times, the program ends each time 2-3 s after starting:
+   `owneet-emulator-run` unpacks and starts it ("0 option(s)"), the program says it uses the host's NVIDIA driver, then
+   its own Python 3.14 (a Nix-built AppImage) crashes calling address 0 (SIGSEGV, no usable stack). Published facts
+   (its project pages): it opens a GTK4 settings window first (an option skips it), it has been tested on one AMD GPU
+   only, and crashes at start (code 139) are its most reported problem. The crash happens in that window, before any
+   game: the console does not close it. **Hypotheses, not proved:** GTK4 drawing with the GPU through the NVIDIA driver
+   inside the program's own libraries; or a desktop service the window expects (the GTK portal fails at the same
+   moment: "cannot open display"). **Proposed:** two testers' switches in `owneet-emulator-run` (read from
+   `owneet-debug.txt` on the OWNEETLOG stick): one prints the program's Python stack at the crash, one draws GTK
+   without the GPU; batched with the 7.4b stick.
+   **Moved to Wave 2 (owner, 2026-12-04):** "native ports are not a part of Wave 1, and I do not want to go back to the
+   testing phase": [[wave-2]] 23. Nothing built. **Closed** (2026-12-04, owner).

@@ -82,3 +82,12 @@ Scope agreed so far: [[wave-1-scope]] (later waves).
 - **22. Waking the console with the controller (owner, 2026-11-13):** [[step-6.10-waking-the-console-with-the-controller]],
   moved from Wave 1: only Guide wakes it, a setting off by default; the Wave 1 tests found that it depends on the
   Bluetooth adapter (the FrankenPC's woke the PC the instant it slept whenever allowed to).
+- **23. Native ports of console games (owner, 2026-12-04):** a program that runs one console game natively (an
+  AppImage beside the player's own copy of that game), put in the emulation folder like an emulator, is not a part
+  of Wave 1 ("I do not want to go back to the testing phase"). What Wave 1's tests found (open item 51, closed):
+  in the games folder such a pair is not listed (it is not a PC game); in the emulation folder it is listed and
+  started, and the owner's one crashed 2-3 s after starting on FrankenPC (NVIDIA), inside its own GTK4 settings
+  window, before any game. Hypotheses to check here: GTK4 drawing through the NVIDIA driver inside the program's own
+  libraries, or a desktop service its window expects; the two testers' switches proposed then (the program's
+  Python stack at the crash; GTK drawn without the GPU) are the first step. No name is written (local guard on
+  games).
