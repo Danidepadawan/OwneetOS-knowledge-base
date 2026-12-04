@@ -58,6 +58,10 @@ tags: [decision, games, legal]
 - **Native ports of console games are not a part of Wave 1** (owner, 2026-12-04): a program that runs one console game
   natively, put in the emulation folder, is listed and started like an emulator, but making it work is [[wave-2]] 23
   (Wave 1's test found it crashing at start on NVIDIA, in its own window).
+- **An emulator's AppImage is unpacked once, whatever the folders it is in** (owner, 2026-12-04, [[open-items]] 53):
+  one shared copy for every place of the same file (same name, size and date), in the console's own data
+  (`emulator-copies`), not one per console folder; the copies made before are merged, and a copy no emulator uses any
+  more goes. The emulator's settings are the console user's, not the copy's, so two consoles' settings do not mix.
 
 Step: [[step-4.9-the-users-own-emulators]]. Research: [[users-own-emulators-design]]. Guards: [[legal]], [[product-invariants]]. To the legal
 review: [[step-7.5-legal-review-before-the-public-launch]].
@@ -79,3 +83,4 @@ review: [[step-7.5-legal-review-before-the-public-launch]].
 | 2026-11-27 | The emulation program after the fourth test's fixes; the list of its packages out of git until the legal review; a list of its parts to approve, the missing ones added later by the user, plug and play (owner). |
 | 2026-11-27 | The recognised emulators' controls written as the original controllers', in [[controller-input-map]]; the remote with a pointer: one setting for every game, R3 sideways; a setting the console cannot make work (the emulator's own Bluetooth adapter) is left to the user (owner). |
 | 2026-12-04 | Native ports of console games (a program running one console game natively, in the emulation folder) are not a part of Wave 1: moved to Wave 2 (open item 51 closed, owner). |
+| 2026-12-04 | An emulator's AppImage is unpacked once, in one shared copy for every place of the same file; the earlier copies merged, unused copies removed (open item 53, owner). |

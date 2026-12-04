@@ -67,4 +67,6 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   Intel, a video for 2 minutes: used 1512-1570 MiB, programs 905-975, kernel 150-159; after closing it, used 1027,
   programs 449, kernel 137. Start-up: firmware 11.4 s + loader 1.0 s + kernel 2.2 s + userspace 3.5 s = 18.2 s.
   FrankenPC's tests without its GTX are over: the card goes back for good ([[test-pcs]]).
+- **Paused for fixes (owner, 2026-12-04):** before the NiPoGi's cell, the fixes of [[open-items]] 52, 53 and 55 are
+  brought forward from [[step-7.4c-fixes]] and checked on FrankenPC with its GTX; this step stays in progress.
 - **Outcome:**

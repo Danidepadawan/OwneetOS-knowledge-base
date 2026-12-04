@@ -18,5 +18,9 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   late, seen on Intel), made while [[step-7.4b-hardware-tests-and-measurements]] is still in progress, so that it is
   checked on FrankenPC's Intel graphics before the GTX goes back ([[step-workflow]]: an author asks to move on).
   Not reproduced at test 2b (2026-12-04): the owner closed the item without a fix; nothing was built.
+- **Brought forward (owner, 2026-12-04):** the fixes of [[open-items]] 52 (Steam's tile without its green dot), 53
+  (the same emulator unpacked twice) and 55 (the ported program's unpacked copy on FrankenPC), made while
+  [[step-7.4b-hardware-tests-and-measurements]] is still in progress and checked on FrankenPC with its GTX before the
+  NiPoGi's cell of 7.4b ([[step-workflow]]: an author asks to move on).
 - **Done when:** none of them is left open for v0.1.0 (or the owner moves it to [[wave-2]]).
 - **Outcome:**
