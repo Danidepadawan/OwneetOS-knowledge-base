@@ -35,4 +35,19 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   Not measurable in the VM: the normal session (gamescope), the home screen after the set-up (no controller).
   The same test ISO live in the VM: used 825 MiB, programs 391, kernel 83 (a live system keeps its changed files
   in RAM: C1 is measured on an installed system); start-up 16.8 s (reading the image), the interface at 24 s.
+- **Test 1, FrankenPC with its GTX 1660 Super (owner, 2026-12-04; installed, 16 GB, gamescope):** updated from the
+  OWNEETLOG stick (`owneet-base` 0.0.96 to 0.0.97, then `owneet-tester` at the next start, the test log from the
+  start after), then the round of the test: idle, a game from the games folder (Guide, Resume, Close the game), Steam
+  (open, Guide held, closed from its tile), a web app (a video, Guide, closed from its tile), idle again, shut down.
+  Every step as written except one: **Steam's tile shows no green dot while Steam is open** ([[open-items]] 52; the
+  screenshot shows the home's card not showing Steam open either). **Start-up:** firmware 12.0 s + loader 1.0 s +
+  kernel 2.1 s + userspace 6.2 s = 21.3 s; the interface's process 14 s after the kernel's start. **RAM, first idle**
+  (Steam and Brave closed): used 1015-1067 MiB; programs 318-362, kernel 181-195; the biggest: owneet-frontend 357,
+  gamescope 179, Xwayland 95 MiB RSS. **RAM, second idle** after the round (nothing left open; 15 minutes, flat):
+  used 1350-1387 MiB; programs 485-497, kernel 229-237; gamescope 258 and Xwayland 125 MiB RSS keep the graphics
+  memory the game and the apps used. While open: Steam, used 2342 / programs 1359; the web app, used 1859 /
+  programs 952. **The disks' listings:** the top of every disk clean (only the console's folders and Steam's
+  library); in the console's own data, a ported program's unpacked copy (1.1 GB) left by the attempts of open item
+  51, and two emulators unpacked twice each (274 and 61 MiB: the same program in two console folders gets a copy
+  for each).
 - **Outcome:**

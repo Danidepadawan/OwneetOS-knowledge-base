@@ -20,7 +20,6 @@ owner's.
 | # | What | Where it stands |
 |---|---|---|
 
-
 ### Waits for the owner's decision
 
 | # | What | Where it stands |
@@ -30,7 +29,7 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
-| 52 | Steam's tile shows no green dot while Steam is open | reported; logs being read |
+| 52 | Steam's tile shows no green dot while Steam is open | cause found (the home is not told Steam is open); fix in 7.4c |
 
 ### Others
 
@@ -55,7 +54,14 @@ never here.
 52. **Steam's tile shows no green dot while Steam is open** (owner, 2026-12-04, FrankenPC with its GTX, 7.4b test 1,
    [[step-7.4b-hardware-tests-and-measurements]]): every step of the test went as written except one: with Steam open
    (started from its tile, then Guide held to come back), its tile in the home's apps has no green dot; Steam itself
-   works as expected (its tile's Menu offered Resume and Close, and Close closed it). To look at in the test's logs.
+   works as expected (its tile's Menu offered Resume and Close, and Close closed it). **Cause (logs and code,
+   2026-12-04):** owneetd saw Steam open ("app started id=steam", "app exited" when closed); the screenshot with Steam
+   open shows the home's card still offering the last game's Play and A "Open" on Steam's tile: the home does not see
+   Steam open at all. The home is told only of the open game, web app or player (`runningGame || runningWebApp ||
+   runningPlayer`), and a tile's dot compares the open app's id with "web:" + the tile's id, never "steam". The approved
+   demos (5.0.1b, 5.7d) show Steam open like a web app: its tile's green dot, the home's card with Resume and Close.
+   A fault, not a change of the look: to fix in [[step-7.4c-fixes]] (the emulation program, opened the same way, to
+   check too).
 
 ## Decided, not built yet
 
