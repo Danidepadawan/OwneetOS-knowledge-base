@@ -2029,3 +2029,13 @@ found here. Newest closings are added at the end.
    a changed file, a new copy and the old one removed; a copy no emulator uses, removed. **Closed by the owner
    (2026-12-04) on the VM's test:** not tested on FrankenPC, the owner tests no more of the user's own emulators in
    Wave 1. [[step-7.4c-fixes]]
+
+55. **Remove the ported program's unpacked copy on FrankenPC** (owner, 2026-12-04, after the disks' listings of 7.4b
+   tests 1 and 2): the copy (1.1 GB) left by the attempts of open item 51 goes; the program itself stays on the disk
+   ("I try to leave it on the disk"). The console removes such a copy by itself only when the program is gone from
+   its disk, so a test switch does it: `owneet.debug.remove_unpacked=CODE` in `owneet-debug.txt` (`owneet-tester`
+   0.0.4, 2026-12-04; CODE is the end of the copy's folder name, `docs/tester-install.md`). It goes on the OWNEETLOG
+   stick with FrankenPC's next update (the fixes of [[step-7.4c-fixes]]); closed once the report shows the copy gone.
+   **Done (2026-12-04):** the switch written on the stick by the assistant; at FrankenPC's next start the report said the
+   copy removed (1144 MiB), the disk's listing no longer has it and the console's own data went from 4.0 to 2.9 GB; the
+   switch taken off the stick again. Confirmed by the report, as agreed. [[step-7.4c-fixes]]

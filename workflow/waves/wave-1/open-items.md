@@ -29,7 +29,6 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
-| 55 | Remove the ported program's unpacked copy on FrankenPC, keeping the program on the disk | test switch built in `owneet-tester` 0.0.4 and installed on FrankenPC (2026-12-04); the copy's code written in the stick's `owneet-debug.txt`: removed at FrankenPC's next start |
 
 ### Others
 
@@ -50,13 +49,6 @@ The steps' status is kept in their own notes; this table follows them. What move
 never here.
 
 ## The owner's reports, in detail
-
-55. **Remove the ported program's unpacked copy on FrankenPC** (owner, 2026-12-04, after the disks' listings of 7.4b
-   tests 1 and 2): the copy (1.1 GB) left by the attempts of open item 51 goes; the program itself stays on the disk
-   ("I try to leave it on the disk"). The console removes such a copy by itself only when the program is gone from
-   its disk, so a test switch does it: `owneet.debug.remove_unpacked=CODE` in `owneet-debug.txt` (`owneet-tester`
-   0.0.4, 2026-12-04; CODE is the end of the copy's folder name, `docs/tester-install.md`). It goes on the OWNEETLOG
-   stick with FrankenPC's next update (the fixes of [[step-7.4c-fixes]]); closed once the report shows the copy gone.
 
 ## Decided, not built yet
 
