@@ -29,9 +29,9 @@ tags: [decision, process, testing]
   The user installer stays steps 6.3 and 6.4.
 - **After 7.4b (owner, 2026-12-04):** the NiPoGi is tested live from the test ISO's stick in
   [[step-7.4b-hardware-tests-and-measurements]], then installed for good after the release, from the user ISO, as an
-  end user would; FrankenPC stays installed with the test version, **without its GTX 1660 Super**: every later
-  test on it (the checks of [[step-7.4c-fixes]] included) runs on its Intel HD 530, and the owner is never asked to
-  put the card back or take it out again for a test (owner, 2026-12-04).
+  end user would; FrankenPC stays installed with the test version. **Its GTX 1660 Super goes back for good** once the
+  tests that need FrankenPC without it are done, while it is out (owner, 2026-12-04: "if there are tests to do on
+  FrankenPC without the GTX, let us do them now"): the owner is never asked to take it out again.
 
 - **The test log takes a screenshot every 30 seconds** (owner, 2026-11-12): `owneet-testlog` saves
   what the screen shows to the OWNEETLOG stick every 30 seconds while the stick is in, so faults of the
@@ -51,4 +51,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-11-12 | The test log (`owneet-testlog`, OWNEETLOG stick) takes a screenshot every 30 seconds (owner). |
 | 2026-12-01 | A separate test ISO: the user ISO has nothing for testers; the test ISO adds the testers' boot entries and the package `owneet-tester`; never published (step 7.4a, owner). |
 | 2026-12-04 | The NiPoGi tested live now, installed for good after the release as an end user would; FrankenPC stays with the test version (owner). |
-| 2026-12-04 | FrankenPC stays without its GTX: the later tests on it run on the Intel HD 530; never ask to put the card back or take it out for a test (owner). |
+| 2026-12-04 | FrankenPC's GTX goes back for good once the tests that need it out are done now; never ask to take it out again (owner). |
