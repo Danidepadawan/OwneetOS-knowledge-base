@@ -69,4 +69,10 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   FrankenPC's tests without its GTX are over: the card goes back for good ([[test-pcs]]).
 - **Paused for fixes (owner, 2026-12-04):** before the NiPoGi's cell, the fixes of [[open-items]] 52, 53 and 55 are
   brought forward from [[step-7.4c-fixes]] and checked on FrankenPC with its GTX; this step stays in progress.
+- **Test 3, the NiPoGi E3B (AMD), live from the test ISO of 2026-12-04 (owner, 2026-12-04), in progress:** the PC's
+  boot menu shows both USB sticks (the same model) by the same name; started from the ISO's stick alone. At the start,
+  the slogan without the logo ([[open-items]] 56), at both starts. At the second start (screen 1440 × 900 at 75 Hz, HDMI)
+  the OwneetOS stick was disconnected for a moment 1.5 minutes in, when a Bluetooth adapter was plugged into the same
+  USB hub: the live system could no longer read its image, and Steam and YouTube could not be installed
+  ([[live-stick-lost-during-a-session]]). The test is to be done again, every USB device plugged in before power-on.
 - **Outcome:**

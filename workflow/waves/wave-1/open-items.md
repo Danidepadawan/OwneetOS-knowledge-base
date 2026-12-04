@@ -29,6 +29,7 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
+| 56 | The start-up animation shows the slogan but not the logo, seen again on the NiPoGi (AMD, live) | reported; cause to find in 7.4c ([[closed-items]] 54) |
 
 ### Others
 
@@ -49,6 +50,13 @@ The steps' status is kept in their own notes; this table follows them. What move
 never here.
 
 ## The owner's reports, in detail
+
+56. **The start-up animation shows the slogan but not the logo, again** (owner, 2026-12-04, NiPoGi E3B, AMD, live from the
+   test ISO of 2026-12-04, 7.4b, [[step-7.4b-hardware-tests-and-measurements]]): the three words of the slogan appear,
+   the logo above them does not, as in [[closed-items]] 54 (FrankenPC on Intel, closed without a fix: not reproduced).
+   Seen now on another PC, other graphics and another screen than FrankenPC's (owner), so not only a screen arriving late. The logo is a Canvas (`Logo.qml`)
+   repainted only when its width or content changes. Seen at two starts in a row, the screen at 1440 × 900 over HDMI;
+   no error from the interface in the journal. Cause to find in [[step-7.4c-fixes]].
 
 ## Decided, not built yet
 
