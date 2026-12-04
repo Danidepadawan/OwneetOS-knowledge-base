@@ -31,7 +31,8 @@ owner's.
 |---|---|---|
 | 52 | Steam's tile shows no green dot while Steam is open | cause found (the home is not told Steam is open); fix in 7.4c |
 | 53 | The same emulator in two console folders is unpacked twice | cause known (one copy per file's place); a way to propose to the owner in 7.4c |
-| 54 | The start-up animation shows the slogan but not the logo (FrankenPC on Intel) | to look at in 7.4c; one question to the owner |
+| 54 | The start-up animation shows the slogan but not the logo (FrankenPC on Intel) | seen only with the screen plugged in after power-on; to look at in 7.4c |
+| 55 | Remove the ported program's unpacked copy on FrankenPC, keeping the program on the disk | test switch built in `owneet-tester` 0.0.4; goes on the stick with FrankenPC's next update |
 
 ### Others
 
@@ -76,7 +77,16 @@ never here.
    **What the logs say (2026-12-04):** no error from the interface; the animation ran to its end ("The start-up
    animation is over"); the screen was 1366 × 768 over HDMI. The logo of the animation is drawn by the interface
    (`Logo.qml`, a Canvas, fading in from transparent over 2 s); the slogan is plain text. Cause not found yet: to
-   look at in [[step-7.4c-fixes]]. Asked the owner whether test 1 (with the GTX) showed the logo, and on which screen.
+   look at in [[step-7.4c-fixes]]. **The owner's answer (2026-12-04):** test 1 showed the logo, on the same screen
+   (only the plug changed); at test 2's start the screen was plugged in after power-on, before the animation began;
+   at a second start, with the screen plugged in from power-on, the logo showed. So the logo is lost when the screen
+   arrives late (a TV turned on or plugged in late may do the same): to reproduce and fix in 7.4c.
+55. **Remove the ported program's unpacked copy on FrankenPC** (owner, 2026-12-04, after the disks' listings of 7.4b
+   tests 1 and 2): the copy (1.1 GB) left by the attempts of open item 51 goes; the program itself stays on the disk
+   ("I try to leave it on the disk"). The console removes such a copy by itself only when the program is gone from
+   its disk, so a test switch does it: `owneet.debug.remove_unpacked=CODE` in `owneet-debug.txt` (`owneet-tester`
+   0.0.4, 2026-12-04; CODE is the end of the copy's folder name, `docs/tester-install.md`). It goes on the OWNEETLOG
+   stick with FrankenPC's next update (the fixes of [[step-7.4c-fixes]]); closed once the report shows the copy gone.
 
 ## Decided, not built yet
 

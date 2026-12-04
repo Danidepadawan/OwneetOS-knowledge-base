@@ -4,7 +4,7 @@ description: "Test PCs are installed with a tester installer and updated from th
 area: process
 status: active
 decided: 2026-10-13
-updated: 2026-12-01
+updated: 2026-12-04
 legacy: "PROJECT_RULES.md §13 (2026-10-13)"
 tags: [decision, process, testing]
 ---
@@ -27,6 +27,9 @@ tags: [decision, process, testing]
   owner's hardware tests use the test ISO; it is never published. The updates from the OWNEETLOG stick stay in
   `owneet-base`, for systems with the tester mark only, and bring `owneet-tester` to the test PCs installed before.
   The user installer stays steps 6.3 and 6.4.
+- **After 7.4b (owner, 2026-12-04):** the NiPoGi is tested live from the test ISO's stick in
+  [[step-7.4b-hardware-tests-and-measurements]], then installed for good after the release, from the user ISO, as an
+  end user would; FrankenPC stays installed with the test version.
 
 - **The test log takes a screenshot every 30 seconds** (owner, 2026-11-12): `owneet-testlog` saves
   what the screen shows to the OWNEETLOG stick every 30 seconds while the stick is in, so faults of the
@@ -45,3 +48,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-10-16 | The test VM is updated in place from an OWNEETLOG stick image made by `tools/make-update-stick --image` in the builder VM: a new step 7.0 at the start of phase 7. |
 | 2026-11-12 | The test log (`owneet-testlog`, OWNEETLOG stick) takes a screenshot every 30 seconds (owner). |
 | 2026-12-01 | A separate test ISO: the user ISO has nothing for testers; the test ISO adds the testers' boot entries and the package `owneet-tester`; never published (step 7.4a, owner). |
+| 2026-12-04 | The NiPoGi tested live now, installed for good after the release as an end user would; FrankenPC stays with the test version (owner). |
