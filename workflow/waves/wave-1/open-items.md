@@ -31,7 +31,7 @@ owner's.
 |---|---|---|
 | 52 | Steam's tile shows no green dot while Steam is open | cause found (the home is not told Steam is open); fix in 7.4c |
 | 53 | The same emulator in two console folders is unpacked twice | cause known (one copy per file's place); a way to propose to the owner in 7.4c |
-| 54 | The start-up animation shows the slogan but not the logo (FrankenPC on Intel) | seen only with the screen plugged in after power-on; to look at in 7.4c |
+| 54 | The start-up animation shows the slogan but not the logo (FrankenPC on Intel) | seen only with the screen plugged in after power-on; fix brought forward from 7.4c (owner), checked on Intel before the GTX goes back |
 | 55 | Remove the ported program's unpacked copy on FrankenPC, keeping the program on the disk | test switch built in `owneet-tester` 0.0.4; goes on the stick with FrankenPC's next update |
 
 ### Others
@@ -81,6 +81,9 @@ never here.
    (only the plug changed); at test 2's start the screen was plugged in after power-on, before the animation began;
    at a second start, with the screen plugged in from power-on, the logo showed. So the logo is lost when the screen
    arrives late (a TV turned on or plugged in late may do the same): to reproduce and fix in 7.4c.
+   **Brought forward (owner, 2026-12-04: "bring forward the fix of item 54"):** fixed now, while 7.4b stays in
+   progress, and checked on FrankenPC's Intel graphics before its GTX goes back for good ([[test-pcs]]); first a
+   start with the screen's video cable plugged in 15 s after power-on, with the OWNEETLOG stick (test 2b).
 55. **Remove the ported program's unpacked copy on FrankenPC** (owner, 2026-12-04, after the disks' listings of 7.4b
    tests 1 and 2): the copy (1.1 GB) left by the attempts of open item 51 goes; the program itself stays on the disk
    ("I try to leave it on the disk"). The console removes such a copy by itself only when the program is gone from

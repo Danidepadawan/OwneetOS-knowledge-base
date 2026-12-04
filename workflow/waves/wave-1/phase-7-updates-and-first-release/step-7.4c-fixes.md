@@ -14,5 +14,8 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   [[open-items]], fixed and confirmed by the owner.
 - **Checked on hardware (owner, 2026-12-04):** on FrankenPC with its GTX back, for good; nothing may need it out again
   ([[test-pcs]]): a fix that can only be checked on its Intel graphics is checked before the card goes back.
+- **Brought forward (owner, 2026-12-04):** the fix of [[open-items]] 54 (the start-up logo lost when the screen arrives
+  late, seen on Intel), made while [[step-7.4b-hardware-tests-and-measurements]] is still in progress, so that it is
+  checked on FrankenPC's Intel graphics before the GTX goes back ([[step-workflow]]: an author asks to move on).
 - **Done when:** none of them is left open for v0.1.0 (or the owner moves it to [[wave-2]]).
 - **Outcome:**
