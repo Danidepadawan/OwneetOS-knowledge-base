@@ -29,9 +29,8 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
-| 52 | Steam's tile shows no green dot while Steam is open | fix built (`owneet-frontend` 0.49.2, 2026-12-04): Steam open shown as a web app; on the OWNEETLOG stick, to check on FrankenPC with its GTX |
 | 53 | The same emulator in two console folders is unpacked twice | way chosen (owner, 2026-12-04: one shared copy, [[users-own-emulators]]); built in `owneetd` 0.31.3, on the OWNEETLOG stick; to check on FrankenPC with its GTX |
-| 55 | Remove the ported program's unpacked copy on FrankenPC, keeping the program on the disk | test switch built in `owneet-tester` 0.0.4, on the OWNEETLOG stick (2026-12-04); the owner writes the copy's code in `owneet-debug.txt` |
+| 55 | Remove the ported program's unpacked copy on FrankenPC, keeping the program on the disk | test switch built in `owneet-tester` 0.0.4 and installed on FrankenPC (2026-12-04); the copy's code written in the stick's `owneet-debug.txt`: removed at FrankenPC's next start |
 
 ### Others
 
@@ -53,17 +52,6 @@ never here.
 
 ## The owner's reports, in detail
 
-52. **Steam's tile shows no green dot while Steam is open** (owner, 2026-12-04, FrankenPC with its GTX, 7.4b test 1,
-   [[step-7.4b-hardware-tests-and-measurements]]): every step of the test went as written except one: with Steam open
-   (started from its tile, then Guide held to come back), its tile in the home's apps has no green dot; Steam itself
-   works as expected (its tile's Menu offered Resume and Close, and Close closed it). **Cause (logs and code,
-   2026-12-04):** owneetd saw Steam open ("app started id=steam", "app exited" when closed); the screenshot with Steam
-   open shows the home's card still offering the last game's Play and A "Open" on Steam's tile: the home does not see
-   Steam open at all. The home is told only of the open game, web app or player (`runningGame || runningWebApp ||
-   runningPlayer`), and a tile's dot compares the open app's id with "web:" + the tile's id, never "steam". The approved
-   demos (5.0.1b, 5.7d) show Steam open like a web app: its tile's green dot, the home's card with Resume and Close.
-   A fault, not a change of the look: to fix in [[step-7.4c-fixes]] (the emulation program, opened the same way, to
-   check too).
 53. **The same emulator in two console folders is unpacked twice** (owner, 2026-12-04, from the disks' listings of 7.4b
    test 1, [[step-7.4b-hardware-tests-and-measurements]]: "record the doubles"): on FrankenPC two emulators, each put in
    the folders of two consoles, have two unpacked copies each in the console's own data (274 and 61 MiB more).
