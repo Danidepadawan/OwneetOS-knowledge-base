@@ -62,4 +62,9 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   1555-1726; Steam, used 2300-2766 / programs 1605-1955; a Steam game, used 3875 / programs 3124. The web app was
   open 74 s between two reports (the test log's round took up to 106 s on this PC), so it has no reading here.
   The kernel's part is lower than with the NVIDIA driver (134-178 against 181-237 MiB).
+- **Test 2b, FrankenPC on Intel again (owner, 2026-12-04):** open item 54 tried again (the screen's USB power plugged
+  in after power-on, then a restart): the logo showed every time, not reproduced, the item closed. The web app on
+  Intel, a video for 2 minutes: used 1512-1570 MiB, programs 905-975, kernel 150-159; after closing it, used 1027,
+  programs 449, kernel 137. Start-up: firmware 11.4 s + loader 1.0 s + kernel 2.2 s + userspace 3.5 s = 18.2 s.
+  FrankenPC's tests without its GTX are over: the card goes back for good ([[test-pcs]]).
 - **Outcome:**

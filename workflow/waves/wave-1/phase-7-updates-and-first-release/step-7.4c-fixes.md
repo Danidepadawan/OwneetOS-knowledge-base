@@ -17,5 +17,6 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
 - **Brought forward (owner, 2026-12-04):** the fix of [[open-items]] 54 (the start-up logo lost when the screen arrives
   late, seen on Intel), made while [[step-7.4b-hardware-tests-and-measurements]] is still in progress, so that it is
   checked on FrankenPC's Intel graphics before the GTX goes back ([[step-workflow]]: an author asks to move on).
+  Not reproduced at test 2b (2026-12-04): the owner closed the item without a fix; nothing was built.
 - **Done when:** none of them is left open for v0.1.0 (or the owner moves it to [[wave-2]]).
 - **Outcome:**

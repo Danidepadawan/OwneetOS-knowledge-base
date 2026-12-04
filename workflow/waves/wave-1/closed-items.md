@@ -1980,3 +1980,21 @@ found here. Newest closings are added at the end.
    without the GPU; batched with the 7.4b stick.
    **Moved to Wave 2 (owner, 2026-12-04):** "native ports are not a part of Wave 1, and I do not want to go back to the
    testing phase": [[wave-2]] 23. Nothing built. **Closed** (2026-12-04, owner).
+
+54. **The start-up animation shows the slogan but not the logo** (owner, 2026-12-04, FrankenPC without its GTX, on the
+   Intel HD 530, 7.4b test 2, [[step-7.4b-hardware-tests-and-measurements]]): at the start the slogan's three words
+   appear as they should, the logo above them does not. The logo in the top bar shows (screenshots of the test).
+   **What the logs say (2026-12-04):** no error from the interface; the animation ran to its end ("The start-up
+   animation is over"); the screen was 1366 × 768 over HDMI. The logo of the animation is drawn by the interface
+   (`Logo.qml`, a Canvas, fading in from transparent over 2 s); the slogan is plain text. Cause not found yet: to
+   look at in [[step-7.4c-fixes]]. **The owner's answer (2026-12-04):** test 1 showed the logo, on the same screen
+   (only the plug changed); at test 2's start the screen was plugged in after power-on, before the animation began;
+   at a second start, with the screen plugged in from power-on, the logo showed. So the logo is lost when the screen
+   arrives late (a TV turned on or plugged in late may do the same): to reproduce and fix in 7.4c.
+   **Brought forward (owner, 2026-12-04: "bring forward the fix of item 54"):** fixed now, while 7.4b stays in
+   progress, and checked on FrankenPC's Intel graphics before its GTX goes back for good ([[test-pcs]]); first a
+   start with the screen's video cable plugged in 15 s after power-on, with the OWNEETLOG stick (test 2b).
+   **Test 2b (owner, 2026-12-04, FrankenPC on Intel, OWNEETLOG stick):** at the first start the owner had unplugged only
+   the screen's USB power, not its HDMI cable; done the same way again, and at a restart, the logo showed every time:
+   not reproduced. "It was not a serious fault anyway": closed without a fix (nothing built). **Closed** (2026-12-04,
+   owner).
