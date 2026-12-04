@@ -30,6 +30,8 @@ owner's.
 | # | What | Where it stands |
 |---|---|---|
 | 52 | Steam's tile shows no green dot while Steam is open | cause found (the home is not told Steam is open); fix in 7.4c |
+| 53 | The same emulator in two console folders is unpacked twice | cause known (one copy per file's place); a way to propose to the owner in 7.4c |
+| 54 | The start-up animation shows the slogan but not the logo (FrankenPC on Intel) | to look at in 7.4c; one question to the owner |
 
 ### Others
 
@@ -62,6 +64,19 @@ never here.
    demos (5.0.1b, 5.7d) show Steam open like a web app: its tile's green dot, the home's card with Resume and Close.
    A fault, not a change of the look: to fix in [[step-7.4c-fixes]] (the emulation program, opened the same way, to
    check too).
+53. **The same emulator in two console folders is unpacked twice** (owner, 2026-12-04, from the disks' listings of 7.4b
+   test 1, [[step-7.4b-hardware-tests-and-measurements]]: "record the doubles"): on FrankenPC two emulators, each put in
+   the folders of two consoles, have two unpacked copies each in the console's own data (274 and 61 MiB more).
+   **Cause:** `owneet-emulator-run` unpacks an AppImage into a folder named after the file's place, so the same file in
+   two places gets two copies. One copy for both would save the room, but the emulator may keep its settings in that
+   folder: a way that does not mix two consoles' settings is to be proposed to the owner in [[step-7.4c-fixes]].
+54. **The start-up animation shows the slogan but not the logo** (owner, 2026-12-04, FrankenPC without its GTX, on the
+   Intel HD 530, 7.4b test 2, [[step-7.4b-hardware-tests-and-measurements]]): at the start the slogan's three words
+   appear as they should, the logo above them does not. The logo in the top bar shows (screenshots of the test).
+   **What the logs say (2026-12-04):** no error from the interface; the animation ran to its end ("The start-up
+   animation is over"); the screen was 1366 × 768 over HDMI. The logo of the animation is drawn by the interface
+   (`Logo.qml`, a Canvas, fading in from transparent over 2 s); the slogan is plain text. Cause not found yet: to
+   look at in [[step-7.4c-fixes]]. Asked the owner whether test 1 (with the GTX) showed the logo, and on which screen.
 
 ## Decided, not built yet
 

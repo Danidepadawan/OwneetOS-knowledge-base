@@ -50,4 +50,16 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   library); in the console's own data, a ported program's unpacked copy (1.1 GB) left by the attempts of open item
   51, and two emulators unpacked twice each (274 and 61 MiB: the same program in two console folders gets a copy
   for each).
+- **Test 2, FrankenPC without its GTX, on the Intel HD 530 (owner, 2026-12-04; installed, 16 GB, gamescope, a
+  1366 × 768 screen over HDMI):** the driver chosen by itself, no change to the system. The same round as test 1
+  (the owner first started a Steam game by mistake, closed it and Steam, and went on from the games folder's game).
+  Every step as written; one new fault: **the start-up animation shows the slogan but not the logo** ([[open-items]]
+  54). **Start-up:** firmware 10.7 s + loader 1.2 s + kernel 2.2 s + userspace 3.6 s = 17.7 s; the interface's
+  process 11 s after the kernel's start. **RAM, first idle** (one reading): used 1079 MiB; programs 511, kernel 134;
+  the biggest: owneet-frontend 242, gamescope 142, Xwayland 100 MiB RSS. **RAM, second idle** after the round
+  (nothing left open; 2 minutes, flat): used 1296-1320 MiB; programs 689-697, kernel 176-178; owneet-frontend 305,
+  gamescope 143, Xwayland 108 MiB RSS. While open: a game from the games folder, used 2186-2344 / programs
+  1555-1726; Steam, used 2300-2766 / programs 1605-1955; a Steam game, used 3875 / programs 3124. The web app was
+  open 74 s between two reports (the test log's round took up to 106 s on this PC), so it has no reading here.
+  The kernel's part is lower than with the NVIDIA driver (134-178 against 181-237 MiB).
 - **Outcome:**
