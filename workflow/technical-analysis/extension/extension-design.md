@@ -12,14 +12,19 @@ Code: `extension/` (Manifest V3), `daemon/cmd/owneet-bridge`. Bindings: [[contro
 
 ## Input
 
-- A content script in the **top frame** reads the controller through the Gamepad API (a loop on
-  `requestAnimationFrame`). Repeat timing, stick dead zone and analog triggers follow the
-  [[controller-input-map]]. Standard button 16 (Guide) is **ignored**: Guide is owneetd's
-  ([[guide-button]]).
-- **The controller is read in the standard layout**, also when Brave does not know it (`mapping`
-  ""): Xbox-style controllers on the xpad driver (11 buttons, 8 axes: D-pad on axes 6 / 7,
-  triggers on axes 2 / 5) are translated (`extension/content/pad.js`, 2026-10-22); other layouts
-  are read as they come ([[controller-without-standard-layout-in-brave]]).
+- A content script in the **top frame** reads the controller in a loop on `requestAnimationFrame`.
+  Repeat timing, stick dead zone and analog triggers follow the [[controller-input-map]].
+- **The controller's state comes from owneetd** (owner, 2026-12-07, [[architecture-stack]]), not
+  from Brave's Gamepad API: while a web app is on screen and the pointer is off, owneetd reads the
+  controllers without a grab (`daemon/internal/webpad`, the pointer's reader with SDL's database)
+  and publishes `webapp.pad`, 16 buttons 0…1 and 4 axes −1…1 in the Gamepad API's standard layout;
+  `owneet-bridge` passes it to the extension as `{"type": "pad"}`. Guide is never in it
+  ([[guide-button]]); Steam's virtual controller is left out by owneetd. owneetd sends only changes
+  (at most one per 16 ms): the page starts from a controller with nothing pressed, so that the
+  first press counts. Before: the Gamepad API, with the layouts translated in
+  `extension/content/pad.js` ([[controller-without-standard-layout-in-brave]]); it gave the page no
+  Nintendo Switch Pro Controller over Bluetooth, though Brave held its HID device ([[open-items]]
+  60), and lost the first press of a page.
 - While the console's keyboard is open the loop pauses: the frontend reads the controller.
 - **While the keyboard is open the ring stays around the field** (owner, 2026-10-17, as in the
   approved demo); the loop only stops reading the controller.

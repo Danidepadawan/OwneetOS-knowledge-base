@@ -12,6 +12,7 @@ Read the lines here before investigating a problem: the symptom may already be k
 ## Notes
 
 - [[brave-extension-worker-cached]] — OPEN (fix in owneet-base 0.0.39, to verify on a real update): a used web app profile gets a changed extension worker only when the manifest's version AND the worker's file name both change; one alone keeps the old worker or leaves none.
+- [[brave-gives-the-page-no-nintendo-controller]] — In a web app (YouTube) the controller does nothing at all, not even B's \"Close YouTube?\", while it works everywhere else: Brave gave the page no Nintendo Switch Pro Controller over Bluetooth (pads=[] in the test log), though it held its HID device. Fixed by taking the controller from owneetd.
 - [[brave-native-messaging-host-not-found]] — Brave never starts owneet-bridge: the native-messaging manifest in the web app's profile is ignored. Also the step-by-step path to see Brave's hidden errors.
 - [[brave-reopens-old-tabs-in-a-web-app]] — Brave's window \"Fix the tabs slowing your browser\" lists other tabs of the web app, Spotify asks \"Listen on this phone\" or plays \"on Web Player\": Brave reopened the previous session's tabs, hidden behind the kiosk window.
 - [[brave-widevine-window-over-a-web-app]] — Brave shows its own window 'Restart browser to enable Google Widevine' (Block / Allow) over a web app; the controller cannot close it. Comes after every Widevine download.

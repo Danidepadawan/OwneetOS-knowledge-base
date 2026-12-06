@@ -29,8 +29,8 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
-| 60 | YouTube's "Get started" page cannot be passed with the controller | cause found (2026-12-06): Brave sees no controller at all with the Pro Controller over Bluetooth; the owner's choice (2026-12-07): the buttons from owneetd; to build |
-| 62 | The pointer cannot be turned off in a web app: the home's card offers "Resume with the pointer" again | cause found (2026-12-06): the card checks the pointer against a running game only; brought forward (owner, 2026-12-07); to fix |
+| 60 | YouTube's "Get started" page cannot be passed with the controller | built (`owneetd` 0.31.6, `owneet-base` 0.0.99): the controller from owneetd, checked in the test VM; waits for the owner's test on the NiPoGi |
+| 62 | The pointer cannot be turned off in a web app: the home's card offers "Resume with the pointer" again | built (`owneet-frontend` 0.49.4), checked in the preview; waits for the owner's test |
 
 ### Others
 
@@ -78,6 +78,13 @@ never here.
    owneetd, which already reads every controller (Guide, the pointer), instead of Brave's Gamepad API; owneetd only
    reads, never grabs ([[architecture-stack]]). Set aside: a virtual Xbox controller for the controllers Brave cannot
    read, and making Brave read it.
+   **Built (2026-12-07):** `owneetd` 0.31.6 (`daemon/internal/webpad`: while a web app is on screen and the pointer
+   is off, the controllers' state in the standard layout, `webapp.pad`; `owneet-bridge` passes it on) and
+   `owneet-base` 0.0.99 (the extension reads it instead of the Gamepad API, and starts from a controller with nothing
+   pressed so that the first press counts; `pad.js` removed) ([[brave-gives-the-page-no-nintendo-controller]]). Go
+   tests. Test VM (live, cage, the virtual controller): YouTube's "Get started" passed with the first A, the D-pad
+   moved, B asked "Close YouTube?"; the journal says `pad=owneetd flow=live`. Waits for the owner's test on the NiPoGi
+   with the Pro Controller.
 62. **The pointer cannot be turned off in a web app** (owner, 2026-12-06, NiPoGi, live, YouTube): the pointer turned on
    from the home's card ("Resume with the pointer") could not be turned off; it went off only when YouTube closed. The
    journal: "pointer on" at 19:54:43, "back to the app" again at 19:54:55, never "pointer off" by the user.
@@ -85,6 +92,9 @@ never here.
    (`pointerOn` in `theme.qml` compares with `runningGame`); for a web app it always offers "Resume with the pointer",
    which resumes with the pointer still on. Fix for [[step-7.4c-fixes]]: compare with the app the card shows (game,
    web app, player or Steam).
+   **Built (2026-12-07):** `owneet-frontend` 0.49.4: the card compares with the app it shows. Preview
+   `tools/preview-steps/web-app-pointer.txt`: with the pointer on, YouTube's card shows "Pointer on" and "Turn the
+   pointer off". Waits for the owner's test.
 ## Decided, not built yet
 
 Nothing at the moment.

@@ -3,7 +3,7 @@ type: known-solution
 description: "In a web app LT / RT and the D-pad do nothing (the left stick, A and B work), and the right stick scrolls oddly: Brave reports the controller with no layout (mapping \"\"), in the Linux driver's order."
 status: solved
 seen: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-07
 tags: [known-solution, extension, controllers, brave]
 ---
 # A controller without the standard layout in Brave
@@ -44,6 +44,10 @@ from SDL's mapping database, which owneetd already has.
    while the owner pressed LT, RT and the D-pad in a known order.
 
 ## Watch out
+
+- **Since owneet-base 0.0.99 and owneetd 0.31.6 (2026-12-07)** the extension no longer reads the Gamepad API:
+  owneetd reads the controllers with SDL's database and sends their state to the page in the standard layout
+  ([[extension-design]], [[open-items]] 60); `pad.js` is gone. What follows is for the history.
 
 - Test web apps **with the D-pad**, not only the left stick.
 - A new controller that misbehaves only in web apps: run the probe first (its name and `mapping`).
