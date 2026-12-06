@@ -3,7 +3,7 @@ type: known-solution
 description: "On a live system every install fails at once (\"Steam was not installed\", a web app not installed) and the journal is full of SQUASHFS errors and I/O errors on loop0: the OwneetOS USB stick was disconnected for a moment, often by plugging another USB device into the same hub."
 status: solved
 seen: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-06
 tags: [known-solution, testing, live, usb]
 ---
 # The live system loses its USB stick during a session
@@ -39,6 +39,10 @@ the kernel's USB lines (`grep -E "kernel: usb [0-9]-"`) showed the stick, the Bl
 one GenesysLogic USB 2.1 hub, and the adapter appearing right after the stick's disconnection.
 
 ## Watch out
+
+- "Steam was not installed" at once on a live system has a second cause, with the stick fine: no pacman keyring on the
+  live system (`Public keyring not found` in the journal, [[open-items]] 58, 2026-12-06). Look for SQUASHFS errors
+  before blaming the stick.
 
 - The two test sticks are the same model, so the PC's boot menu names both "UEFI: VendorCo ProductCode…": with
   both plugged in it may start the OWNEETLOG stick, which cannot start (the screen only redraws). Start with the

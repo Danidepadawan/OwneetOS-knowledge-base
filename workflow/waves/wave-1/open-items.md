@@ -30,6 +30,10 @@ owner's.
 | # | What | Where it stands |
 |---|---|---|
 | 56 | The start-up animation shows the slogan but not the logo, seen again on the NiPoGi (AMD, live) | reported; cause to find in 7.4c ([[closed-items]] 54) |
+| 57 | The interface crashed after the first setup's Wi-Fi connection: the session restarted and the setup was asked again | cause found (the interface's requests to owneetd); fix in 7.4c |
+| 58 | On the live system, Steam is never installed: no pacman keyring | cause found; fix in 7.4c |
+| 59 | Widevine's first download on a fresh live system ran past owneetd's 60 s limit (the second took 18 s) | reported; 7.4c |
+| 60 | YouTube's "Get started" page cannot be passed with the controller | reported; 7.4c |
 
 ### Others
 
@@ -56,7 +60,32 @@ never here.
    the logo above them does not, as in [[closed-items]] 54 (FrankenPC on Intel, closed without a fix: not reproduced).
    Seen now on another PC, other graphics and another screen than FrankenPC's (owner), so not only a screen arriving late. The logo is a Canvas (`Logo.qml`)
    repainted only when its width or content changes. Seen at two starts in a row, the screen at 1440 × 900 over HDMI;
-   no error from the interface in the journal. Cause to find in [[step-7.4c-fixes]].
+   no error from the interface in the journal. Cause to find in [[step-7.4c-fixes]]. Seen a third time on the NiPoGi
+   (owner, 2026-12-06, the "system in RAM" entry), the stick working all along.
+57. **The interface crashed after the first setup's Wi-Fi connection** (owner, 2026-12-06, NiPoGi E3B, live, "system in
+   RAM", 7.4b, [[step-7.4b-hardware-tests-and-measurements]]): the language and the network were asked twice. The
+   journal: 2 s after "connected to Wi-Fi", `QIODevice::read (QTcpSocket): device not open`, then owneet-frontend
+   SEGV; gamescope ended 25 s later and `owneet-session` restarted it. Stack: a `QLocalSocket` deleted later
+   (`deleteLater`) emits `disconnected` from its destructor (`close` → `disconnectFromHost`) into the interface.
+   Cause: `Daemon::request` (`frontend/owneet-frontend/src/backend/owneet/Daemon.cpp`) ends a request that failed
+   (`errorOccurred`) or timed out by deleting its data buffer and scheduling the socket's deletion, while the socket's
+   handlers stay connected; the socket's later `disconnected` writes into the freed buffer. The same warning came once
+   more at 11:28 without a crash. Fix for [[step-7.4c-fixes]]: disconnect the socket's handlers before deleting it, and
+   keep the buffer alive with the socket.
+58. **On the live system, Steam is never installed** (owner, 2026-12-06, NiPoGi, live): "Steam was not installed" at
+   once, both tries. pacman: `Public keyring not found; have you run 'pacman-key --init'?`, `keyring is not writable`,
+   `required key missing from keyring`. The live ISO never creates pacman's keyring (only the installers do,
+   `pacman-key --init` and `--populate`), so no Arch package can be installed from the stick; Brave installed because
+   it comes as a package file inside the ISO. Steam in the live session is agreed ([[steam-integration]], 12 GB of RAM;
+   the NiPoGi has 15). Likely also behind the Steam failure of 2026-12-04 ([[live-stick-lost-during-a-session]]).
+   Fix for [[step-7.4c-fixes]]: create and populate the keyring at the live system's start.
+59. **Widevine's first download ran past the time limit** (owner, 2026-12-06, NiPoGi, live, YouTube's first opening):
+   "Google Widevine could not be downloaded" after owneetd's 60 s (`widevineFetchTimeout`); the second try took 18 s.
+   The first start of a just-installed Brave on a fresh system is slower. To look at in [[step-7.4c-fixes]].
+60. **YouTube's "Get started" page cannot be passed with the controller** (owner, 2026-12-06, NiPoGi, live): after the
+   first opening, YouTube's page "Watch the latest videos, just for you" with its "Get started" button: A did not press
+   it. With the pointer (Guide, the tile's options) the owner got past it and played a video; he did not find how to
+   turn the pointer off (it went off when YouTube closed). To look at in [[step-7.4c-fixes]].
 
 ## Decided, not built yet
 

@@ -88,4 +88,15 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   October without trouble.
   Editing the boot options by hand failed (the editor showed no line), so the test ISO of 2026-12-06 has a boot
   entry "OwneetOS (system in RAM)" ([[test-pcs]]); checked in the test VM.
+  **Fifth start (owner, 2026-12-06), "OwneetOS (system in RAM)" of the test ISO of 2026-12-06:** the session ran
+  whole and logged: the OWNEETLOG stick never appeared (no USB event after the start), so the test log wrote onto the
+  OwneetOS stick's own boot partition, as designed. No USB fault and no read error this time. Start-up: firmware
+  14.7 s + loader 15.8 s + kernel 1 min 36 s (copying the 2 GB image into RAM) + userspace 17.8 s; the interface about
+  2 minutes after the kernel's start (not comparable with a start that reads the stick; RAM not comparable either:
+  the image itself sits in RAM). Found: the logo missing again ([[open-items]] 56); the interface crashed (SEGV)
+  2 s after the first setup's Wi-Fi connection and the session restarted, so the language and the network were asked
+  again ([[open-items]] 57); Steam not installed, at once, both tries: the live system has no pacman keyring
+  ([[open-items]] 58); YouTube installed, Widevine's first download stopped at owneetd's 60 s limit, the second took
+  18 s ([[open-items]] 59); YouTube's "Get started" page could not be passed with the controller, only with the
+  pointer ([[open-items]] 60); a minute of video played, then YouTube closed from its tile.
 - **Outcome:**
