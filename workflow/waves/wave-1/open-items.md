@@ -29,8 +29,8 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
-| 60 | YouTube's "Get started" page cannot be passed with the controller | not reproduced in the test VM (A passes it); seen again on the NiPoGi (2026-12-06), no logs of that start: a check on the NiPoGi with the test log (`owneet-tester` 0.0.6) |
-| 61 | Steam's first opening downloads in the background with nothing on screen to say so | built (`owneetd` 0.31.5): "Preparing Steam" stays until Steam is ready; waits for the owner's test on the NiPoGi |
+| 60 | YouTube's "Get started" page cannot be passed with the controller | cause found (2026-12-06): Brave sees no controller at all with the Pro Controller over Bluetooth; how to fix it: the owner's choice |
+| 62 | The pointer cannot be turned off in a web app: the home's card offers "Resume with the pointer" again | cause found (2026-12-06): the card checks the pointer against a running game only; to fix |
 
 ### Others
 
@@ -65,23 +65,23 @@ never here.
    **Seen again (owner, 2026-12-06, NiPoGi, live, the rebuilt test ISO of 2026-12-06):** "YouTube did not read the
    controller's input". No logs of that start: the test log wrote nothing on the OwneetOS stick (see 7.4b). To check
    again on the NiPoGi with the test log of `owneet-tester` 0.0.6.
-61. **Steam's first opening downloads in the background with nothing on screen to say so** (owner, 2026-12-06, NiPoGi,
-   live, the rebuilt test ISO of 2026-12-06, 7.4b, [[step-7.4b-hardware-tests-and-measurements]]): Steam's first
-   download ran in the background without any notice making it known; the owner supposed it was there, "but an end
-   user cannot know it". The console is meant to show its preparation screen ("Preparing Steam", `Preparing.qml`) on
-   Steam's first start. The owner's idea: the usual preparation screen, maybe with a notification as well.
-   **Owner (2026-12-06):** no notification: the preparation screen the console already has is enough ("if it is
-   already handled, that is fine"). So the fix is to find why it did not show. The test log wrote nothing on the
-   OwneetOS stick this time (no OWNEETLOG stick plugged in), so there are no logs of this start.
-   **Cause (2026-12-06, from the code and the test VM):** on Steam's first start owneetd did not hold Steam's window
-   (the hold was only for a prepared Steam with an account): Steam's updater's window settled in about 3 s, owneetd
-   said "Steam's window is up" (`app.window`), and the interface closed "Preparing Steam" while Steam went on
-   downloading its files for minutes ([[steam-first-download-closed-preparing-steam]]). The test VM (cage) shows the
-   screen the whole time, so the fault is only with gamescope. **Built:** `owneetd` 0.31.5 (commit `b5fcf79`): on a
-   first start Steam's window is held until its interface is up (signed in: the line used so far; without an
-   account: its sign-in page, `BPM_uid… STARTUP LoadEnd`, seen in the test VM 3 minutes after the start), at most
-   10 minutes. Go tests. Waits for the owner's test on the NiPoGi (the gamescope session).
-
+   **Seen a third time, with logs (owner, 2026-12-06, NiPoGi, live, the test ISO of 2026-12-06 17:12;
+   `out/test-logs/nipogi-20261206-194541`):** D-pad, A and B do nothing on the page; with the pointer a video played.
+   **Cause:** the extension's line for the test log ("the page's controllers") says `visible=true focus=true` and
+   `pads=[]` for the whole time YouTube was open: the page had the focus, but Brave gave it no controller at all. Brave
+   held the controller's HID device (`/dev/hidraw2 "Pro Controller": brave` in the report): Chromium reads Nintendo
+   controllers with a driver of its own over HID, not through the kernel's input devices, and with the kernel's
+   `hid-nintendo` driver on the same controller over Bluetooth it gave the page nothing. The controller works
+   everywhere else (owneetd, the interface, the pointer: they read the kernel's input device). Not seen before:
+   the web apps were tested with Xbox-style controllers (FrankenPC) and the test VM's virtual one. How to fix it is
+   the owner's choice (2026-12-06).
+62. **The pointer cannot be turned off in a web app** (owner, 2026-12-06, NiPoGi, live, YouTube): the pointer turned on
+   from the home's card ("Resume with the pointer") could not be turned off; it went off only when YouTube closed. The
+   journal: "pointer on" at 19:54:43, "back to the app" again at 19:54:55, never "pointer off" by the user.
+   **Cause:** the home's card shows "Turn the pointer off" only when the pointer belongs to the running **game**
+   (`pointerOn` in `theme.qml` compares with `runningGame`); for a web app it always offers "Resume with the pointer",
+   which resumes with the pointer still on. Fix for [[step-7.4c-fixes]]: compare with the app the card shows (game,
+   web app, player or Steam).
 ## Decided, not built yet
 
 Nothing at the moment.

@@ -115,4 +115,9 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   A new test ISO of 2026-12-06 (17:12) with `owneetd` 0.31.5 and `owneet-tester` 0.0.6. In the test VM, the
   "system in RAM" start with the ISO both as a CD and as a USB stick (the same label twice) copied the image from the
   emulated USB stick and took more than 25 minutes; with the CD alone, 21 s: a test VM matter, the NiPoGi has one stick.
+  **Seventh start (owner, 2026-12-06), "OwneetOS (system in RAM)" of the test ISO of 2026-12-06 (17:12):** the test log
+  wrote on the OwneetOS stick (`out/test-logs/nipogi-20261206-194541`). Steam's first opening showed "Preparing Steam"
+  until Steam was ready ([[closed-items]] 61). YouTube: Widevine at the first try (43 s); the controller did nothing on
+  its "Get started" page, again: Brave gave the page no controller at all ([[open-items]] 60); the pointer, turned on
+  from the home's card, could not be turned off ([[open-items]] 62).
 - **Outcome:**

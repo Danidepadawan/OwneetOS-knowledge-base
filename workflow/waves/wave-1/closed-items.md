@@ -2089,3 +2089,21 @@ found here. Newest closings are added at the end.
    hidden Brave is stopped after 25 s and started once more, within the same 60 s (owner, 2026-10-19). Test VM:
    YouTube's first opening got Widevine in 19 s.
    **Owner's test (NiPoGi, live, test ISO of 2026-12-06 rebuilt, 2026-12-06):** fixed, Widevine at the first try. **Closed** (2026-12-06). [[step-7.4c-fixes]]
+
+61. **Steam's first opening downloads in the background with nothing on screen to say so** (owner, 2026-12-06, NiPoGi,
+   live, the rebuilt test ISO of 2026-12-06, 7.4b, [[step-7.4b-hardware-tests-and-measurements]]): Steam's first
+   download ran in the background without any notice making it known; the owner supposed it was there, "but an end
+   user cannot know it". The console is meant to show its preparation screen ("Preparing Steam", `Preparing.qml`) on
+   Steam's first start. The owner's idea: the usual preparation screen, maybe with a notification as well.
+   **Owner (2026-12-06):** no notification: the preparation screen the console already has is enough ("if it is
+   already handled, that is fine"). So the fix is to find why it did not show. The test log wrote nothing on the
+   OwneetOS stick this time (no OWNEETLOG stick plugged in), so there are no logs of this start.
+   **Cause (2026-12-06, from the code and the test VM):** on Steam's first start owneetd did not hold Steam's window
+   (the hold was only for a prepared Steam with an account): Steam's updater's window settled in about 3 s, owneetd
+   said "Steam's window is up" (`app.window`), and the interface closed "Preparing Steam" while Steam went on
+   downloading its files for minutes ([[steam-first-download-closed-preparing-steam]]). The test VM (cage) shows the
+   screen the whole time, so the fault is only with gamescope. **Built:** `owneetd` 0.31.5 (commit `b5fcf79`): on a
+   first start Steam's window is held until its interface is up (signed in: the line used so far; without an
+   account: its sign-in page, `BPM_uid… STARTUP LoadEnd`, seen in the test VM 3 minutes after the start), at most
+   10 minutes. Go tests. Waits for the owner's test on the NiPoGi (the gamescope session).
+   **Owner's test (NiPoGi, live, the test ISO of 2026-12-06 17:12, 2026-12-06):** fixed. **Closed** (2026-12-06). [[step-7.4c-fixes]]
