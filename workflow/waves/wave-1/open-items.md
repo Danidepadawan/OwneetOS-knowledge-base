@@ -30,7 +30,7 @@ owner's.
 | # | What | Where it stands |
 |---|---|---|
 | 60 | YouTube's "Get started" page cannot be passed with the controller | not reproduced in the test VM (A passes it); seen again on the NiPoGi (2026-12-06): YouTube reads no input from the controller; the logs to read |
-| 61 | Steam's first opening downloads in the background with nothing on screen to say so | the logs to read; the owner's idea: the usual preparation screen, maybe with a notification |
+| 61 | Steam's first opening downloads in the background with nothing on screen to say so | the owner's choice (2026-12-06): the preparation screen the console already has, no notification; why it did not show, from the logs |
 
 ### Others
 
@@ -68,8 +68,10 @@ never here.
    live, the rebuilt test ISO of 2026-12-06, 7.4b, [[step-7.4b-hardware-tests-and-measurements]]): Steam's first
    download ran in the background without any notice making it known; the owner supposed it was there, "but an end
    user cannot know it". The console is meant to show its preparation screen ("Preparing Steam", `Preparing.qml`) on
-   Steam's first start. The owner's idea: the usual preparation screen, maybe with a notification as well. The logs
-   from the OwneetOS stick are to be read.
+   Steam's first start. The owner's idea: the usual preparation screen, maybe with a notification as well.
+   **Owner (2026-12-06):** no notification: the preparation screen the console already has is enough ("if it is
+   already handled, that is fine"). So the fix is to find why it did not show. The test log wrote nothing on the
+   OwneetOS stick this time (no OWNEETLOG stick plugged in), so there are no logs of this start.
 
 ## Decided, not built yet
 
