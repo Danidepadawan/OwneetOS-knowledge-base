@@ -80,4 +80,9 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   minute. **The test log fixed (owner, 2026-12-04: "it must be done"):** `owneet-tester` 0.0.5 waits for the
   OWNEETLOG stick for the whole session and moves the log onto it, the system log whole from the start (checked in
   the test VM); a new test ISO of 2026-12-04 with it. The test is to be done again with it.
+  **Fourth start (owner, 2026-12-06), the new test ISO (`owneet-tester` 0.0.5):** the same (no logo, Steam and YouTube
+  not installed) and again no log, neither on the OWNEETLOG stick nor on the OwneetOS stick, though the same ISO
+  logged in the test VM. Likely cause (not proven): the OwneetOS stick drops off the NiPoGi early (as seen at the
+  second start: `error -71`, "Cannot enable"), after which a live system can run nothing it has not read yet, the
+  test log included. The two sticks are cheap ones of the same model (USB id 346d:5678).
 - **Outcome:**
