@@ -104,5 +104,15 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   **Sixth start (owner, 2026-12-06), "OwneetOS (system in RAM)" of the rebuilt test ISO of 2026-12-06** (the fixes of
   [[closed-items]] 56 to 59): the logo shown, the first setup asked once, Steam installed, Widevine at the first try:
   those four closed. Two faults left: Steam's first download ran in the background with nothing on screen to say so
-  ([[open-items]] 61), and YouTube read no input from the controller ([[open-items]] 60). The logs are to be read.
+  ([[open-items]] 61), and YouTube read no input from the controller ([[open-items]] 60). **No logs:** the OWNEETLOG
+  stick was not plugged in, and the test log wrote nothing on the OwneetOS stick (its boot partition had no `owneet-…`
+  file; the fifth start, with the same entry and `owneet-tester` 0.0.5, had them). The cause is not known: when its
+  mount failed, the test log waited for the OWNEETLOG stick in silence. `owneet-tester` 0.0.6 (2026-12-06, commit
+  `8b6bbc0`) looks for the stick's partition among real devices only (never a `loop` device's copy: in the test VM a
+  CD's partitions seen through a loop device could not be written), tries again every 5 s and says in the journal
+  where the log goes or why it cannot; checked in the test VM (the log on the USB stick's `/dev/sda2`). The owner
+  does not want the OWNEETLOG stick plugged in again during these tests (2026-12-06: it caused other trouble).
+  A new test ISO of 2026-12-06 (17:12) with `owneetd` 0.31.5 and `owneet-tester` 0.0.6. In the test VM, the
+  "system in RAM" start with the ISO both as a CD and as a USB stick (the same label twice) copied the image from the
+  emulated USB stick and took more than 25 minutes; with the CD alone, 21 s: a test VM matter, the NiPoGi has one stick.
 - **Outcome:**

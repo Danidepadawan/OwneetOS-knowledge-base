@@ -3,7 +3,7 @@ type: known-solution
 description: "Steam opened from the console after its (re)installation never opens: its service fails with 'Stopping timed out' while Steam updates itself; an address handed to Steam during its self-update restart started a second Steam outside the service."
 status: solved
 seen: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-06
 tags: [known-solution, steam, gamescope]
 ---
 # Steam killed by an address handed over during its first update
@@ -44,3 +44,5 @@ fell back to its check limit while Steam was still updating.
 
 - Any steam:// address sent while Steam is closed or restarting starts a Steam of its own, outside the console's service.
 - A new console's first start had the same race (no account: the page went on the updater's window); it no longer gets a page.
+- Since **owneetd 0.31.5** (2026-12-06) the updater's window no longer shows at once on a first start: it is held behind
+  "Preparing Steam" until Steam's interface (or its sign-in page) is up ([[steam-first-download-closed-preparing-steam]]).

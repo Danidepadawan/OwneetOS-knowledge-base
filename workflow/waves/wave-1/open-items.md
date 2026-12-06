@@ -29,8 +29,8 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
-| 60 | YouTube's "Get started" page cannot be passed with the controller | not reproduced in the test VM (A passes it); seen again on the NiPoGi (2026-12-06): YouTube reads no input from the controller; the logs to read |
-| 61 | Steam's first opening downloads in the background with nothing on screen to say so | the owner's choice (2026-12-06): the preparation screen the console already has, no notification; why it did not show, from the logs |
+| 60 | YouTube's "Get started" page cannot be passed with the controller | not reproduced in the test VM (A passes it); seen again on the NiPoGi (2026-12-06), no logs of that start: a check on the NiPoGi with the test log (`owneet-tester` 0.0.6) |
+| 61 | Steam's first opening downloads in the background with nothing on screen to say so | built (`owneetd` 0.31.5): "Preparing Steam" stays until Steam is ready; waits for the owner's test on the NiPoGi |
 
 ### Others
 
@@ -63,7 +63,8 @@ never here.
    on that page) and the journal has no such question. Possible causes, to tell apart on the NiPoGi: the page without
    the input focus in gamescope, or the Pro Controller (Bluetooth, Nintendo) not read by Brave. Nothing built.
    **Seen again (owner, 2026-12-06, NiPoGi, live, the rebuilt test ISO of 2026-12-06):** "YouTube did not read the
-   controller's input". The logs from the OwneetOS stick are to be read.
+   controller's input". No logs of that start: the test log wrote nothing on the OwneetOS stick (see 7.4b). To check
+   again on the NiPoGi with the test log of `owneet-tester` 0.0.6.
 61. **Steam's first opening downloads in the background with nothing on screen to say so** (owner, 2026-12-06, NiPoGi,
    live, the rebuilt test ISO of 2026-12-06, 7.4b, [[step-7.4b-hardware-tests-and-measurements]]): Steam's first
    download ran in the background without any notice making it known; the owner supposed it was there, "but an end
@@ -72,6 +73,14 @@ never here.
    **Owner (2026-12-06):** no notification: the preparation screen the console already has is enough ("if it is
    already handled, that is fine"). So the fix is to find why it did not show. The test log wrote nothing on the
    OwneetOS stick this time (no OWNEETLOG stick plugged in), so there are no logs of this start.
+   **Cause (2026-12-06, from the code and the test VM):** on Steam's first start owneetd did not hold Steam's window
+   (the hold was only for a prepared Steam with an account): Steam's updater's window settled in about 3 s, owneetd
+   said "Steam's window is up" (`app.window`), and the interface closed "Preparing Steam" while Steam went on
+   downloading its files for minutes ([[steam-first-download-closed-preparing-steam]]). The test VM (cage) shows the
+   screen the whole time, so the fault is only with gamescope. **Built:** `owneetd` 0.31.5 (commit `b5fcf79`): on a
+   first start Steam's window is held until its interface is up (signed in: the line used so far; without an
+   account: its sign-in page, `BPM_uid… STARTUP LoadEnd`, seen in the test VM 3 minutes after the start), at most
+   10 minutes. Go tests. Waits for the owner's test on the NiPoGi (the gamescope session).
 
 ## Decided, not built yet
 

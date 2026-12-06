@@ -27,5 +27,7 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   download past the time limit) and 60 (YouTube's "Get started" page), made while
   [[step-7.4b-hardware-tests-and-measurements]] is still in progress, then a new test ISO for the NiPoGi's cell
   ([[step-workflow]]: an author asks to move on).
+- **Brought forward too (owner, 2026-12-06):** the fix of [[open-items]] 61 (Steam's first download with nothing on
+  screen), with the preparation screen the console already has and no notification, after the NiPoGi's sixth start.
 - **Done when:** none of them is left open for v0.1.0 (or the owner moves it to [[wave-2]]).
 - **Outcome:**
