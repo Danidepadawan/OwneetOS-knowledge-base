@@ -2039,3 +2039,53 @@ found here. Newest closings are added at the end.
    **Done (2026-12-04):** the switch written on the stick by the assistant; at FrankenPC's next start the report said the
    copy removed (1144 MiB), the disk's listing no longer has it and the console's own data went from 4.0 to 2.9 GB; the
    switch taken off the stick again. Confirmed by the report, as agreed. [[step-7.4c-fixes]]
+
+56. **The start-up animation shows the slogan but not the logo, again** (owner, 2026-12-04, NiPoGi E3B, AMD, live from the
+   test ISO of 2026-12-04, 7.4b, [[step-7.4b-hardware-tests-and-measurements]]): the three words of the slogan appear,
+   the logo above them does not, as in [[closed-items]] 54 (FrankenPC on Intel, closed without a fix: not reproduced).
+   Seen now on another PC, other graphics and another screen than FrankenPC's (owner), so not only a screen arriving late. The logo is a Canvas (`Logo.qml`)
+   repainted only when its width or content changes. Seen at two starts in a row, the screen at 1440 × 900 over HDMI;
+   no error from the interface in the journal. Cause to find in [[step-7.4c-fixes]]. Seen a third time on the NiPoGi
+   (owner, 2026-12-06, the "system in RAM" entry), the stick working all along.
+   **Cause and fix (2026-12-06, brought forward):** a race in Qt's Canvas, made while the animation is hidden
+   ([[start-up-logo-blank-canvas-never-painted]]). **Built:** `owneet-frontend` 0.49.3 (commit `a125654`): the logo
+   repaints when it becomes available or visible; the journal says "The start-up logo is drawn" (seen in the test VM).
+   Waits for the owner's test on the NiPoGi.
+   **Owner's test (NiPoGi, live, test ISO of 2026-12-06 rebuilt, 2026-12-06):** fixed. **Closed** (2026-12-06). [[step-7.4c-fixes]]
+
+57. **The interface crashed after the first setup's Wi-Fi connection** (owner, 2026-12-06, NiPoGi E3B, live, "system in
+   RAM", 7.4b, [[step-7.4b-hardware-tests-and-measurements]]): the language and the network were asked twice. The
+   journal: 2 s after "connected to Wi-Fi", `QIODevice::read (QTcpSocket): device not open`, then owneet-frontend
+   SEGV; gamescope ended 25 s later and `owneet-session` restarted it. Stack: a `QLocalSocket` deleted later
+   (`deleteLater`) emits `disconnected` from its destructor (`close` → `disconnectFromHost`) into the interface.
+   Cause: `Daemon::request` (`frontend/owneet-frontend/src/backend/owneet/Daemon.cpp`) ends a request that failed
+   (`errorOccurred`) or timed out by deleting its data buffer and scheduling the socket's deletion, while the socket's
+   handlers stay connected; the socket's later `disconnected` writes into the freed buffer. The same warning came once
+   more at 11:28 without a crash. Fix for [[step-7.4c-fixes]]: disconnect the socket's handlers before deleting it, and
+   keep the buffer alive with the socket.
+   **Built (2026-12-06):** `owneet-frontend` 0.49.3 (commit `a125654`), as above
+   ([[interface-crash-after-a-failed-daemon-request]]). Not reproducible on demand: the owner's test is the first
+   setup on the NiPoGi with no restart.
+   **Owner's test (NiPoGi, live, test ISO of 2026-12-06 rebuilt, 2026-12-06):** fixed, the setup asked once. **Closed** (2026-12-06). [[step-7.4c-fixes]]
+
+58. **On the live system, Steam is never installed** (owner, 2026-12-06, NiPoGi, live): "Steam was not installed" at
+   once, both tries. pacman: `Public keyring not found; have you run 'pacman-key --init'?`, `keyring is not writable`,
+   `required key missing from keyring`. The live ISO never creates pacman's keyring (only the installers do,
+   `pacman-key --init` and `--populate`), so no Arch package can be installed from the stick; Brave installed because
+   it comes as a package file inside the ISO. Steam in the live session is agreed ([[steam-integration]], 12 GB of RAM;
+   the NiPoGi has 15). Likely also behind the Steam failure of 2026-12-04 ([[live-stick-lost-during-a-session]]).
+   Fix for [[step-7.4c-fixes]]: create and populate the keyring at the live system's start.
+   **Built (2026-12-06):** `owneet-base` 0.0.98 (commit `cb19cf3`): `owneet-apps` makes the keyring
+   (`pacman-key --init`, `--populate`) at the first install that finds it missing, so the start-up and the idle system
+   pay nothing. Test VM, live: Steam's packages installed in 7 s, the keyring included.
+   **Owner's test (NiPoGi, live, test ISO of 2026-12-06 rebuilt, 2026-12-06):** fixed, Steam installed. **Closed** (2026-12-06). [[step-7.4c-fixes]]
+
+59. **Widevine's first download ran past the time limit** (owner, 2026-12-06, NiPoGi, live, YouTube's first opening):
+   "Google Widevine could not be downloaded" after owneetd's 60 s (`widevineFetchTimeout`); the second try took 18 s.
+   The first start of a just-installed Brave on a fresh system is slower. To look at in [[step-7.4c-fixes]].
+   **Cause (2026-12-06, test VM):** not slowness: a new profile's first hidden Brave sometimes never fetches Widevine
+   (nothing in 240 s), a second Brave in the same profile fetches it in 18-21 s
+   ([[widevine-not-fetched-by-a-first-hidden-brave]]). **Built:** `owneetd` 0.31.4 (commit `3beed48`): the first
+   hidden Brave is stopped after 25 s and started once more, within the same 60 s (owner, 2026-10-19). Test VM:
+   YouTube's first opening got Widevine in 19 s.
+   **Owner's test (NiPoGi, live, test ISO of 2026-12-06 rebuilt, 2026-12-06):** fixed, Widevine at the first try. **Closed** (2026-12-06). [[step-7.4c-fixes]]

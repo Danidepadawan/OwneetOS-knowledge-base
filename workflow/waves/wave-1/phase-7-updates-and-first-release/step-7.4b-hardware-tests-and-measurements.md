@@ -101,4 +101,8 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   ([[open-items]] 58); YouTube installed, Widevine's first download stopped at owneetd's 60 s limit, the second took
   18 s ([[open-items]] 59); YouTube's "Get started" page could not be passed with the controller, only with the
   pointer ([[open-items]] 60); a minute of video played, then YouTube closed from its tile.
+  **Sixth start (owner, 2026-12-06), "OwneetOS (system in RAM)" of the rebuilt test ISO of 2026-12-06** (the fixes of
+  [[closed-items]] 56 to 59): the logo shown, the first setup asked once, Steam installed, Widevine at the first try:
+  those four closed. Two faults left: Steam's first download ran in the background with nothing on screen to say so
+  ([[open-items]] 61), and YouTube read no input from the controller ([[open-items]] 60). The logs are to be read.
 - **Outcome:**
