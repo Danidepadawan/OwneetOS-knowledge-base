@@ -22,5 +22,10 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   (the same emulator unpacked twice) and 55 (the ported program's unpacked copy on FrankenPC), made while
   [[step-7.4b-hardware-tests-and-measurements]] is still in progress and checked on FrankenPC with its GTX before the
   NiPoGi's cell of 7.4b ([[step-workflow]]: an author asks to move on).
+- **Brought forward (owner, 2026-12-06):** the fixes of [[open-items]] 56 (the start-up logo missing), 57 (the
+  interface's crash after the Wi-Fi connection), 58 (no pacman keyring on the live system), 59 (Widevine's first
+  download past the time limit) and 60 (YouTube's "Get started" page), made while
+  [[step-7.4b-hardware-tests-and-measurements]] is still in progress, then a new test ISO for the NiPoGi's cell
+  ([[step-workflow]]: an author asks to move on).
 - **Done when:** none of them is left open for v0.1.0 (or the owner moves it to [[wave-2]]).
 - **Outcome:**
