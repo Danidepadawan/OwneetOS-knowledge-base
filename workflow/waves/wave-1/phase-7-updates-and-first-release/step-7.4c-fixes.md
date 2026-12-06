@@ -29,5 +29,8 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   ([[step-workflow]]: an author asks to move on).
 - **Brought forward too (owner, 2026-12-06):** the fix of [[open-items]] 61 (Steam's first download with nothing on
   screen), with the preparation screen the console already has and no notification, after the NiPoGi's sixth start.
+- **Brought forward too (owner, 2026-12-07):** the fix of [[open-items]] 62 (the pointer cannot be turned off in a web
+  app), together with 60, now fixed by giving the web apps the controller's buttons from owneetd
+  ([[architecture-stack]]).
 - **Done when:** none of them is left open for v0.1.0 (or the owner moves it to [[wave-2]]).
 - **Outcome:**

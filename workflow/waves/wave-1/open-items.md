@@ -29,8 +29,8 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
-| 60 | YouTube's "Get started" page cannot be passed with the controller | cause found (2026-12-06): Brave sees no controller at all with the Pro Controller over Bluetooth; how to fix it: the owner's choice |
-| 62 | The pointer cannot be turned off in a web app: the home's card offers "Resume with the pointer" again | cause found (2026-12-06): the card checks the pointer against a running game only; to fix |
+| 60 | YouTube's "Get started" page cannot be passed with the controller | cause found (2026-12-06): Brave sees no controller at all with the Pro Controller over Bluetooth; the owner's choice (2026-12-07): the buttons from owneetd; to build |
+| 62 | The pointer cannot be turned off in a web app: the home's card offers "Resume with the pointer" again | cause found (2026-12-06): the card checks the pointer against a running game only; brought forward (owner, 2026-12-07); to fix |
 
 ### Others
 
@@ -74,7 +74,10 @@ never here.
    `hid-nintendo` driver on the same controller over Bluetooth it gave the page nothing. The controller works
    everywhere else (owneetd, the interface, the pointer: they read the kernel's input device). Not seen before:
    the web apps were tested with Xbox-style controllers (FrankenPC) and the test VM's virtual one. How to fix it is
-   the owner's choice (2026-12-06).
+   the owner's choice (2026-12-06). **Chosen (owner, 2026-12-07):** the extension takes the controller's buttons from
+   owneetd, which already reads every controller (Guide, the pointer), instead of Brave's Gamepad API; owneetd only
+   reads, never grabs ([[architecture-stack]]). Set aside: a virtual Xbox controller for the controllers Brave cannot
+   read, and making Brave read it.
 62. **The pointer cannot be turned off in a web app** (owner, 2026-12-06, NiPoGi, live, YouTube): the pointer turned on
    from the home's card ("Resume with the pointer") could not be turned off; it went off only when YouTube closed. The
    journal: "pointer on" at 19:54:43, "back to the app" again at 19:54:55, never "pointer off" by the user.
