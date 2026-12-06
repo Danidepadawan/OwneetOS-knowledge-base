@@ -86,4 +86,6 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   second start: `error -71`, "Cannot enable"), after which a live system can run nothing it has not read yet, the
   test log included. Not the stick itself (owner, 2026-12-06): the same OwneetOS stick started the NiPoGi live in
   October without trouble.
+  Editing the boot options by hand failed (the editor showed no line), so the test ISO of 2026-12-06 has a boot
+  entry "OwneetOS (system in RAM)" ([[test-pcs]]); checked in the test VM.
 - **Outcome:**

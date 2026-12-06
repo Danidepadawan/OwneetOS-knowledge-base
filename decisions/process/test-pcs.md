@@ -33,6 +33,10 @@ tags: [decision, process, testing]
   tests that need FrankenPC without it are done, while it is out (owner, 2026-12-04: "if there are tests to do on
   FrankenPC without the GTX, let us do them now"): the owner is never asked to take it out again.
 
+- **A boot entry "OwneetOS (system in RAM)" in the test ISO** (owner, 2026-12-06): the normal session with the
+  system copied into RAM at start-up, so that a USB stick dropping off during a live test (the NiPoGi, 7.4b) no longer
+  stops the system; its RAM readings are not comparable with the others'.
+
 - **The test log takes a screenshot every 30 seconds** (owner, 2026-11-12): `owneet-testlog` saves
   what the screen shows to the OWNEETLOG stick every 30 seconds while the stick is in, so faults of the
   look (parts cut off, open item 3w) can be seen as the tester saw them; only on test PCs. Built in
@@ -52,3 +56,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-12-01 | A separate test ISO: the user ISO has nothing for testers; the test ISO adds the testers' boot entries and the package `owneet-tester`; never published (step 7.4a, owner). |
 | 2026-12-04 | The NiPoGi tested live now, installed for good after the release as an end user would; FrankenPC stays with the test version (owner). |
 | 2026-12-04 | FrankenPC's GTX goes back for good once the tests that need it out are done now; never ask to take it out again (owner). |
+| 2026-12-06 | A boot entry "OwneetOS (system in RAM)" in the test ISO, for live tests whose USB stick drops off (owner). |
