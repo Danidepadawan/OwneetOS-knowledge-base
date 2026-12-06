@@ -84,5 +84,6 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   not installed) and again no log, neither on the OWNEETLOG stick nor on the OwneetOS stick, though the same ISO
   logged in the test VM. Likely cause (not proven): the OwneetOS stick drops off the NiPoGi early (as seen at the
   second start: `error -71`, "Cannot enable"), after which a live system can run nothing it has not read yet, the
-  test log included. The two sticks are cheap ones of the same model (USB id 346d:5678).
+  test log included. Not the stick itself (owner, 2026-12-06): the same OwneetOS stick started the NiPoGi live in
+  October without trouble.
 - **Outcome:**
