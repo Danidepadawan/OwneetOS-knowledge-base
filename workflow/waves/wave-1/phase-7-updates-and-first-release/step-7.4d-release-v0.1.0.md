@@ -15,7 +15,8 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   secrets ([[step-7.2-release-pipeline]]), the tag `v0.1.0`, the build approved and its ISO tested from the run.
   **Not published:** the publishing approval waits for [[step-7.5-legal-review-before-the-public-launch]] and
   [[step-7.8l-website-download-link]] (owner, 2026-11-05).
-- **Release notes drafted (2026-12-07):** `release-notes/0.1.0/` in the five languages, not committed yet; waiting
-  for the owner's approval.
+- **Release notes (2026-12-07):** `release-notes/0.1.0/` in the five languages, not committed yet. The Italian text
+  is the owner's (a first line and four "•" points); the other four languages are translated from it, waiting for
+  the owner's approval. `tools/release/build` turns the "•" lines into a Markdown list for the GitHub Release's page.
 - **Done when:** the signed release is built and its ISO works on the owner's hardware.
 - **Outcome:**
