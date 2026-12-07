@@ -2143,3 +2143,18 @@ found here. Newest closings are added at the end.
    with the Pro Controller.
    **Owner's test (NiPoGi, live, the test ISO of 2026-12-07 01:01, Pro Controller over Bluetooth, 2026-12-07):** passed;
    the journal: "the page's controllers … pad=owneetd flow=live" the whole time. **Closed** (2026-12-07). [[step-7.4c-fixes]]
+
+62. **The pointer cannot be turned off in a web app** (owner, 2026-12-06, NiPoGi, live, YouTube): the pointer turned on
+   from the home's card ("Resume with the pointer") could not be turned off; it went off only when YouTube closed. The
+   journal: "pointer on" at 19:54:43, "back to the app" again at 19:54:55, never "pointer off" by the user.
+   **Cause:** the home's card shows "Turn the pointer off" only when the pointer belongs to the running **game**
+   (`pointerOn` in `theme.qml` compares with `runningGame`); for a web app it always offers "Resume with the pointer",
+   which resumes with the pointer still on. Fix for [[step-7.4c-fixes]]: compare with the app the card shows (game,
+   web app, player or Steam).
+   **Built (2026-12-07):** `owneet-frontend` 0.49.4: the card compares with the app it shows. Preview
+   `tools/preview-steps/web-app-pointer.txt`: with the pointer on, YouTube's card shows "Pointer on" and "Turn the
+   pointer off". Waits for the owner's test.
+   **NiPoGi (2026-12-07, live, the test ISO of 01:01):** the journal has "pointer on" at 22:06:31 and "pointer off …
+   reason=user" at 22:06:35 (turned off from the card), then the page's controller again (`flow=live`). Waits for the
+   owner's confirmation.
+   **Owner's test (NiPoGi, 2026-12-07):** passed. **Closed** (2026-12-07). [[step-7.4c-fixes]]
