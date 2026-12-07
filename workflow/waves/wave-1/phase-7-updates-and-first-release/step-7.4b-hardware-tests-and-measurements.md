@@ -3,12 +3,12 @@ type: step
 description: "The test matrix on the owner's PCs and the test VM (4 GB of RAM, the reduced mode without Vulkan), RAM and boot time measured and recorded."
 phase: "[[phase-7-updates-and-first-release]]"
 step: "7.4b"
-status: in-progress
+status: done
 tags: [step, phase-7]
 ---
 # 7.4b Hardware tests and measurements
 
-Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-release]] · Status: **in-progress**
+Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-release]] · Status: **done**
 
 - **Deliverables:** the test matrix with the test ISO: NVIDIA (FrankenPC, GTX 1660 Super), AMD (NiPoGi E3B),
   Intel (the desktop's UHD 770); the 4 GB machine and the old graphics without Vulkan (the reduced mode) in the
@@ -126,4 +126,13 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   ([[closed-items]] 62, passed). Widevine at the first try (19 s). Start-up: firmware 20.7 s + loader 7.2 s +
   kernel 1 min 36 s (the image copied into RAM) + userspace 17.1 s; the interface 122 s after the kernel's start.
   Logs: `out/test-logs/nipogi-20261207-220343`.
-- **Outcome:**
+- **Outcome (approved by the owner, 2026-12-07):** every cell tested. NVIDIA: FrankenPC with its GTX 1660 Super,
+  installed (test 1). Intel: FrankenPC on its HD 530, installed (tests 2, 2b). AMD: the NiPoGi E3B, live from the test
+  ISO only ("OwneetOS (system in RAM)", eight starts); the owner closed its cell on the live test (2026-12-07), so its
+  RAM at idle against C1 is not measured on an installed system (a live system holds its image in RAM). The 4 GB
+  machine and the reduced mode: the test VM. RAM at idle with Steam and Brave closed, installed: FrankenPC NVIDIA used
+  1015-1387 MiB (programs 318-497), Intel used 1027-1320 MiB (programs 449-697); the test VM used 690 MiB (programs
+  276). Start-up, kernel to interface: FrankenPC 11-14 s, the test VM 4 s. Faults found: [[closed-items]] 52 to 62,
+  all fixed and confirmed by the owner (with the fixes brought forward from [[step-7.4c-fixes]]); the test log made
+  sturdier on the way (`owneet-tester` 0.0.5 and 0.0.6, the "system in RAM" entry). Which RAM reading C1's 500 MB
+  means is still the owner's choice (see Measuring above).
