@@ -120,4 +120,10 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   until Steam was ready ([[closed-items]] 61). YouTube: Widevine at the first try (43 s); the controller did nothing on
   its "Get started" page, again: Brave gave the page no controller at all ([[open-items]] 60); the pointer, turned on
   from the home's card, could not be turned off ([[open-items]] 62).
+  **Eighth start (owner, 2026-12-07), "OwneetOS (system in RAM)" of the test ISO of 2026-12-07 (01:01; `owneetd`
+  0.31.6, `owneet-base` 0.0.99, `owneet-frontend` 0.49.4):** YouTube with the Pro Controller over Bluetooth works: the
+  controller from owneetd ([[closed-items]] 60, passed); the pointer turned on and off from the home's card
+  ([[open-items]] 62, in the journal). Widevine at the first try (19 s). Start-up: firmware 20.7 s + loader 7.2 s +
+  kernel 1 min 36 s (the image copied into RAM) + userspace 17.1 s; the interface 122 s after the kernel's start.
+  Logs: `out/test-logs/nipogi-20261207-220343`.
 - **Outcome:**

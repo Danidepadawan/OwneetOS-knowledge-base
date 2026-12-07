@@ -2107,3 +2107,39 @@ found here. Newest closings are added at the end.
    account: its sign-in page, `BPM_uid… STARTUP LoadEnd`, seen in the test VM 3 minutes after the start), at most
    10 minutes. Go tests. Waits for the owner's test on the NiPoGi (the gamescope session).
    **Owner's test (NiPoGi, live, the test ISO of 2026-12-06 17:12, 2026-12-06):** fixed. **Closed** (2026-12-06). [[step-7.4c-fixes]]
+
+60. **YouTube's "Get started" page cannot be passed with the controller** (owner, 2026-12-06, NiPoGi, live): after the
+   first opening, YouTube's page "Watch the latest videos, just for you" with its "Get started" button: A did not press
+   it. With the pointer (Guide, the tile's options) the owner got past it and played a video; he did not find how to
+   turn the pointer off (it went off when YouTube closed). To look at in [[step-7.4c-fixes]].
+   **Looked at (2026-12-06, test VM, not reproduced):** the same page shows in the VM; A on the virtual controller
+   passes it (to "Sign in with your phone / Watch as guest"), and over Brave's debugging protocol the button has the
+   focus and Enter, the key A sends, opens the next page. On the NiPoGi the presses did not reach YouTube at all:
+   Brave held the Pro Controller (`/dev/hidraw2`), but B would have asked "Close YouTube?" (Escape changes nothing
+   on that page) and the journal has no such question. Possible causes, to tell apart on the NiPoGi: the page without
+   the input focus in gamescope, or the Pro Controller (Bluetooth, Nintendo) not read by Brave. Nothing built.
+   **Seen again (owner, 2026-12-06, NiPoGi, live, the rebuilt test ISO of 2026-12-06):** "YouTube did not read the
+   controller's input". No logs of that start: the test log wrote nothing on the OwneetOS stick (see 7.4b). To check
+   again on the NiPoGi with the test log of `owneet-tester` 0.0.6.
+   **Seen a third time, with logs (owner, 2026-12-06, NiPoGi, live, the test ISO of 2026-12-06 17:12;
+   `out/test-logs/nipogi-20261206-194541`):** D-pad, A and B do nothing on the page; with the pointer a video played.
+   **Cause:** the extension's line for the test log ("the page's controllers") says `visible=true focus=true` and
+   `pads=[]` for the whole time YouTube was open: the page had the focus, but Brave gave it no controller at all. Brave
+   held the controller's HID device (`/dev/hidraw2 "Pro Controller": brave` in the report): Chromium reads Nintendo
+   controllers with a driver of its own over HID, not through the kernel's input devices, and with the kernel's
+   `hid-nintendo` driver on the same controller over Bluetooth it gave the page nothing. The controller works
+   everywhere else (owneetd, the interface, the pointer: they read the kernel's input device). Not seen before:
+   the web apps were tested with Xbox-style controllers (FrankenPC) and the test VM's virtual one. How to fix it is
+   the owner's choice (2026-12-06). **Chosen (owner, 2026-12-07):** the extension takes the controller's buttons from
+   owneetd, which already reads every controller (Guide, the pointer), instead of Brave's Gamepad API; owneetd only
+   reads, never grabs ([[architecture-stack]]). Set aside: a virtual Xbox controller for the controllers Brave cannot
+   read, and making Brave read it.
+   **Built (2026-12-07):** `owneetd` 0.31.6 (`daemon/internal/webpad`: while a web app is on screen and the pointer
+   is off, the controllers' state in the standard layout, `webapp.pad`; `owneet-bridge` passes it on) and
+   `owneet-base` 0.0.99 (the extension reads it instead of the Gamepad API, and starts from a controller with nothing
+   pressed so that the first press counts; `pad.js` removed) ([[brave-gives-the-page-no-nintendo-controller]]). Go
+   tests. Test VM (live, cage, the virtual controller): YouTube's "Get started" passed with the first A, the D-pad
+   moved, B asked "Close YouTube?"; the journal says `pad=owneetd flow=live`. Waits for the owner's test on the NiPoGi
+   with the Pro Controller.
+   **Owner's test (NiPoGi, live, the test ISO of 2026-12-07 01:01, Pro Controller over Bluetooth, 2026-12-07):** passed;
+   the journal: "the page's controllers … pad=owneetd flow=live" the whole time. **Closed** (2026-12-07). [[step-7.4c-fixes]]
