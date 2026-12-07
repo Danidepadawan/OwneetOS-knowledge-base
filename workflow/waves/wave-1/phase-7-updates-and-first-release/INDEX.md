@@ -23,7 +23,7 @@ Status comes from each step note (`status:`).
 - `in-progress` [[step-7.4-hardware-testing-and-v0.1.0|7.4 Hardware testing and v0.1.0]] — Test matrix (Intel / AMD / NVIDIA, old iGPU fallback, 4 GB RAM machine), bug fixing, RAM and boot-time measurements against the targets,…
 - `done` [[step-7.4a-user-iso-and-test-iso|7.4a User ISO and test ISO]] — The testers' boot entries, test log and installer leave the user ISO for a separate test ISO (package owneet-tester); the test PCs keep updating from their stick.
 - `done` [[step-7.4b-hardware-tests-and-measurements|7.4b Hardware tests and measurements]] — The test matrix on the owner's PCs and the test VM (4 GB of RAM, the reduced mode without Vulkan), RAM and boot time measured and recorded.
-- `todo` [[step-7.4c-fixes|7.4c Fixes]] — The faults found by the hardware tests of 7.4b, fixed and tested again.
+- `done` [[step-7.4c-fixes|7.4c Fixes]] — The faults found by the hardware tests of 7.4b, fixed and tested again.
 - `todo` [[step-7.4d-release-v0.1.0|7.4d Release v0.1.0]] — Version 0.1.0 in owneet-updates, the release notes in every language, the tag, the signed build approved and its ISO tested; publishing waits for 7.5.
 - `in-progress` [[step-7.5-legal-review-before-the-public-launch|7.5 Legal review before the public launch]] — Licence notices in the UI ('About → Licences'), review of licences, third-party terms and privacy; the name's search done, no trademark registered.
 - `done` [[step-7.6-final-logo-and-brand|7.6 Final logo and brand]] — The final OwneetOS logo and wordmark (the current wordmark is provisional), checked not to imitate others' logos; boot…

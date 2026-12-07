@@ -3,12 +3,12 @@ type: step
 description: "The faults found by the hardware tests of 7.4b, fixed and tested again."
 phase: "[[phase-7-updates-and-first-release]]"
 step: "7.4c"
-status: todo
+status: done
 tags: [step, phase-7]
 ---
 # 7.4c Fixes
 
-Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-release]] · Status: **todo**
+Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-release]] · Status: **done**
 
 - **Deliverables:** the faults found in [[step-7.4b-hardware-tests-and-measurements]], each one an item of
   [[open-items]], fixed and confirmed by the owner.
@@ -33,4 +33,7 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   app), together with 60, now fixed by giving the web apps the controller's buttons from owneetd
   ([[architecture-stack]]).
 - **Done when:** none of them is left open for v0.1.0 (or the owner moves it to [[wave-2]]).
-- **Outcome:**
+- **Outcome (approved by the owner, 2026-12-07):** every fault of [[step-7.4b-hardware-tests-and-measurements]] is
+  closed ([[closed-items]] 52 to 62), all made while 7.4b was in progress (the lines above); none moved to
+  [[wave-2]]. 54 closed without a fix (not reproduced); 52, 53, 55 checked on FrankenPC with its GTX; 56 to 62 checked
+  on the NiPoGi live from the test ISO. [[open-items]] holds no report left from the tests.
