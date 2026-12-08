@@ -23,5 +23,7 @@ Up: [[phase-7-updates-and-first-release]] · Status: **in-progress**
   SSH settings, its private half the secret `SF_SSH_KEY` of the GitHub environment `release`, with the variables
   `SF_USER` = `owneet` and `SF_PROJECT` = `owneetos`. Checked with `sftp` and the pinned host key of
   `tools/release/sourceforge-known-hosts`: `/home/frs/project/owneetos` is there and empty. If lost, a new key
-  replaces it. **Left:** the account's two-factor sign-in.
+  replaces it.
+- **Two-factor sign-in not now (owner, 2026-12-08):** the account `owneet` stays with its password alone for the
+  time being; to be weighed again before the publishing of [[step-7.4d-release-v0.1.0]].
 - **Outcome:**
