@@ -13,3 +13,7 @@ tags: [index]
 - [[workflow/technical-analysis/games/INDEX|games]]
 - [[workflow/technical-analysis/owneet-frontend/INDEX|owneet-frontend]] — Architecture of the console interface (Pegasus fork).
 - [[workflow/technical-analysis/owneetd/INDEX|owneetd]] — Design and API of the system daemon owneetd.
+
+## Notes
+
+- [[donations-setup]] — How the donations of [[donations]] are switched on legally: questions for the accountant, the two authors' agreement, GitHub Sponsors' requirements, tiers without rewards, the profile text, privacy, then the Sponsor button and the website's link, in this order.

@@ -32,6 +32,7 @@ reviews are poor.
 
 - Guards: none.
 - Best practices: none.
+- Technical analysis: [[donations-setup]] (how they are switched on legally).
 - Steps: [[step-7.10-donations-choice]] (this choice); the Sponsor button and the website's link come after the
   recipient is chosen; [[step-7.5-legal-review-before-the-public-launch]] reviews them.
 

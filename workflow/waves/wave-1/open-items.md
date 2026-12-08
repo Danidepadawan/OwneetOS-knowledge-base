@@ -42,7 +42,6 @@ owner's.
 | [[step-7.4-hardware-testing-and-v0.1.0\|7.4]] | Hardware testing and v0.1.0 (now 7.4b, hardware tests and measurements) | in-progress |
 | [[step-7.5-legal-review-before-the-public-launch\|7.5]] | Legal review before the public launch | in-progress |
 | [[step-7.8l-website-download-link\|7.8l]] | Website download link (at the release) | todo |
-| [[step-7.10-donations-choice\|7.10]] | The choice on donations | in-progress |
 
 The steps' status is kept in their own notes; this table follows them. What moved to the next wave is in [[wave-2]],
 never here.
