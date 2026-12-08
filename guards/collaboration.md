@@ -35,4 +35,5 @@ tags: [guard, process]
   for a false positive: report it to the owner, who decides case by case. ([[knowledge-base]])
 - **Never write project text in a language other than English** (code, comments, documentation,
   commit messages, issues, PRs, this vault). The UI is translated through message files only.
+  The only exception: documents written for outside professionals (lawyers, accountants) may be in their language, kept out of the repositories.
   ([[hard-constraints]] C6)

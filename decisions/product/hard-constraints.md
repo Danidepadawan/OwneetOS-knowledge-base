@@ -19,7 +19,7 @@ The constraints every part of OwneetOS must respect. Code and documents refer to
 | C3 | Architecture: **x86_64 only**. ARM is out of scope. |
 | C4 | Base distro: **minimal Arch Linux**. No desktop environment, no display manager. |
 | C5 | **Fully open source**, license **GPLv3** (also required by the Pegasus fork). |
-| C6 | **English is mandatory** for code, comments, documentation, commit messages, issues and PRs. The UI itself is multilingual. |
+| C6 | **English is mandatory** for code, comments, documentation, commit messages, issues and PRs. The UI itself is multilingual. The only exception (owner, guard edited 2026-12-08): documents written for outside professionals (lawyers, accountants) may be in their language, kept out of the repositories. |
 | C7 | The OS name **OwneetOS** is final. |
 | C8 | Prefer modular, independent components — within feasibility and without creating bloat. |
 | C9 | Must work **offline** for local / DRM-free content; internet is needed only for streaming and stores. |
