@@ -39,6 +39,12 @@ Two-level OpenPGP key:
   removed right after; never a GnuPG home on a disk. The second developer's copy of the subkey was lost with a home
   folder that was not restored; nobody else can have it (owner), so the subkey is not revoked. A new copy for him
   later, when needed.
+- **New key before the first release (owner, 2026-12-08):** the passphrase of the key `B3BD…456E` is lost, so the
+  owner creates a new key with `tools/keys/create-signing-key` before v0.1.0 (no user's console trusts the old one
+  yet; the subkey export above is made from the new key). The old key's files stay on the USB stick in the
+  sub-folder `owneet/old-B3BD`; the new key's fingerprints replace the old ones in `owneet-keyring`, the user guide
+  (its PDFs made again), the website (`owneetos.asc` and the guide's texts), the guide's demo and this vault. The
+  passphrases are also written in a paper notebook, kept apart from the stick, and in the password manager.
 - **Development builds** may use the local `[owneet]` repository unsigned (packages are built and
   consumed inside the same builder VM); `tools/build-iso` prints a warning. A signed repository is
   always verified (`SigLevel = Required DatabaseRequired`). **Anything distributed to users must be
@@ -60,3 +66,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-10-28 | CI signing (step 7.2): the subkey exported with its passphrase in one secret, the passphrase in another, both in the GitHub environment `release` that needs an author's approval. |
 | 2026-11-03 | The public half of the key is published on the website as `owneetos.org/owneetos.asc`, for users checking the ISO's signature ([[website]], [[step-7.3-user-guide]]). |
 | 2026-12-08 | The CI secret's subkey exported from the USB stick's secret key in a temporary GnuPG home in RAM on the owner's PC, removed right after; the second developer's lost copy needs no revocation (nobody else can have it). |
+| 2026-12-08 | **New signing key before v0.1.0**: the old key's passphrase is lost; its fingerprints replace the old ones everywhere (keyring, user guide and its PDFs, website, demo, vault); passphrases also on paper and in the password manager. |

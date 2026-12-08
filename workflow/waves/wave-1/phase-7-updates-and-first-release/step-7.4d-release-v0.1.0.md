@@ -19,7 +19,9 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   is the owner's: a first line and four "•" points; the other languages translated from it), and `owneet-updates`
   0.1.0, code commit 2b31e60; `tools/release/check 0.1.0` passes in the builder VM. `tools/release/build` turns the
   "•" lines into a Markdown list for the GitHub Release's page (4ff1ea6).
-- **User guide PDFs kept (owner, 2026-12-07):** the PDFs of 2026-12-01 go into the release as they are, not made
-  again with the screens changed since (open items 56 to 62).
+- **User guide PDFs (owner, 2026-12-07):** at first kept as they were (the screens changed since, open items 56 to
+  62, not worth a new PDF); made again all the same with the new signing key, since the guide prints its fingerprint.
+- **New signing key (owner, 2026-12-08):** the old key's passphrase is lost: a new key before the tag
+  ([[package-signing]]), then a new release commit (2b31e60 is not tagged).
 - **Done when:** the signed release is built and its ISO works on the owner's hardware.
 - **Outcome:**
