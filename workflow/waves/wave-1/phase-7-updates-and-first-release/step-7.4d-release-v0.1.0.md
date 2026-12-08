@@ -36,5 +36,8 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   The tag `v0.1.0` (on 3ed032d) is to be moved to the fixed commit. A whole test release build of 01cf351 in the
   builder VM (the throwaway test key) went through: packages, ISO, signatures, the source archive (511 of Arch's
   sources), the list of releases.
+- **Release #2 (2026-12-08):** the owner moved the tag `v0.1.0` to 01cf351 (the old one deleted on GitHub, the
+  new one pushed); "Build and sign" approved and green (35 min). "Publish" is left waiting, neither approved
+  nor rejected (GitHub gives up a waiting job after 30 days: if that happens, the release is run again later).
 - **Done when:** the signed release is built and its ISO works on the owner's hardware.
 - **Outcome:**
