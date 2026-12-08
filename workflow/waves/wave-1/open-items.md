@@ -34,6 +34,7 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
+| 63 | The website's icon script (`scripts/make-favicon.mjs`) stops with an error: it looks for the Daylight colours after `@media (prefers-color-scheme: light)` in `src/styles.scss`, where they no longer are (found 2026-12-08 while drawing the SourceForge picture; the published icons are fine) | To fix at the next change of the logo or of the palettes, or before |
 
 ### Roadmap steps left before the first release
 
@@ -43,7 +44,7 @@ owner's.
 | [[step-7.5-legal-review-before-the-public-launch\|7.5]] | Legal review before the public launch | in-progress |
 | [[step-7.8l-website-download-link\|7.8l]] | Website download link (at the release) | todo |
 | [[step-7.10-donations-choice\|7.10]] | The choice on donations | in-progress |
-| [[step-7.11-sourceforge-project\|7.11]] | SourceForge project | todo |
+| [[step-7.11-sourceforge-project\|7.11]] | SourceForge project | in-progress |
 
 The steps' status is kept in their own notes; this table follows them. What moved to the next wave is in [[wave-2]],
 never here.

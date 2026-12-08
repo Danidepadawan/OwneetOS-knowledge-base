@@ -26,4 +26,7 @@ Up: [[phase-7-updates-and-first-release]] · Status: **in-progress**
   replaces it.
 - **Two-factor sign-in not now (owner, 2026-12-08):** the account `owneet` stays with its password alone for the
   time being; to be weighed again before the publishing of [[step-7.4d-release-v0.1.0]].
+- **Picture (owner, 2026-12-08):** the account's and the project's picture is the logo's symbol on a square Dusk
+  tile, 512 px (the website's touch icon, larger), drawn with a temporary copy of the website's icon script
+  (`out/owneetos-profile-512.png` in the code repository, not committed). The script itself is broken: [[open-items]] 63.
 - **Outcome:**
