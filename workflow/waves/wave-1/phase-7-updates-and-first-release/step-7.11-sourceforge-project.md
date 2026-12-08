@@ -17,6 +17,11 @@ Up: [[phase-7-updates-and-first-release]] · Status: **in-progress**
 - **Account and project (owner, 2026-12-08):** account `owneet` (`SF_USER`) on the project address, its public name
   "OwneetOS" (no personal name); project "OwneetOS" at `sourceforge.net/projects/owneetos` (`SF_PROJECT` =
   `owneetos`), with only the file downloads (no Git, tickets, wiki or forums: code and reports stay on GitHub). No
-  file uploaded. **Left:** the SSH key for the releases (in the account and in the GitHub environment `release`),
-  `SF_USER` and `SF_PROJECT` there, the account's two-factor sign-in.
+  file uploaded.
+- **SSH key for the releases (owner, 2026-12-08):** a dedicated ed25519 key without passphrase
+  ("owneet-release-github-actions"), made in RAM (`/dev/shm`) and removed after: its public half in the account's
+  SSH settings, its private half the secret `SF_SSH_KEY` of the GitHub environment `release`, with the variables
+  `SF_USER` = `owneet` and `SF_PROJECT` = `owneetos`. Checked with `sftp` and the pinned host key of
+  `tools/release/sourceforge-known-hosts`: `/home/frs/project/owneetos` is there and empty. If lost, a new key
+  replaces it. **Left:** the account's two-factor sign-in.
 - **Outcome:**
