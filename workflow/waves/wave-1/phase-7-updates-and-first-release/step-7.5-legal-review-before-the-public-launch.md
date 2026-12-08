@@ -94,6 +94,13 @@ Up: [[phase-7-updates-and-first-release]] · Status: **in-progress**
 - **When (owner, 2026-11-05):** one document, one round of review, sent by the owner after [[step-7.11-sourceforge-project]] and before anything is published
   ([[phase-7-updates-and-first-release]]). The document also covers what is planned for the following steps, the choice on donations ([[step-7.10-donations-choice]]), and the Chromium and Widevine
   question. Any tests on Chromium are Danidepadawan's.
+- **The document for the lawyers (owner, 2026-12-08):** the owner changed law firm, which asked for every point in
+  detail. Written in Italian (guard [[collaboration]], exception edited by the owner on 2026-12-08), in plain words
+  for lawyers, every question of this note plus the project's liability (the EU Cyber Resilience Act and the new
+  product liability directive), the licences and the source archive, the third-party programs in the ISO (Steam's
+  package, Brave, the emulation program), the users' game installers, the donations ([[donations-setup]]) and
+  privacy: `legal/2026-12-08-quesiti-legali-owneetos.pdf` (and its `.html`) in the workspace folder, outside the
+  repositories. Sent by the owner.
 - **To include (2026-11-17):** the patents on the audio and video formats FFmpeg decodes (H.264,
   HEVC, AAC…) in a console that is distributed: Arch ships FFmpeg and mpv with these decoders, the
   console plays the user's own files with them (the Videos and Music pages,
