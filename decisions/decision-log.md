@@ -475,3 +475,4 @@ Decisions by area: [[decisions/INDEX|decisions index]].
 | 2026-12-08 | **SourceForge without two-factor sign-in for now** (owner): the account `owneet` keeps its password alone; weighed again before the first publishing. | [[step-7.11-sourceforge-project]] |
 | 2026-12-08 | **Step 7.11 approved and closed** (owner): SourceForge account `owneet` and project `owneetos` ready for the publishing, nothing uploaded. | [[step-7.11-sourceforge-project]] |
 | 2026-12-08 | **Donations: who receives them** (owner and Danidepadawan): the owner's account, shared equally between the two authors; GitHub Sponsors pays no PayPal account, so the payout method is still open. | [[donations]], [[step-7.10-donations-choice]] |
+| 2026-12-08 | **Donations paid to the owner's bank account** (owner): GitHub Sponsors, no PayPal. | [[donations]], [[step-7.10-donations-choice]] |

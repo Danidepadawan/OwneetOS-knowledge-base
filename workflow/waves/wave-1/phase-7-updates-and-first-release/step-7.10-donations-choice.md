@@ -16,6 +16,7 @@ Up: [[phase-7-updates-and-first-release]] · Status: **in-progress**
   ([[step-workflow]]: an author asks to move on).
 - **Chosen (owner, 2026-12-08):** donations yes, through GitHub Sponsors, shown on the website and GitHub only, never
   in the console ([[donations]]). - **Who receives them (owner and Danidepadawan, 2026-12-08):** the owner's account, shared equally between the two
-  authors. GitHub Sponsors pays no PayPal account: **left**, how the money arrives (a bank account through GitHub
-  Sponsors, or another service that pays to PayPal). The project's accountant is consulted.
+  authors. GitHub Sponsors pays no PayPal account: the payouts go to the owner's **bank account** (owner, 2026-12-08). The
+  project's accountant is consulted. The choice is complete; setting up Sponsors (the owner), the Sponsor button
+  and the website's link come later, and [[step-7.5-legal-review-before-the-public-launch]] reviews them.
 - **Outcome:**
