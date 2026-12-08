@@ -21,7 +21,9 @@ Linux Mint's Chromium (a wrapper script) sets up its crash reporter's folder in 
 ## Solution
 
 Removed right after (2026-12-08, it was born at the run: `stat -c %w`). When a PDF is made on the PC with Chromium,
-check `~/.config/chromium` before and after, and remove it if the run created it. Documents of the project itself
+point `HOME`, `XDG_CONFIG_HOME` and `XDG_CACHE_HOME` at a temporary folder inside the project for that run (and
+remove the folder after): the second run of 2026-12-08 left nothing in the home. Still check `~/.config/chromium`
+before and after, and remove it if the run created it. Documents of the project itself
 are made in the builder VM (WeasyPrint, as `tools/user-guide`).
 
 ## How we found it
