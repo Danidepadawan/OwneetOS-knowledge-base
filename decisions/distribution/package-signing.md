@@ -4,7 +4,7 @@ description: "Two-level OpenPGP key: offline primary, expiring signing subkey, w
 area: distribution
 status: active
 decided: 2026-10-04
-updated: 2026-10-28
+updated: 2026-12-08
 legacy: "PROJECT_RULES.md §5 (Package signing)"
 tags: [decision, distribution, security]
 ---
@@ -34,6 +34,11 @@ Two-level OpenPGP key:
   sign); both belong to the GitHub environment `release`, whose jobs wait for an author's
   approval, so a tag alone never signs or publishes. The key lives only in a temporary GnuPG home
   of the job and is never printed.
+- **The CI secret's subkey (owner, 2026-12-08):** exported by the owner from the secret key on the dedicated USB
+  stick (it holds no copy of the subkey alone) in a temporary GnuPG home in RAM (`/dev/shm`) on the owner's PC,
+  removed right after; never a GnuPG home on a disk. The second developer's copy of the subkey was lost with a home
+  folder that was not restored; nobody else can have it (owner), so the subkey is not revoked. A new copy for him
+  later, when needed.
 - **Development builds** may use the local `[owneet]` repository unsigned (packages are built and
   consumed inside the same builder VM); `tools/build-iso` prints a warning. A signed repository is
   always verified (`SigLevel = Required DatabaseRequired`). **Anything distributed to users must be
@@ -54,3 +59,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-10-13 | **Test PCs are installed**, not run from a stick: a tester installer (step 4.2a, boot entry "Install OwneetOS (testers)") and updates from a USB stick (step 4.2b: the `owneet-updates` folder on the OWNEETLOG stick, applied automatically at boot and from Settings → System), before step 4.3. Nothing is published online. Only systems installed by the tester installer accept unsigned OwneetOS packages, and only from that stick (option b). Test PC: "FrankenPC" (i7-6700, 16 GB, 96 GB SSD + 2 TB HDD, GTX 1660 Super); the NiPoGi stays a live-stick test PC. |
 | 2026-10-28 | CI signing (step 7.2): the subkey exported with its passphrase in one secret, the passphrase in another, both in the GitHub environment `release` that needs an author's approval. |
 | 2026-11-03 | The public half of the key is published on the website as `owneetos.org/owneetos.asc`, for users checking the ISO's signature ([[website]], [[step-7.3-user-guide]]). |
+| 2026-12-08 | The CI secret's subkey exported from the USB stick's secret key in a temporary GnuPG home in RAM on the owner's PC, removed right after; the second developer's lost copy needs no revocation (nobody else can have it). |
