@@ -27,5 +27,9 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   fingerprint in the user guide (PDFs made again with the screens of 2026-12-01), its demo and
   `packages/README.md`; website commit b3944a4 (`owneetos.asc`, the guide's texts and PDFs, not published).
   `tools/release/check 0.1.0` passes on 3ed032d, which is the commit to tag (2b31e60 is not tagged).
+- **Tag and build (2026-12-08):** the owner pushed `main` (3ed032d) and the tag `v0.1.0`; the run "Release #1"
+  started and the owner approved its job "Build and sign". The job "publish" is not to be approved before
+  [[step-7.5-legal-review-before-the-public-launch]] and [[step-7.8l-website-download-link]]. The website's
+  commit b3944a4 stays unpushed until then.
 - **Done when:** the signed release is built and its ISO works on the owner's hardware.
 - **Outcome:**
