@@ -14,4 +14,9 @@ Up: [[phase-7-updates-and-first-release]] · Status: **in-progress**
 - **When:** after [[step-7.10-donations-choice]] (owner, 2026-11-05).
 - **Started (owner, 2026-12-08)** while [[step-7.4d-release-v0.1.0]]'s build runs and [[step-7.10-donations-choice]]
   waits for who receives the donations; both stay in progress ([[step-workflow]]: an author asks to move on).
+- **Account and project (owner, 2026-12-08):** account `owneet` (`SF_USER`) on the project address, its public name
+  "OwneetOS" (no personal name); project "OwneetOS" at `sourceforge.net/projects/owneetos` (`SF_PROJECT` =
+  `owneetos`), with only the file downloads (no Git, tickets, wiki or forums: code and reports stay on GitHub). No
+  file uploaded. **Left:** the SSH key for the releases (in the account and in the GitHub environment `release`),
+  `SF_USER` and `SF_PROJECT` there, the account's two-factor sign-in.
 - **Outcome:**
