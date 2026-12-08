@@ -44,7 +44,6 @@ owner's.
 | [[step-7.5-legal-review-before-the-public-launch\|7.5]] | Legal review before the public launch | in-progress |
 | [[step-7.8l-website-download-link\|7.8l]] | Website download link (at the release) | todo |
 | [[step-7.10-donations-choice\|7.10]] | The choice on donations | in-progress |
-| [[step-7.11-sourceforge-project\|7.11]] | SourceForge project | in-progress |
 
 The steps' status is kept in their own notes; this table follows them. What moved to the next wave is in [[wave-2]],
 never here.
