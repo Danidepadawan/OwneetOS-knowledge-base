@@ -2158,3 +2158,12 @@ found here. Newest closings are added at the end.
    reason=user" at 22:06:35 (turned off from the card), then the page's controller again (`flow=live`). Waits for the
    owner's confirmation.
    **Owner's test (NiPoGi, 2026-12-07):** passed. **Closed** (2026-12-07). [[step-7.4c-fixes]]
+
+63. **The website's icon script stops with an error** (found by the assistant, 2026-12-08, while drawing the SourceForge
+   picture of [[step-7.11-sourceforge-project]]): `scripts/make-favicon.mjs` looked for the Daylight colours after
+   `@media (prefers-color-scheme: light)` in `src/styles.scss`, where they no longer are since the light / dark switch
+   (step 7.8m moved them into `@mixin daylight`). The published icons were fine; only making them again failed.
+   **Fixed (owner asked, 2026-12-08; no palette or logo change is left in Wave 1):** website commit 57087b4, both icon
+   scripts (`make-favicon.mjs`, `make-share-picture.mjs`) read Daylight from the mixin. Checked: the icons it makes
+   have the published ones' pixels (only the compression differs between Node versions). Not pushed: a push to `main`
+   publishes the site. **Closed** by the owner (2026-12-08).

@@ -34,7 +34,6 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
-| 63 | The website's icon script (`scripts/make-favicon.mjs`) stopped with an error: it looked for the Daylight colours after `@media (prefers-color-scheme: light)` in `src/styles.scss`, where they no longer are (found 2026-12-08 while drawing the SourceForge picture) | **Fixed** (owner asked, 2026-12-08; no palette or logo change is left in Wave 1): website commit 57087b4, both icon scripts read Daylight from `@mixin daylight`; the icons it makes have the published ones' pixels. Not pushed (a push to `main` publishes the site). Waits for the owner to close it |
 
 ### Roadmap steps left before the first release
 
