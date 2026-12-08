@@ -16,7 +16,7 @@ Two-level OpenPGP key:
   backup outside the repository and outside everyday PCs. It certifies and revokes signing subkeys.
   Fingerprint `FB07 64E1 F8F7 111F C9F1 ACBB 874D 5B9F F4F1 5714`, created 2026-12-08 (the first key,
   `B3BD F4E3 E477 2D3F 7E86 1A87 8D02 23BC EE51 456E`, lost its passphrase before any release). Signing subkey
-  `1BC3 C1B6 235A DA35 48AA 8117 3AB8 F558 77EF 3B4B`, expiring about 2028-12-08.
+  `1BC3 C1B6 235A DA35 48AA 8117 3AB8 F558 77EF 3B4B`, expiring on 2028-12-07.
 - **Signing subkey** ("working stamp"): signs packages and the repository; **expires** (e.g. 2
   years) and is renewed with the primary key. Held by the owner and the second developer; from
   roadmap step 7.2 also stored as a protected GitHub secret for release builds.

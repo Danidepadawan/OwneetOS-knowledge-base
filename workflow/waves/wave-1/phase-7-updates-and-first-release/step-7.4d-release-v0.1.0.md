@@ -22,6 +22,10 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
 - **User guide PDFs (owner, 2026-12-07):** at first kept as they were (the screens changed since, open items 56 to
   62, not worth a new PDF); made again all the same with the new signing key, since the guide prints its fingerprint.
 - **New signing key (owner, 2026-12-08):** the old key's passphrase is lost: a new key before the tag
-  ([[package-signing]]), then a new release commit (2b31e60 is not tagged).
+  ([[package-signing]]), made by the owner, its two backups and the GitHub environment `release` with its two
+  secrets set up the same day. Code commit 3ed032d: `owneet-keyring` 20261208 with the new public key, the new
+  fingerprint in the user guide (PDFs made again with the screens of 2026-12-01), its demo and
+  `packages/README.md`; website commit b3944a4 (`owneetos.asc`, the guide's texts and PDFs, not published).
+  `tools/release/check 0.1.0` passes on 3ed032d, which is the commit to tag (2b31e60 is not tagged).
 - **Done when:** the signed release is built and its ISO works on the owner's hardware.
 - **Outcome:**
