@@ -15,6 +15,7 @@ Up: [[phase-7-updates-and-first-release]] · Status: **in-progress**
 - **Started (owner, 2026-12-08)** while [[step-7.4d-release-v0.1.0]]'s build runs; 7.4 stays in progress
   ([[step-workflow]]: an author asks to move on).
 - **Chosen (owner, 2026-12-08):** donations yes, through GitHub Sponsors, shown on the website and GitHub only, never
-  in the console ([[donations]]). **Left:** who receives them (the owner alone, or with Danidepadawan: the owner is
-  asking him); the project's accountant is consulted.
+  in the console ([[donations]]). - **Who receives them (owner and Danidepadawan, 2026-12-08):** the owner's account, shared equally between the two
+  authors. GitHub Sponsors pays no PayPal account: **left**, how the money arrives (a bank account through GitHub
+  Sponsors, or another service that pays to PayPal). The project's accountant is consulted.
 - **Outcome:**
