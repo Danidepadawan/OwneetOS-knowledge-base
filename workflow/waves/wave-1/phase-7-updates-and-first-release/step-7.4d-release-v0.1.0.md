@@ -31,5 +31,8 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   started and the owner approved its job "Build and sign". The job "publish" is not to be approved before
   [[step-7.5-legal-review-before-the-public-launch]] and [[step-7.8l-website-download-link]]. The website's
   commit b3944a4 stays unpushed until then.
+- **Release #1 red (2026-12-08):** "Build and sign" stopped at `owneet-keyring`, whose sha256sums were still the
+  old key's ([[keyring-checksums-after-a-new-key]]). Fixed in code commit 01cf351; nothing was signed or published.
+  The tag `v0.1.0` (on 3ed032d) is to be moved to the fixed commit.
 - **Done when:** the signed release is built and its ISO works on the owner's hardware.
 - **Outcome:**
