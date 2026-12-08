@@ -33,6 +33,8 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   commit b3944a4 stays unpushed until then.
 - **Release #1 red (2026-12-08):** "Build and sign" stopped at `owneet-keyring`, whose sha256sums were still the
   old key's ([[keyring-checksums-after-a-new-key]]). Fixed in code commit 01cf351; nothing was signed or published.
-  The tag `v0.1.0` (on 3ed032d) is to be moved to the fixed commit.
+  The tag `v0.1.0` (on 3ed032d) is to be moved to the fixed commit. A whole test release build of 01cf351 in the
+  builder VM (the throwaway test key) went through: packages, ISO, signatures, the source archive (511 of Arch's
+  sources), the list of releases.
 - **Done when:** the signed release is built and its ISO works on the owner's hardware.
 - **Outcome:**
