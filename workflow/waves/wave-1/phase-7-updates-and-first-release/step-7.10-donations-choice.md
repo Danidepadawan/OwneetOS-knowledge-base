@@ -3,12 +3,18 @@ type: step
 description: "Whether OwneetOS takes donations and how: the owner's choice, before the SourceForge project and the legal review."
 phase: "[[phase-7-updates-and-first-release]]"
 step: "7.10"
-status: needs-decision
+status: in-progress
 tags: [step, phase-7]
 ---
 # 7.10 The choice on donations *(added 2026-11-05)*
 
-Up: [[phase-7-updates-and-first-release]] · Status: **needs-decision**
+Up: [[phase-7-updates-and-first-release]] · Status: **in-progress**
 
 - **Deliverables:** the owner's choice: whether OwneetOS takes donations and, if so, how. Nothing is decided yet. Whatever is chosen goes into the legal review ([[step-7.5-legal-review-before-the-public-launch]]).
 - **When:** after [[step-7.4-hardware-testing-and-v0.1.0]] (owner, 2026-11-05).
+- **Started (owner, 2026-12-08)** while [[step-7.4d-release-v0.1.0]]'s build runs; 7.4 stays in progress
+  ([[step-workflow]]: an author asks to move on).
+- **Chosen (owner, 2026-12-08):** donations yes, through GitHub Sponsors, shown on the website and GitHub only, never
+  in the console ([[donations]]). **Left:** who receives them (the owner alone, or with Danidepadawan: the owner is
+  asking him); the project's accountant is consulted.
+- **Outcome:**

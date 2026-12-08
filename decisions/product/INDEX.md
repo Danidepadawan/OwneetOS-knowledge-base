@@ -9,6 +9,7 @@ tags: [index]
 
 ## Notes
 
+- [[donations]] — OwneetOS takes donations through GitHub Sponsors, shown on the website and GitHub only, never in the console; who receives them is still open.
 - [[hard-constraints]] — C1-C9: lightweight, gamepad only, x86_64, minimal Arch, GPLv3, English, name, modular, offline.
 - [[online-and-chat]] — No own server; chat as pluggable modules, Discord web first, official clients only.
 - [[optional-apps]] — Users install only the apps they want (step 5.0); the ISO becomes slim and apps are downloaded when chosen.
