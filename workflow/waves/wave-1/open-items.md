@@ -58,6 +58,9 @@ never here.
    [[step-7.4d-release-v0.1.0]]) **Fixed before v0.1.0 (owner, 2026-12-09):** the same test on FrankenPC (Wi-Fi) with
    the test ISO and the OWNEETLOG stick, for owneetd's log; then the fix (the 60 s limit may be raised, "slower
    connections than mine": the value chosen on the log), the release built again and tested again.
+   **No fixed limit (owner, 2026-12-09):** the download fails only when it stalls (no data for a while), "as many
+   browsers do"; the stall's length chosen on the log. `owneetd` 0.31.7 (code commit 9ca2f39) logs the download's
+   progress every 5 s for the test.
 
 ## Decided, not built yet
 
