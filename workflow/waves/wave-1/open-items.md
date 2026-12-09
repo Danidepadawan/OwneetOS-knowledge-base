@@ -24,12 +24,12 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
-| 64 | Widevine not downloaded at the first two tries (release ISO, FrankenPC live, Wi-Fi) | Reported 2026-12-09; fix before v0.1.0 or not: the owner's choice |
 
 ### To build or prepare (assistant)
 
 | # | What | Where it stands |
 |---|---|---|
+| 64 | Widevine not downloaded at the first two tries (release ISO, FrankenPC live, Wi-Fi) | Fixed before v0.1.0 (owner, 2026-12-09): first a test ISO for the log |
 
 ### Others
 
@@ -55,7 +55,9 @@ never here.
    the first hidden Brave restarted after 25 s, 60 s in all) is in this release (`owneetd` 0.31.6), so it is not
    enough here. No log: the release ISO has no test log. Not known yet whether Brave never fetched Widevine or was
    only slower than the 60 s (Wi-Fi, a live system). ([[widevine-not-fetched-by-a-first-hidden-brave]],
-   [[step-7.4d-release-v0.1.0]])
+   [[step-7.4d-release-v0.1.0]]) **Fixed before v0.1.0 (owner, 2026-12-09):** the same test on FrankenPC (Wi-Fi) with
+   the test ISO and the OWNEETLOG stick, for owneetd's log; then the fix (the 60 s limit may be raised, "slower
+   connections than mine": the value chosen on the log), the release built again and tested again.
 
 ## Decided, not built yet
 
