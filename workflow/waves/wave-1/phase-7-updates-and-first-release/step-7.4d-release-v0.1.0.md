@@ -39,5 +39,9 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
 - **Release #2 (2026-12-08):** the owner moved the tag `v0.1.0` to 01cf351 (the old one deleted on GitHub, the
   new one pushed); "Build and sign" approved and green (35 min). "Publish" is left waiting, neither approved
   nor rejected (GitHub gives up a waiting job after 30 days: if that happens, the release is run again later).
+- **The run's ISO checked (2026-12-09):** the artifact `release.zip` in `out/release-run2/` (code repository); the
+  ISO's sha256 (a5ee1ec2…f7bc) matches, and the ISO and `releases.json` carry good signatures of the signing subkey
+  1BC3…3B4B, checked against `owneet-keyring`'s `owneet.gpg`. **Hardware test (owner, 2026-12-09):** live from a USB
+  stick on FrankenPC, not installed (the installer is never tested on real disks, [[host-safety]]).
 - **Done when:** the signed release is built and its ISO works on the owner's hardware.
 - **Outcome:**
