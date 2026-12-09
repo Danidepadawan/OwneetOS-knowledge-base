@@ -24,6 +24,7 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
+| 64 | Widevine not downloaded at the first two tries (release ISO, FrankenPC live, Wi-Fi) | Reported 2026-12-09; fix before v0.1.0 or not: the owner's choice |
 
 ### To build or prepare (assistant)
 
@@ -47,6 +48,14 @@ The steps' status is kept in their own notes; this table follows them. What move
 never here.
 
 ## The owner's reports, in detail
+
+64. **Widevine not downloaded at the first two tries** (owner, 2026-12-09, FrankenPC, live from the release ISO of
+   Release #2, Wi-Fi, YouTube's first opening): Widevine could not be downloaded twice; at the third try it was, and
+   the rest of the round worked (a video, Home, closed from its tile). The fix of closed item 59 (`owneetd` 0.31.4:
+   the first hidden Brave restarted after 25 s, 60 s in all) is in this release (`owneetd` 0.31.6), so it is not
+   enough here. No log: the release ISO has no test log. Not known yet whether Brave never fetched Widevine or was
+   only slower than the 60 s (Wi-Fi, a live system). ([[widevine-not-fetched-by-a-first-hidden-brave]],
+   [[step-7.4d-release-v0.1.0]])
 
 ## Decided, not built yet
 

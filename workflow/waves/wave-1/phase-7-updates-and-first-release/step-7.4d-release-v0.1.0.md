@@ -43,5 +43,8 @@ Up: [[step-7.4-hardware-testing-and-v0.1.0]] · [[phase-7-updates-and-first-rele
   ISO's sha256 (a5ee1ec2…f7bc) matches, and the ISO and `releases.json` carry good signatures of the signing subkey
   1BC3…3B4B, checked against `owneet-keyring`'s `owneet.gpg`. **Hardware test (owner, 2026-12-09):** live from a USB
   stick on FrankenPC, not installed (the installer is never tested on real disks, [[host-safety]]).
+- **Hardware test, FrankenPC live (owner, 2026-12-09):** the start-up animation with its logo, the first setup in
+  Italian over Wi-Fi, the home; YouTube installed from the App section, a video, Home, closed from its tile: all as
+  expected, except Widevine, downloaded only at the third try ([[open-items]] 64).
 - **Done when:** the signed release is built and its ISO works on the owner's hardware.
 - **Outcome:**

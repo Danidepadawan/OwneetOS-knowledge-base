@@ -1,9 +1,9 @@
 ---
 type: known-solution
 description: "A web app's first opening says \"Google Widevine could not be downloaded\" after 60 s, then works at the second try in about 20 s: a new profile's first hidden Brave may never fetch Widevine; a second Brave in the same profile does."
-status: solved
+status: open
 seen: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-09
 tags: [known-solution, brave, widevine, webapps]
 ---
 # Widevine not fetched by a new profile's first hidden Brave
@@ -35,6 +35,12 @@ once more in the same profile, within the same 60 s limit (owner, 2026-10-19). T
 In the test VM, live, a script ran the hidden Brave as owneetd does with a fresh profile and timed the hint file:
 240 s with nothing (with or without owneetd's seed); a first run of 20 s, SIGTERM, then a second run: Widevine in
 21 s; a first run of 8 s was too short (nothing in 120 s after it).
+
+## Seen again (2026-12-09, open)
+
+FrankenPC, live from the release ISO (`owneetd` 0.31.6, with the fix above), Wi-Fi: Widevine not downloaded at the
+first two tries, downloaded at the third ([[open-items]] 64). No log (the release ISO has no test log): the cause is not
+known yet.
 
 ## Watch out
 
