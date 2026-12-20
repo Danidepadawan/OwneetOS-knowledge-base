@@ -22,6 +22,7 @@ tags: [index]
 
 - [[collaboration]] — Never act without the owner: approvals, asking, one step at a time, recording decisions, no pushing, English only.
 - [[host-safety]] — Never harm the developer's PC: no host installs or builds, everything in the project folder, VMs only.
+- [[jira-scope]] — Never touch Atlassian outside the Jira project Owneet Dev Team (SCRUM): no other project, no Confluence, nothing ever deleted.
 - [[legal]] — Never redistribute restricted components, ship NC/ND assets, use Pegasus or third-party logos, scrape, or skip credits.
 - [[product-invariants]] — What OwneetOS must never become: mouse required, Guide bound by apps, bloat, own server, hard-coded text or colours.
 - [[secrets-and-signing]] — Never touch private keys or passphrases; never distribute unsigned builds.

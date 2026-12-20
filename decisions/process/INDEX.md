@@ -10,6 +10,7 @@ tags: [index]
 ## Notes
 
 - [[development-environment]] — Host safety, everything in the project folder, builder and test VMs, asking before host installs.
+- [[jira-connector]] — Terms of use of the Atlassian connector: Jira project Owneet Dev Team only, what may be read and written, never delete; how the guard is enforced.
 - [[knowledge-base]] — Why and how project knowledge moved to this Obsidian vault; the old files and references were retired.
 - [[repository]] — GitHub repository, main ruleset and owner bypass, the owner pushes, GPL-3.0-or-later, Conventional Commits.
 - [[step-workflow]] — In steps with the owner

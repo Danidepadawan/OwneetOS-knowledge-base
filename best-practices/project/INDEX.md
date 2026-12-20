@@ -16,6 +16,7 @@ tags: [index]
 - [[design-tokens]] — Palette tokens, contrast thresholds, 1280x720 grid, text sizes, TV safe area, fonts and wordmark generation.
 - [[documentation]] — What lives in the vault and what stays in the code repository's READMEs.
 - [[formatting]] — Indentation per file type, 100-column lines, UTF-8/LF (.editorconfig).
+- [[jira-usage]] — Jira project Owneet Dev Team (SCRUM): assignable developers, workflow, priorities, issue types, fields and how to refresh them; read before creating or changing an issue.
 - [[license-headers]] — SPDX GPL-3.0-or-later header on every new source file.
 - [[packaging]] — PKGBUILD rules: local sources and checksums, source-dirs, pkgrel bumps, clean chroot, kernel modules.
 - [[sound-files]] — Format, loudness, licence and naming rules for interface sound files; one sound per press.

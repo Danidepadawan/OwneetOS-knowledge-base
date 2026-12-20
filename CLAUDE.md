@@ -16,6 +16,7 @@ its note.
 @guards/product-invariants.md
 @guards/legal.md
 @guards/user-data.md
+@guards/jira-scope.md
 
 ## Knowledge base
 
