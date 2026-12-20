@@ -7,7 +7,7 @@ tags: [best-practice, jira]
 # Jira: the Owneet Dev Team project
 
 Comes from: [[jira-connector]] (terms agreed 2026-12-20). Guard: [[jira-scope]]. Data read from
-Jira on **2026-12-20**; names of statuses are Italian because the Jira site is in Italian: use them
+Jira on **2026-12-20** (transitions added 2026-12-21); the API returns status names in Italian: use them
 exactly as written.
 
 ## Project
@@ -38,11 +38,26 @@ Hardware, Done):
 | Test Hardware | in progress | 10002 |
 | Completata | done | 10003 |
 
-All issue types use the same five statuses. The transitions seen from *Da completare* are to
-*In corso* (id 21) and back to *Da completare* (id 11). The other transitions were **not
-checked** (no issue was in another status); before moving an issue, read its transitions with
-`listJiraIssueTransitions` and pick the one whose target status is wanted. The workflow
-definition itself is not readable (the `getJiraWorkflows` operation is disabled on the site).
+All issue types use the same five statuses and one workflow. Its transitions, from the workflow
+editor (shown to the assistant by the owner, 2026-12-21; the connector cannot read the workflow:
+`getJiraWorkflows` is disabled on the site):
+
+| Transition (id) | From | To |
+|---|---|---|
+| Create (1) | start | Da completare |
+| Da completare (11) | **any status** | Da completare |
+| In corso (21) | Da completare, Test Cage, Test Hardware | In corso |
+| Test Cage (31) | In corso | Test Cage |
+| Test Hardware (41) | In corso, Test Cage | Test Hardware |
+| Completata (51) | Test Hardware **only** | Completata |
+
+So the normal path is *Da completare → In corso → Test Cage → Test Hardware → Completata*;
+*Test Cage* may be skipped; *Completata* can only be reached from *Test Hardware*; any issue can
+be reopened to *Da completare*; there is no way back from *Test Hardware* or *Test Cage* except
+to *In corso* (or *Da completare*). The workflow editor shows the statuses in English (To Do, In
+Progress, Done) while the API returns them in Italian: the ids above are the same, so match by id.
+Before moving an issue, still read its transitions with `listJiraIssueTransitions` and use the
+transition id whose target status is wanted.
 
 ## Priorities
 
