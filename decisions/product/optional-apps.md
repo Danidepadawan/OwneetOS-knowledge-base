@@ -4,7 +4,7 @@ description: "Users install only the apps they want (step 5.0); the ISO becomes 
 area: product
 status: active
 decided: 2026-10-13
-updated: 2026-11-29
+updated: 2026-12-21
 legacy: "PROJECT_RULES.md §13 (2026-10-13)"
 tags: [decision, product, apps]
 ---
@@ -34,6 +34,12 @@ tags: [decision, product, apps]
   unpacked from the ISO as the browser is; it joins the apps. The user's own emulators stay beside it. Built as the app
   "Emulation" (2026-11-27, [[step-5.0.1-optional-gaming-apps]]): installed and removed as a web app, without Google's terms;
   its games and saves stay when it is removed.
+- **Any web page can become an app (owner and Danidepadawan, 2026-12-21):** the web browser is generalised: a page the
+  user saves becomes an app of the console (to the user an app that needs a connection; inside, a shortcut opened in
+  kiosk mode). Netflix, YouTube and Spotify leave the first setup and the catalogue as apps of their own: a user who
+  wants them goes to their address and saves it, and they keep the settings already made for them. Replaces "free web
+  browsing is not in Wave 1" above. Its place in the plan, its design (mockup and demo first, [[demo-before-code]]) and
+  what stays of the per-site settings (YouTube's TV interface) are still to be decided with the owner.
 - **Steam is an optional app** (owner, 2026-11-29, [[step-5.0.1-optional-gaming-apps]]): its package travels inside the ISO
   as Brave's (the bundled repository) and is installed without internet when chosen; a new console has no Steam (its tile
   shown missing, A installs it); a console that has Steam keeps it. The 32-bit drivers are not part of it: they stay always
@@ -57,3 +63,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-11-25 | Emulation is not an optional app any more: no emulator is shipped ([[users-own-emulators]], owner). |
 | 2026-11-27 | One emulation program is an optional app again, installed or unpacked from the ISO; the user's own emulators stay beside it (owner). |
 | 2026-11-29 | Steam an optional app (owner, step 5.0.1): its package inside the ISO as Brave's, installed without internet when chosen (its 2.4 GB first download still by Steam at its first start); the 32-bit drivers stay always installed (Windows games from disks and 32-bit Linux games need them too); a new console has no Steam (its tile missing, A installs it), a console with Steam keeps it. |
+| 2026-12-21 | Any web page can become an app: the browser generalised; Netflix, YouTube and Spotify leave the first setup (owner and Danidepadawan). Plan and design still to decide. |
