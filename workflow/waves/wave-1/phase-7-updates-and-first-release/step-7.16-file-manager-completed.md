@@ -19,8 +19,9 @@ Up: [[phase-7-updates-and-first-release]] · Status: **todo** · Jira: `SCRUM-14
   folders: whether they come here is to be agreed.
 - **To agree before the work, against the guards:** ClamAV is large (its signatures are hundreds of MB and are
   updated online; its scanning service keeps them in RAM, about 1 GB). [[product-invariants]] allows no bloat and an
-  idle RAM under 500 MB ([[hard-constraints]] C1), so it would scan on demand (no service always running), and the
-  signatures' download and updates need a decision (when, how much room). The moves keep [[user-data]]: the original is
+  idle RAM under 500 MB ([[hard-constraints]] C1). **Decided (owner, 2026-12-22, [[antivirus-signatures]]):** scanning
+  on demand only (no service always running); the signatures downloaded the first time the antivirus is used,
+  updated before each scan when online (offline, the last ones downloaded), never bundled in the ISO. The moves keep [[user-data]]: the original is
   never deleted before the copy is checked.
 - **Demo before code:** the new screens need an approved mockup and interactive demo first ([[demo-before-code]]).
 - **Done when:** (to be agreed with the owner when the step is planned)

@@ -12,8 +12,8 @@ tags: [step, phase-7]
 Up: [[phase-7-updates-and-first-release]] · Status: **in-progress**
 
 - **Deliverables:** licence notices in the UI ("About → Licences"); review of licences,
-  third-party terms and privacy by someone experienced in open-source licensing
-  ([[legal-compliance]]); the name's trademark search (done, below). **No trademark is
+  third-party terms and privacy ([[legal-compliance]]; by someone experienced in open-source licensing until
+  2026-12-22, see "Without a paid lawyer" below); the name's trademark search (done, below). **No trademark is
   registered** (the authors, 2026-10-25: too costly for its worth): the step only makes sure
   everything the project does is legal.
 - **Trademark search, preliminary (owner and Claude, 2026-10-24):** done by us, not by a
@@ -101,6 +101,12 @@ Up: [[phase-7-updates-and-first-release]] · Status: **in-progress**
   package, Brave, the emulation program), the users' game installers, the donations ([[donations-setup]]) and
   privacy: `legal/2026-12-08-quesiti-legali-owneetos.pdf` (and its `.html`) in the workspace folder, outside the
   repositories. Sent by the owner.
+- **Without a paid lawyer (owner, 2026-12-22):** the law firm answered that its €500 fee would not cover these
+  questions, and the authors cannot afford more. The authors are trying to resolve this step **without a lawyer's
+  service**, above all by removing what raises the questions: the generic web browser in place of the dedicated
+  Netflix, YouTube and Spotify apps ([[step-7.12-web-browser]], [[step-7.13-remove-web-app-shortcuts]],
+  [[step-7.14-websites-saved-as-apps]], [[optional-apps]]). How each question above is closed is still to be agreed
+  with the owner, question by question.
 - **To include (2026-11-17):** the patents on the audio and video formats FFmpeg decodes (H.264,
   HEVC, AAC…) in a console that is distributed: Arch ships FFmpeg and mpv with these decoders, the
   console plays the user's own files with them (the Videos and Music pages,

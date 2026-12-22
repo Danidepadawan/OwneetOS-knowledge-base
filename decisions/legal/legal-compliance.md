@@ -4,14 +4,15 @@ description: "GPL source archives, licence notices, never-redistributed componen
 area: legal
 status: active
 decided: 2026-10-07
-updated: 2026-11-27
+updated: 2026-12-22
 legacy: "PROJECT_RULES.md §12"
 tags: [decision, legal]
 ---
 # Legal compliance
 
 These rules are not legal advice. Before the first public release meant for end users (v1.0), the
-project is reviewed by someone experienced in open-source licensing ([[step-7.5-legal-review-before-the-public-launch]]).
+project was to be reviewed by someone experienced in open-source licensing; since 2026-12-22 the authors are trying
+to resolve the review without a paid lawyer, which they cannot afford ([[step-7.5-legal-review-before-the-public-launch]]).
 
 - **Source code for distributed binaries (GPL and similar licences).** Whoever distributes compiled
   GPL software (kernel, xone, many Arch packages, OwneetOS's own packages) must provide the
@@ -129,3 +130,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-10-28 | Arch's source archives: `sources.archlinux.org` keeps only a subset (33 of 518), so the missing ones are made like Arch makes them (PKGBUILD at the version's tag in Arch's packaging repository, upstream sources checked, `makepkg --allsource`); every package, whatever its licence. |
 | 2026-10-28 | A generated patch (GitHub or GitLab, from a commit or a pull request) whose checksum drifted is accepted and noted next to its archive; any other failed checksum stops the release. |
 | 2026-11-27 | Guard [[legal]] edited by the owner: the images inside a third-party program shipped as an optional app (its own menus and icons) may be bundled, unchanged and under a licence that allows it; the console's own interface never shows them (for the emulation program). |
+| 2026-12-22 | The legal review (step 7.5) without a paid lawyer: the firm's €500 fee would not cover the questions and the authors cannot afford more; they try to resolve it by removing what raises the questions (the generic browser in place of the dedicated streaming apps). |

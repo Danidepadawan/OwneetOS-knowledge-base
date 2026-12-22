@@ -9,6 +9,7 @@ tags: [index]
 
 ## Notes
 
+- [[antivirus-signatures]] — The file manager's antivirus (ClamAV): scanning on demand only, its signatures downloaded at the first use, updated before each scan when online, never in the ISO.
 - [[donations]] — OwneetOS takes donations through GitHub Sponsors on the owner's account, shared equally with Danidepadawan; shown on the website and GitHub only, never in the console.
 - [[hard-constraints]] — C1-C9: lightweight, gamepad only, x86_64, minimal Arch, GPLv3, English, name, modular, offline.
 - [[online-and-chat]] — No own server; chat as pluggable modules, Discord web first, official clients only.

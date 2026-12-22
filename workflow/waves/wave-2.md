@@ -39,8 +39,8 @@ Scope agreed so far: [[wave-1-scope]] (later waves).
   Galaxy, GOG's official client (owner, 2026-12-22; Jira `SCRUM-18`):** the option with no legal problem
   ([[legal]]: official clients only, no undocumented store APIs). Galaxy (Windows only) runs through the console's
   compatibility layer; the user's system downloads it from GOG (never redistributed) and the user accepts GOG's
-  terms in it. gogdl and lgogdownloader are not used (they use GOG's undocumented API). **Epic: still to decide**
-  within the same guard (legendary uses Epic's undocumented API; Epic's official launcher is the alternative).
+  terms in it. gogdl and lgogdownloader are not used (they use GOG's undocumented API). **Epic: set aside for now**
+  (owner, 2026-12-22: users themselves do not like it); legendary waits (it uses Epic's undocumented API).
 - **12. Console features:** user profiles, parental controls, play-time statistics, quick suspend and resume.
 - **13. Custom accent colour** with automatic contrast checking.
 - **14. Other screens (optional choice):** Settings → Display "Other screens: show the OwneetOS

@@ -22,7 +22,7 @@ tags: [decision, architecture]
 | Browser extension | **Manifest V3**, the controller's buttons **from owneetd** (through `owneet-bridge`; the Gamepad API until 2026-12-07), **own spatial navigation** (structure first, sideways by the page's order; WICG polyfill rejected: unmaintained), per-site content scripts; talks to owneetd through a native-messaging host (`owneet-bridge`); text fields use the **console's on-screen keyboard** ([[extension-design]]) | Prefer TV interfaces where they exist (e.g. `youtube.com/tv`). Note: Netflix on Linux is limited to 720p (Widevine L3). |
 | Local media | **mpv** | Kodi rejected (too heavy). |
 | Steam | System package (multilib, in the image with 32-bit drivers), launched with `-gamepadui` for login/store | [[steam-integration]] |
-| Other stores (later) | **GOG Galaxy**, GOG's official client, through the compatibility layer (GOG, owner 2026-12-22); Epic still to choose | Official clients only, no undocumented store APIs ([[legal]]): gogdl / lgogdownloader rejected (2026-12-22); legendary (Epic) waits for the owner's word on the guard. Heroic rejected (Electron, heavy). |
+| Other stores (later) | **GOG Galaxy**, GOG's official client, through the compatibility layer (GOG, owner 2026-12-22); Epic set aside for now (owner, 2026-12-22) | Official clients only, no undocumented store APIs ([[legal]]): gogdl / lgogdownloader rejected (2026-12-22); legendary (Epic) waits. Heroic rejected (Electron, heavy). |
 | Windows games (Wave 1: DRM-free games on disk; stores later) | **umu-launcher** + GE-Proton | [[games-on-disk]] |
 | Emulation (Wave 1, step 4.9) | **The user's own emulators** (owner, 2026-11-25) and **one emulation program as an optional app** (owner, 2026-11-27; its name out of the vault) | [[users-own-emulators]], [[optional-apps]] |
 
@@ -47,3 +47,4 @@ Entries of the [[decision-log]] that shaped this note.
 | 2026-11-27 | One emulation program comes as an optional app; the user's own emulators stay (owner). [[optional-apps]] |
 | 2026-12-07 | In the web apps the extension takes the controller's buttons from owneetd, which already reads every controller, instead of Brave's Gamepad API (owner, [[open-items]] 60: Brave gave the page no Nintendo Switch Pro Controller over Bluetooth). owneetd only reads the controller: it never grabs it. |
 | 2026-12-22 | GOG's launcher through GOG Galaxy, GOG's official client, run with the compatibility layer and downloaded by the user's system: the option with no legal problem (owner). gogdl / lgogdownloader rejected (GOG's undocumented API). Epic still to choose. |
+| 2026-12-22 | Epic set aside for now: users themselves do not like it; legendary waits (owner). |
