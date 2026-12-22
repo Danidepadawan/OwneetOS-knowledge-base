@@ -8,7 +8,7 @@ tags: [step, phase-7]
 ---
 # 7.16 The file manager completed *(added 2026-12-22)*
 
-Up: [[phase-7-updates-and-first-release]] · Status: **todo**
+Up: [[phase-7-updates-and-first-release]] · Status: **todo** · Jira: `SCRUM-14`
 
 - **Why (owner, 2026-12-22):** opening the web to the user ([[step-7.12-web-browser]], [[step-7.14-websites-saved-as-apps]])
   needs a complete file manager. Moves [[wave-2]] item 21 into Wave 1 and grows the simplified file manager of

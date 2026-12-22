@@ -8,7 +8,7 @@ tags: [step, phase-7]
 ---
 # 7.18 The command legend everywhere *(added 2026-12-22)*
 
-Up: [[phase-7-updates-and-first-release]] · Status: **todo**
+Up: [[phase-7-updates-and-first-release]] · Status: **todo** · Jira: `SCRUM-16`
 
 - **Deliverables (owner, 2026-12-22):** the command legend that the web apps and the player show with a dedicated
   button ([[step-5.6a-command-legend]], [[owneetd-api-legend]]) is given to every feature that lacks one, emulation

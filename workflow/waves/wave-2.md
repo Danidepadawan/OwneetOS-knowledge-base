@@ -35,10 +35,12 @@ Scope agreed so far: [[wave-1-scope]] (later waves).
 - **10d. Steam's endless loading after B (owner, 2026-11-05):** closed for Wave 1, looked at again here:
   B on Steam's home leaves it loading for ever, and the console could come back by itself if it knew
   the page Steam is on ([[steam-loading-for-ever-after-b]], guard [[legal]]).
-- **11. More stores:** Epic (legendary), GOG (gogdl); their Windows games use Wave 1's Proton (4.5). **GOG's launcher
-  integrated (owner, 2026-12-22).** Which program is still to choose within [[legal]] (official clients only, no
-  undocumented store APIs): GOG Galaxy is GOG's official client (Windows only); gogdl and legendary use the stores'
-  undocumented APIs, so this item needs the owner's word on the guard before it is planned.
+- **11. More stores:** their Windows games use Wave 1's Proton (4.5). **GOG's launcher integrated through GOG
+  Galaxy, GOG's official client (owner, 2026-12-22; Jira `SCRUM-18`):** the option with no legal problem
+  ([[legal]]: official clients only, no undocumented store APIs). Galaxy (Windows only) runs through the console's
+  compatibility layer; the user's system downloads it from GOG (never redistributed) and the user accepts GOG's
+  terms in it. gogdl and lgogdownloader are not used (they use GOG's undocumented API). **Epic: still to decide**
+  within the same guard (legendary uses Epic's undocumented API; Epic's official launcher is the alternative).
 - **12. Console features:** user profiles, parental controls, play-time statistics, quick suspend and resume.
 - **13. Custom accent colour** with automatic contrast checking.
 - **14. Other screens (optional choice):** Settings → Display "Other screens: show the OwneetOS
@@ -85,14 +87,14 @@ Scope agreed so far: [[wave-1-scope]] (later waves).
 - **22. Waking the console with the controller (owner, 2026-11-13):** [[step-6.10-waking-the-console-with-the-controller]],
   moved from Wave 1: only Guide wakes it, a setting off by default; the Wave 1 tests found that it depends on the
   Bluetooth adapter (the FrankenPC's woke the PC the instant it slept whenever allowed to).
-- **24. Streaming games from another PC (owner, 2026-12-22):** Moonlight on the console, to play games that run on
+- **24. Streaming games from another PC (owner, 2026-12-22; Jira `SCRUM-17`):** Moonlight on the console, to play games that run on
   a more powerful PC (with Sunshine or another compatible host on that PC). Details and demo when it is planned;
   Moonlight is credited in `CREDITS.md` when it is added ([[legal]]).
-- **25. Turning the console on from fully off with a smart plug (owner, 2026-12-22):** a certified ESP32 smart plug
+- **25. Turning the console on from fully off with a smart plug (owner, 2026-12-22; Jira `SCRUM-19`):** a certified ESP32 smart plug
   hears the controller's Bluetooth LE signal and powers the PC ([[power-on-with-a-smart-plug]]). OwneetOS provides as
   much as it can so that the feature is plug and play, never against a product's terms of use or the law
   ([[legal]]). Companion of item 22 (waking from sleep).
-- **26. Remapping the buttons (owner, 2026-12-22):** every button remappable, where allowed, as Batocera does
+- **26. Remapping the buttons (owner, 2026-12-22; Jira `SCRUM-20`):** every button remappable, where allowed, as Batocera does
   (referred to only as an example). Within the guards: Guide stays the system's own ([[guide-button]]), and a button
   never gets two meanings on the same screen ([[product-invariants]]). Until then Nintendo controllers work by
   position everywhere ([[controllers-and-pairing]]).
