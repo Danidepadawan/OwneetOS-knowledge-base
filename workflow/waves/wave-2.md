@@ -35,7 +35,10 @@ Scope agreed so far: [[wave-1-scope]] (later waves).
 - **10d. Steam's endless loading after B (owner, 2026-11-05):** closed for Wave 1, looked at again here:
   B on Steam's home leaves it loading for ever, and the console could come back by itself if it knew
   the page Steam is on ([[steam-loading-for-ever-after-b]], guard [[legal]]).
-- **11. More stores:** Epic (legendary), GOG (gogdl); their Windows games use Wave 1's Proton (4.5).
+- **11. More stores:** Epic (legendary), GOG (gogdl); their Windows games use Wave 1's Proton (4.5). **GOG's launcher
+  integrated (owner, 2026-12-22).** Which program is still to choose within [[legal]] (official clients only, no
+  undocumented store APIs): GOG Galaxy is GOG's official client (Windows only); gogdl and legendary use the stores'
+  undocumented APIs, so this item needs the owner's word on the guard before it is planned.
 - **12. Console features:** user profiles, parental controls, play-time statistics, quick suspend and resume.
 - **13. Custom accent colour** with automatic contrast checking.
 - **14. Other screens (optional choice):** Settings → Display "Other screens: show the OwneetOS
@@ -75,13 +78,16 @@ Scope agreed so far: [[wave-1-scope]] (later waves).
 - **20. Local pictures (owner, 2026-11-04):** looking at one's own pictures from a disk or a USB stick,
   next to the local videos and music of [[step-5.6-local-videos-and-music]]. Details and demo when it is
   planned.
-- **21. The file manager grows (owner, 2026-11-13):** Wave 1 has a very simplified file manager in Settings →
+- **21. The file manager grows (owner, 2026-11-13)** *(moved to Wave 1 on 2026-12-22, with an antivirus: [[step-7.16-file-manager-completed]])*: Wave 1 has a very simplified file manager in Settings →
   Advanced (going through folders, deleting: [[open-items]] 3t); Wave 2 adds downloading from the browser, moving
   the downloaded files, extracting zip archives and renaming folders.
 - ~~**11b. Emulation**~~ **Moved to Wave 1 (owner, 2026-11-21) and changed (2026-11-25): [[step-4.9-the-users-own-emulators]].**
 - **22. Waking the console with the controller (owner, 2026-11-13):** [[step-6.10-waking-the-console-with-the-controller]],
   moved from Wave 1: only Guide wakes it, a setting off by default; the Wave 1 tests found that it depends on the
   Bluetooth adapter (the FrankenPC's woke the PC the instant it slept whenever allowed to).
+- **24. Streaming games from another PC (owner, 2026-12-22):** Moonlight on the console, to play games that run on
+  a more powerful PC (with Sunshine or another compatible host on that PC). Details and demo when it is planned;
+  Moonlight is credited in `CREDITS.md` when it is added ([[legal]]).
 - **23. Native ports of console games (owner, 2026-12-04):** a program that runs one console game natively (an
   AppImage beside the player's own copy of that game), put in the emulation folder like an emulator, is not a part
   of Wave 1 ("I do not want to go back to the testing phase"). What Wave 1's tests found (open item 51, closed):

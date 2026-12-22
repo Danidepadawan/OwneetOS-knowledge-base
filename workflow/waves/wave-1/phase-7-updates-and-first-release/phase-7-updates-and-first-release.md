@@ -31,3 +31,6 @@ Steps and their status: [[workflow/waves/wave-1/phase-7-updates-and-first-releas
 [[step-7.13-remove-web-app-shortcuts]], [[step-7.14-websites-saved-as-apps]] (any web page can become an app,
 [[optional-apps]]) and [[step-7.15-stable-live-boot]] (from [[wave-2]]). Their place in the order above is the
 owner's to set.
+
+**Added 2026-12-22 (owner):** [[step-7.16-file-manager-completed]] and
+[[step-7.17-side-panels-instead-of-long-dialogs]]; their place in the order is the owner's to set.

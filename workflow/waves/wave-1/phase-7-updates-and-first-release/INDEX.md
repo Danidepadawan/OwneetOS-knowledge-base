@@ -49,3 +49,5 @@ Status comes from each step note (`status:`).
 - `todo` [[step-7.13-remove-web-app-shortcuts|7.13 Remove the web app shortcuts]] — The direct YouTube, Spotify and Netflix apps leave the first setup and the catalogue; a user who wants them saves their address.
 - `todo` [[step-7.14-websites-saved-as-apps|7.14 Websites saved as apps]] — A website visited in the browser can be saved to the Apps section, where it opens in kiosk mode as an app that needs a connection.
 - `todo` [[step-7.15-stable-live-boot|7.15 Stable live boot]] — OwneetOS fully usable from the USB stick without installing it: chosen game disks, cached library, faster boot, less RAM (moved from Wave 2, item 10a).
+- `todo` [[step-7.16-file-manager-completed|7.16 The file manager completed]] — The file manager completed for the web: copying and moving files between folders, extracting archives, and scanning downloads for malicious content (ClamAV) from the console.
+- `todo` [[step-7.17-side-panels-instead-of-long-dialogs|7.17 Side panels instead of long dialogs]] — Dialogs that can hold many options become side panels, like the games' start panel, easier to go through with the controller.
