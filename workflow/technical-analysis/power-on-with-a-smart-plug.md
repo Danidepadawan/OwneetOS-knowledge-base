@@ -7,7 +7,8 @@ tags: [technical-analysis, power, controller, hardware]
 
 A workaround agreed by the owner on 2026-12-22 to turn the console on **from fully off (S5)**, not from sleep, with
 the controller's Guide button, as a console does. Researched by the owner in a separate chat (2026-12-22); summarised
-here. Its wave and what OwneetOS itself ships for it are still to be decided with the owner. Waking from sleep with
+here. **[[wave-2]] item 25** (owner, 2026-12-22); **OwneetOS provides as much as it can, so that the feature is plug and
+play**, never against a product's terms of use or the law ([[legal]]). Waking from sleep with
 Guide is another item ([[wave-2]] 22, [[step-6.10-waking-the-console-with-the-controller]]).
 
 ## How it works

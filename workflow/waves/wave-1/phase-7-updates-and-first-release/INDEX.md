@@ -51,3 +51,4 @@ Status comes from each step note (`status:`).
 - `todo` [[step-7.15-stable-live-boot|7.15 Stable live boot]] — OwneetOS fully usable from the USB stick without installing it: chosen game disks, cached library, faster boot, less RAM (moved from Wave 2, item 10a).
 - `todo` [[step-7.16-file-manager-completed|7.16 The file manager completed]] — The file manager completed for the web: copying and moving files between folders, extracting archives, and scanning downloads for malicious content (ClamAV) from the console.
 - `todo` [[step-7.17-side-panels-instead-of-long-dialogs|7.17 Side panels instead of long dialogs]] — Dialogs that can hold many options become side panels, like the games' start panel, easier to go through with the controller.
+- `todo` [[step-7.18-command-legend-everywhere|7.18 The command legend everywhere]] — The command legend (the buttons' guide shown inside an app) for every feature that lacks one, emulation first, on one shared design for coherence.

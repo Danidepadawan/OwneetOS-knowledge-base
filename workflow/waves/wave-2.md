@@ -88,6 +88,10 @@ Scope agreed so far: [[wave-1-scope]] (later waves).
 - **24. Streaming games from another PC (owner, 2026-12-22):** Moonlight on the console, to play games that run on
   a more powerful PC (with Sunshine or another compatible host on that PC). Details and demo when it is planned;
   Moonlight is credited in `CREDITS.md` when it is added ([[legal]]).
+- **25. Turning the console on from fully off with a smart plug (owner, 2026-12-22):** a certified ESP32 smart plug
+  hears the controller's Bluetooth LE signal and powers the PC ([[power-on-with-a-smart-plug]]). OwneetOS provides as
+  much as it can so that the feature is plug and play, never against a product's terms of use or the law
+  ([[legal]]). Companion of item 22 (waking from sleep).
 - **23. Native ports of console games (owner, 2026-12-04):** a program that runs one console game natively (an
   AppImage beside the player's own copy of that game), put in the emulation folder like an emulator, is not a part
   of Wave 1 ("I do not want to go back to the testing phase"). What Wave 1's tests found (open item 51, closed):

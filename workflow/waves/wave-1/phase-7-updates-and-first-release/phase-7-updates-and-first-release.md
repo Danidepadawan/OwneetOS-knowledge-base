@@ -33,4 +33,5 @@ Steps and their status: [[workflow/waves/wave-1/phase-7-updates-and-first-releas
 owner's to set.
 
 **Added 2026-12-22 (owner):** [[step-7.16-file-manager-completed]] and
-[[step-7.17-side-panels-instead-of-long-dialogs]]; their place in the order is the owner's to set.
+[[step-7.17-side-panels-instead-of-long-dialogs]] and [[step-7.18-command-legend-everywhere]]; their place in the order
+is the owner's to set.
