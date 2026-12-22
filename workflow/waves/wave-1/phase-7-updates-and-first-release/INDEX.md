@@ -45,3 +45,7 @@ Status comes from each step note (`status:`).
 - `done` [[step-7.9-console-more-languages|7.9 Console in German, French and Spanish]] — The console's interface in German, French and Spanish too, for the first release: drafted and shipped; no review before the release, the community corrects it through GitHub issues.
 - `done` [[step-7.10-donations-choice|7.10 The choice on donations]] — Whether OwneetOS takes donations and how: the owner's choice, before the SourceForge project and the legal review.
 - `done` [[step-7.11-sourceforge-project|7.11 SourceForge project]] — The SourceForge account and project the ISO is published on: created by the owner, before the legal review.
+- `todo` [[step-7.12-web-browser|7.12 Web browser]] — Brave becomes the console's web browser for free browsing with the controller, under a generic name and icon (moved from Wave 2).
+- `todo` [[step-7.13-remove-web-app-shortcuts|7.13 Remove the web app shortcuts]] — The direct YouTube, Spotify and Netflix apps leave the first setup and the catalogue; a user who wants them saves their address.
+- `todo` [[step-7.14-websites-saved-as-apps|7.14 Websites saved as apps]] — A website visited in the browser can be saved to the Apps section, where it opens in kiosk mode as an app that needs a connection.
+- `todo` [[step-7.15-stable-live-boot|7.15 Stable live boot]] — OwneetOS fully usable from the USB stick without installing it: chosen game disks, cached library, faster boot, less RAM (moved from Wave 2, item 10a).

@@ -26,3 +26,8 @@ Steps and their status: [[workflow/waves/wave-1/phase-7-updates-and-first-releas
 6. [[step-7.11-sourceforge-project]].
 7. [[step-7.5-legal-review-before-the-public-launch]], also covering what is planned for the following steps.
 8. [[step-7.8l-website-download-link]] and the ISO published on SourceForge.
+
+**Added 2026-12-21 (owner and Danidepadawan, from the Jira project, [[jira-usage]]):** [[step-7.12-web-browser]],
+[[step-7.13-remove-web-app-shortcuts]], [[step-7.14-websites-saved-as-apps]] (any web page can become an app,
+[[optional-apps]]) and [[step-7.15-stable-live-boot]] (from [[wave-2]]). Their place in the order above is the
+owner's to set.

@@ -38,8 +38,9 @@ tags: [decision, product, apps]
   user saves becomes an app of the console (to the user an app that needs a connection; inside, a shortcut opened in
   kiosk mode). Netflix, YouTube and Spotify leave the first setup and the catalogue as apps of their own: a user who
   wants them goes to their address and saves it, and they keep the settings already made for them. Replaces "free web
-  browsing is not in Wave 1" above. Its place in the plan, its design (mockup and demo first, [[demo-before-code]]) and
-  what stays of the per-site settings (YouTube's TV interface) are still to be decided with the owner.
+  browsing is not in Wave 1" above. Planned as [[step-7.12-web-browser]], [[step-7.13-remove-web-app-shortcuts]] and
+  [[step-7.14-websites-saved-as-apps]]; their design (mockup and demo first, [[demo-before-code]]) and what stays of
+  the per-site settings (YouTube's TV interface) are still to be decided with the owner.
 - **Steam is an optional app** (owner, 2026-11-29, [[step-5.0.1-optional-gaming-apps]]): its package travels inside the ISO
   as Brave's (the bundled repository) and is installed without internet when chosen; a new console has no Steam (its tile
   shown missing, A installs it); a console that has Steam keeps it. The 32-bit drivers are not part of it: they stay always
