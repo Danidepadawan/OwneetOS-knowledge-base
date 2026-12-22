@@ -29,6 +29,7 @@ owner's.
 
 | # | What | Where it stands |
 |---|---|---|
+| 65 | Nintendo controllers: confirm and back swap between the home and the browser | Reported 2026-12-22; by position everywhere (owner) |
 | 64 | Widevine not downloaded at the first two tries (release ISO, FrankenPC live, Wi-Fi) | Fixed before v0.1.0 (owner, 2026-12-09): first a test ISO for the log |
 
 ### Others
@@ -48,6 +49,12 @@ The steps' status is kept in their own notes; this table follows them. What move
 never here.
 
 ## The owner's reports, in detail
+
+65. **Nintendo controllers: confirm and back swap between the home and the browser** (owner, 2026-12-22): the home
+   follows the printed labels (SDL's default on Nintendo pads, `Glyph.qml`), the web pages the position (owneetd hands
+   the page the Gamepad API's standard layout), so the two buttons swap. **Decided (owner, 2026-12-22):** by position
+   everywhere for now (the bottom button confirms, as on Xbox), the prompts showing the printed letter there;
+   remapping where allowed in [[wave-2]] item 26. ([[controllers-and-pairing]])
 
 64. **Widevine not downloaded at the first two tries** (owner, 2026-12-09, FrankenPC, live from the release ISO of
    Release #2, Wi-Fi, YouTube's first opening): Widevine could not be downloaded twice; at the third try it was, and

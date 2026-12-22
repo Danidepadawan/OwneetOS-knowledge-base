@@ -92,6 +92,10 @@ Scope agreed so far: [[wave-1-scope]] (later waves).
   hears the controller's Bluetooth LE signal and powers the PC ([[power-on-with-a-smart-plug]]). OwneetOS provides as
   much as it can so that the feature is plug and play, never against a product's terms of use or the law
   ([[legal]]). Companion of item 22 (waking from sleep).
+- **26. Remapping the buttons (owner, 2026-12-22):** every button remappable, where allowed, as Batocera does
+  (referred to only as an example). Within the guards: Guide stays the system's own ([[guide-button]]), and a button
+  never gets two meanings on the same screen ([[product-invariants]]). Until then Nintendo controllers work by
+  position everywhere ([[controllers-and-pairing]]).
 - **23. Native ports of console games (owner, 2026-12-04):** a program that runs one console game natively (an
   AppImage beside the player's own copy of that game), put in the emulation folder like an emulator, is not a part
   of Wave 1 ("I do not want to go back to the testing phase"). What Wave 1's tests found (open item 51, closed):
