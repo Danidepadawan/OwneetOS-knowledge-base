@@ -17,3 +17,4 @@ tags: [index]
 ## Notes
 
 - [[donations-setup]] — How the donations of [[donations]] are switched on legally: questions for the accountant, the two authors' agreement, GitHub Sponsors' requirements, tiers without rewards, the profile text, privacy, then the Sponsor button and the website's link, in this order.
+- [[power-on-with-a-smart-plug]] — Turning the console on from fully off (S5) with the controller: a certified smart plug with an ESP32 listens to the controller's Bluetooth LE signal and powers the PC, whose firmware starts it when power comes back. Requirements, checks, risks and a draft script.
